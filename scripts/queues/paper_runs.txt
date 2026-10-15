@@ -1,0 +1,737 @@
+# TAG FOLD ARGS for every run used by the paper (last queue line that produced it); run with scripts/e2e_queue.sh
+# Staged models (unet_pc448_reg, step3_*) are launched with scripts/run_cv.py, see README.
+abl10_cellpose 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 0
+abl10_cellpose 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 0
+abl10_cellpose 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 0
+abl10_cellpose 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 0
+abl10_cellpose 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 0
+abl10_cellpose_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 1
+abl10_cellpose_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 1
+abl10_cellpose_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 1
+abl10_cellpose_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 1
+abl10_cellpose_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 1
+abl10_cellpose_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 2
+abl10_cellpose_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 2
+abl10_cellpose_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 2
+abl10_cellpose_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 2
+abl10_cellpose_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seeds given --seed 2
+abl10_conconly 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 0
+abl10_conconly 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 0
+abl10_conconly 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 0
+abl10_conconly 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 0
+abl10_conconly 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 0
+abl10_conconly_init 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 0
+abl10_conconly_init 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 0
+abl10_conconly_init 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 0
+abl10_conconly_init 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 0
+abl10_conconly_init 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 0
+abl10_conconly_init_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 1
+abl10_conconly_init_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 1
+abl10_conconly_init_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 1
+abl10_conconly_init_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 1
+abl10_conconly_init_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 1
+abl10_conconly_init_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 2
+abl10_conconly_init_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 2
+abl10_conconly_init_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 2
+abl10_conconly_init_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 2
+abl10_conconly_init_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --seed 2
+abl10_conconly_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 1
+abl10_conconly_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 1
+abl10_conconly_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 1
+abl10_conconly_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 1
+abl10_conconly_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 1
+abl10_conconly_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 2
+abl10_conconly_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 2
+abl10_conconly_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 2
+abl10_conconly_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 2
+abl10_conconly_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --seed 2
+abl10_fixeddisk 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 0
+abl10_fixeddisk 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 0
+abl10_fixeddisk 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 0
+abl10_fixeddisk 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 0
+abl10_fixeddisk 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 0
+abl10_fixeddisk_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 1
+abl10_fixeddisk_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 1
+abl10_fixeddisk_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 1
+abl10_fixeddisk_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 1
+abl10_fixeddisk_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 1
+abl10_fixeddisk_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 2
+abl10_fixeddisk_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 2
+abl10_fixeddisk_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 2
+abl10_fixeddisk_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 2
+abl10_fixeddisk_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --fixed_disk 2.5 --w_grow 0 --seed 2
+abl10_iters1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 0
+abl10_iters1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 0
+abl10_iters1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 0
+abl10_iters1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 0
+abl10_iters1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 0
+abl10_iters1_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 1
+abl10_iters1_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 1
+abl10_iters1_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 1
+abl10_iters1_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 1
+abl10_iters1_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 1
+abl10_iters1_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 2
+abl10_iters1_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 2
+abl10_iters1_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 2
+abl10_iters1_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 2
+abl10_iters1_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --iters 1 --seed 2
+abl10_meanpool 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 0
+abl10_meanpool 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 0
+abl10_meanpool 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 0
+abl10_meanpool 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 0
+abl10_meanpool 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 0
+abl10_meanpool_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 1
+abl10_meanpool_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 1
+abl10_meanpool_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 1
+abl10_meanpool_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 1
+abl10_meanpool_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 1
+abl10_meanpool_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 2
+abl10_meanpool_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 2
+abl10_meanpool_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 2
+abl10_meanpool_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 2
+abl10_meanpool_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --pool mean --seed 2
+abl10_noconcept 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 0
+abl10_noconcept 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 0
+abl10_noconcept 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 0
+abl10_noconcept 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 0
+abl10_noconcept 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 0
+abl10_noconcept_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 1
+abl10_noconcept_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 1
+abl10_noconcept_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 1
+abl10_noconcept_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 1
+abl10_noconcept_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 1
+abl10_noconcept_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 2
+abl10_noconcept_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 2
+abl10_noconcept_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 2
+abl10_noconcept_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 2
+abl10_noconcept_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_concept 1 --seed 2
+abl10_nocrystal 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 0
+abl10_nocrystal 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 0
+abl10_nocrystal 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 0
+abl10_nocrystal 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 0
+abl10_nocrystal 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 0
+abl10_nocrystal_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 1
+abl10_nocrystal_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 1
+abl10_nocrystal_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 1
+abl10_nocrystal_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 1
+abl10_nocrystal_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 1
+abl10_nocrystal_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 2
+abl10_nocrystal_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 2
+abl10_nocrystal_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 2
+abl10_nocrystal_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 2
+abl10_nocrystal_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --seed 2
+abl10_noinit 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 0
+abl10_noinit 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 0
+abl10_noinit 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 0
+abl10_noinit 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 0
+abl10_noinit 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 0
+abl10_noinit_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 1
+abl10_noinit_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 1
+abl10_noinit_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 1
+abl10_noinit_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 1
+abl10_noinit_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 1
+abl10_noinit_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 2
+abl10_noinit_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 2
+abl10_noinit_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 2
+abl10_noinit_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 2
+abl10_noinit_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --seed 2
+abl10_nomap 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 0
+abl10_nomap 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 0
+abl10_nomap 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 0
+abl10_nomap 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 0
+abl10_nomap 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 0
+abl10_nomap_init 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 0
+abl10_nomap_init 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 0
+abl10_nomap_init 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 0
+abl10_nomap_init 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 0
+abl10_nomap_init 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 0
+abl10_nomap_init_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 1
+abl10_nomap_init_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 1
+abl10_nomap_init_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 1
+abl10_nomap_init_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 1
+abl10_nomap_init_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 1
+abl10_nomap_init_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 2
+abl10_nomap_init_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 2
+abl10_nomap_init_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 2
+abl10_nomap_init_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 2
+abl10_nomap_init_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --seed 2
+abl10_nomap_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 1
+abl10_nomap_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 1
+abl10_nomap_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 1
+abl10_nomap_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 1
+abl10_nomap_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 1
+abl10_nomap_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 2
+abl10_nomap_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 2
+abl10_nomap_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 2
+abl10_nomap_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 2
+abl10_nomap_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_map 0 --init none --seed 2
+abl10_noradial 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 0
+abl10_noradial 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 0
+abl10_noradial 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 0
+abl10_noradial 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 0
+abl10_noradial 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 0
+abl10_noradial_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 1
+abl10_noradial_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 1
+abl10_noradial_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 1
+abl10_noradial_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 1
+abl10_noradial_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 1
+abl10_noradial_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 2
+abl10_noradial_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 2
+abl10_noradial_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 2
+abl10_noradial_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 2
+abl10_noradial_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --no_radial 1 --seed 2
+abl10_nosem 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 0
+abl10_nosem 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 0
+abl10_nosem 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 0
+abl10_nosem 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 0
+abl10_nosem 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 0
+abl10_nosem_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 1
+abl10_nosem_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 1
+abl10_nosem_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 1
+abl10_nosem_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 1
+abl10_nosem_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 1
+abl10_nosem_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 2
+abl10_nosem_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 2
+abl10_nosem_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 2
+abl10_nosem_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 2
+abl10_nosem_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --seed 2
+abl10_nostats 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 0
+abl10_nostats 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 0
+abl10_nostats 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 0
+abl10_nostats 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 0
+abl10_nostats 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 0
+abl10_nostats_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 1
+abl10_nostats_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 1
+abl10_nostats_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 1
+abl10_nostats_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 1
+abl10_nostats_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 1
+abl10_nostats_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 2
+abl10_nostats_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 2
+abl10_nostats_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 2
+abl10_nostats_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 2
+abl10_nostats_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --map_stats 0 --seed 2
+base_convnext_small_s0 0 --backbone convnext_small.fb_in22k_ft_in1k --seed 0
+base_convnext_small_s0 1 --backbone convnext_small.fb_in22k_ft_in1k --seed 0
+base_convnext_small_s0 2 --backbone convnext_small.fb_in22k_ft_in1k --seed 0
+base_convnext_small_s0 3 --backbone convnext_small.fb_in22k_ft_in1k --seed 0
+base_convnext_small_s0 4 --backbone convnext_small.fb_in22k_ft_in1k --seed 0
+base_convnext_small_s1 0 --backbone convnext_small.fb_in22k_ft_in1k --seed 1
+base_convnext_small_s1 1 --backbone convnext_small.fb_in22k_ft_in1k --seed 1
+base_convnext_small_s1 2 --backbone convnext_small.fb_in22k_ft_in1k --seed 1
+base_convnext_small_s1 3 --backbone convnext_small.fb_in22k_ft_in1k --seed 1
+base_convnext_small_s1 4 --backbone convnext_small.fb_in22k_ft_in1k --seed 1
+base_convnext_small_s2 0 --backbone convnext_small.fb_in22k_ft_in1k --seed 2
+base_convnext_small_s2 1 --backbone convnext_small.fb_in22k_ft_in1k --seed 2
+base_convnext_small_s2 2 --backbone convnext_small.fb_in22k_ft_in1k --seed 2
+base_convnext_small_s2 3 --backbone convnext_small.fb_in22k_ft_in1k --seed 2
+base_convnext_small_s2 4 --backbone convnext_small.fb_in22k_ft_in1k --seed 2
+base_convnext_tiny_s0 0 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 0
+base_convnext_tiny_s0 1 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 0
+base_convnext_tiny_s0 2 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 0
+base_convnext_tiny_s0 3 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 0
+base_convnext_tiny_s0 4 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 0
+base_convnext_tiny_s1 0 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 1
+base_convnext_tiny_s1 1 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 1
+base_convnext_tiny_s1 2 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 1
+base_convnext_tiny_s1 3 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 1
+base_convnext_tiny_s1 4 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 1
+base_convnext_tiny_s2 0 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 2
+base_convnext_tiny_s2 1 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 2
+base_convnext_tiny_s2 2 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 2
+base_convnext_tiny_s2 3 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 2
+base_convnext_tiny_s2 4 --backbone convnext_tiny.fb_in22k_ft_in1k --seed 2
+base_densenet121_s0 0 --backbone densenet121.ra_in1k --seed 0
+base_densenet121_s0 1 --backbone densenet121.ra_in1k --seed 0
+base_densenet121_s0 2 --backbone densenet121.ra_in1k --seed 0
+base_densenet121_s0 3 --backbone densenet121.ra_in1k --seed 0
+base_densenet121_s0 4 --backbone densenet121.ra_in1k --seed 0
+base_densenet121_s1 0 --backbone densenet121.ra_in1k --seed 1
+base_densenet121_s1 1 --backbone densenet121.ra_in1k --seed 1
+base_densenet121_s1 2 --backbone densenet121.ra_in1k --seed 1
+base_densenet121_s1 3 --backbone densenet121.ra_in1k --seed 1
+base_densenet121_s1 4 --backbone densenet121.ra_in1k --seed 1
+base_densenet121_s2 0 --backbone densenet121.ra_in1k --seed 2
+base_densenet121_s2 1 --backbone densenet121.ra_in1k --seed 2
+base_densenet121_s2 2 --backbone densenet121.ra_in1k --seed 2
+base_densenet121_s2 3 --backbone densenet121.ra_in1k --seed 2
+base_densenet121_s2 4 --backbone densenet121.ra_in1k --seed 2
+base_efficientnet_b4_s0 0 --backbone efficientnet_b4.ra2_in1k --seed 0
+base_efficientnet_b4_s0 1 --backbone efficientnet_b4.ra2_in1k --seed 0
+base_efficientnet_b4_s0 2 --backbone efficientnet_b4.ra2_in1k --seed 0
+base_efficientnet_b4_s0 3 --backbone efficientnet_b4.ra2_in1k --seed 0
+base_efficientnet_b4_s0 4 --backbone efficientnet_b4.ra2_in1k --seed 0
+base_efficientnet_b4_s1 0 --backbone efficientnet_b4.ra2_in1k --seed 1
+base_efficientnet_b4_s1 1 --backbone efficientnet_b4.ra2_in1k --seed 1
+base_efficientnet_b4_s1 2 --backbone efficientnet_b4.ra2_in1k --seed 1
+base_efficientnet_b4_s1 3 --backbone efficientnet_b4.ra2_in1k --seed 1
+base_efficientnet_b4_s1 4 --backbone efficientnet_b4.ra2_in1k --seed 1
+base_efficientnet_b4_s2 0 --backbone efficientnet_b4.ra2_in1k --seed 2
+base_efficientnet_b4_s2 1 --backbone efficientnet_b4.ra2_in1k --seed 2
+base_efficientnet_b4_s2 2 --backbone efficientnet_b4.ra2_in1k --seed 2
+base_efficientnet_b4_s2 3 --backbone efficientnet_b4.ra2_in1k --seed 2
+base_efficientnet_b4_s2 4 --backbone efficientnet_b4.ra2_in1k --seed 2
+base_lr3e5_vit_small_patch14_dinov2_s0 0 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch14_dinov2_s0 1 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch14_dinov2_s0 2 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch14_dinov2_s0 3 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch14_dinov2_s0 4 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch14_dinov2_s1 0 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch14_dinov2_s1 1 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch14_dinov2_s1 2 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch14_dinov2_s1 3 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch14_dinov2_s1 4 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch14_dinov2_s2 0 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch14_dinov2_s2 1 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch14_dinov2_s2 2 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch14_dinov2_s2 3 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch14_dinov2_s2 4 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch16_224_s0 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch16_224_s0 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch16_224_s0 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch16_224_s0 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch16_224_s0 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 0
+base_lr3e5_vit_small_patch16_224_s1 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch16_224_s1 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch16_224_s1 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch16_224_s1 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch16_224_s1 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 1
+base_lr3e5_vit_small_patch16_224_s2 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch16_224_s2 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch16_224_s2 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch16_224_s2 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 2
+base_lr3e5_vit_small_patch16_224_s2 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --seed 2
+base_regnety_032_s0 0 --backbone regnety_032.ra_in1k --seed 0
+base_regnety_032_s0 1 --backbone regnety_032.ra_in1k --seed 0
+base_regnety_032_s0 2 --backbone regnety_032.ra_in1k --seed 0
+base_regnety_032_s0 3 --backbone regnety_032.ra_in1k --seed 0
+base_regnety_032_s0 4 --backbone regnety_032.ra_in1k --seed 0
+base_regnety_032_s1 0 --backbone regnety_032.ra_in1k --seed 1
+base_regnety_032_s1 1 --backbone regnety_032.ra_in1k --seed 1
+base_regnety_032_s1 2 --backbone regnety_032.ra_in1k --seed 1
+base_regnety_032_s1 3 --backbone regnety_032.ra_in1k --seed 1
+base_regnety_032_s1 4 --backbone regnety_032.ra_in1k --seed 1
+base_regnety_032_s2 0 --backbone regnety_032.ra_in1k --seed 2
+base_regnety_032_s2 1 --backbone regnety_032.ra_in1k --seed 2
+base_regnety_032_s2 2 --backbone regnety_032.ra_in1k --seed 2
+base_regnety_032_s2 3 --backbone regnety_032.ra_in1k --seed 2
+base_regnety_032_s2 4 --backbone regnety_032.ra_in1k --seed 2
+base_resnet101_s0 0 --backbone resnet101.a1h_in1k --seed 0
+base_resnet101_s0 1 --backbone resnet101.a1h_in1k --seed 0
+base_resnet101_s0 2 --backbone resnet101.a1h_in1k --seed 0
+base_resnet101_s0 3 --backbone resnet101.a1h_in1k --seed 0
+base_resnet101_s0 4 --backbone resnet101.a1h_in1k --seed 0
+base_resnet101_s1 0 --backbone resnet101.a1h_in1k --seed 1
+base_resnet101_s1 1 --backbone resnet101.a1h_in1k --seed 1
+base_resnet101_s1 2 --backbone resnet101.a1h_in1k --seed 1
+base_resnet101_s1 3 --backbone resnet101.a1h_in1k --seed 1
+base_resnet101_s1 4 --backbone resnet101.a1h_in1k --seed 1
+base_resnet101_s2 0 --backbone resnet101.a1h_in1k --seed 2
+base_resnet101_s2 1 --backbone resnet101.a1h_in1k --seed 2
+base_resnet101_s2 2 --backbone resnet101.a1h_in1k --seed 2
+base_resnet101_s2 3 --backbone resnet101.a1h_in1k --seed 2
+base_resnet101_s2 4 --backbone resnet101.a1h_in1k --seed 2
+base_resnet50_s0 0 --backbone resnet50.a1_in1k --seed 0
+base_resnet50_s0 1 --backbone resnet50.a1_in1k --seed 0
+base_resnet50_s0 2 --backbone resnet50.a1_in1k --seed 0
+base_resnet50_s0 3 --backbone resnet50.a1_in1k --seed 0
+base_resnet50_s0 4 --backbone resnet50.a1_in1k --seed 0
+base_resnet50_s1 0 --backbone resnet50.a1_in1k --seed 1
+base_resnet50_s1 1 --backbone resnet50.a1_in1k --seed 1
+base_resnet50_s1 2 --backbone resnet50.a1_in1k --seed 1
+base_resnet50_s1 3 --backbone resnet50.a1_in1k --seed 1
+base_resnet50_s1 4 --backbone resnet50.a1_in1k --seed 1
+base_resnet50_s2 0 --backbone resnet50.a1_in1k --seed 2
+base_resnet50_s2 1 --backbone resnet50.a1_in1k --seed 2
+base_resnet50_s2 2 --backbone resnet50.a1_in1k --seed 2
+base_resnet50_s2 3 --backbone resnet50.a1_in1k --seed 2
+base_resnet50_s2 4 --backbone resnet50.a1_in1k --seed 2
+base_sess_convnext_small_s0 0 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_small_s0 1 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_small_s0 2 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_small_s0 3 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_small_s0 4 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_small_s1 0 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_small_s1 1 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_small_s1 2 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_small_s1 3 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_small_s1 4 --backbone convnext_small.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s0 0 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_tiny_s0 1 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_tiny_s0 2 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_tiny_s0 3 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_tiny_s0 4 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_convnext_tiny_s1 0 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s1 1 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s1 2 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s1 3 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s1 4 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_convnext_tiny_s2 0 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_convnext_tiny_s2 1 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_convnext_tiny_s2 2 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_convnext_tiny_s2 3 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_convnext_tiny_s2 4 --backbone convnext_tiny.fb_in22k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_densenet121_s0 0 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_densenet121_s0 1 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_densenet121_s0 2 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_densenet121_s0 3 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_densenet121_s0 4 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_densenet121_s1 0 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_densenet121_s1 1 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_densenet121_s1 2 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_densenet121_s1 3 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_densenet121_s1 4 --backbone densenet121.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_efficientnet_b4_s0 0 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 0
+base_sess_efficientnet_b4_s0 1 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 0
+base_sess_efficientnet_b4_s0 2 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 0
+base_sess_efficientnet_b4_s0 3 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 0
+base_sess_efficientnet_b4_s0 4 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 0
+base_sess_efficientnet_b4_s1 0 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 1
+base_sess_efficientnet_b4_s1 1 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 1
+base_sess_efficientnet_b4_s1 2 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 1
+base_sess_efficientnet_b4_s1 3 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 1
+base_sess_efficientnet_b4_s1 4 --backbone efficientnet_b4.ra2_in1k --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch14_dinov2_s0 0 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch14_dinov2_s0 1 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch14_dinov2_s0 2 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch14_dinov2_s0 3 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch14_dinov2_s0 4 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch14_dinov2_s1 0 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch14_dinov2_s1 1 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch14_dinov2_s1 2 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch14_dinov2_s1 3 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch14_dinov2_s1 4 --backbone vit_small_patch14_dinov2.lvd142m --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch16_224_s0 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch16_224_s0 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch16_224_s0 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch16_224_s0 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch16_224_s0 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 0
+base_sess_lr3e5_vit_small_patch16_224_s1 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch16_224_s1 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch16_224_s1 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch16_224_s1 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_lr3e5_vit_small_patch16_224_s1 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --lr 3e-5 --split data/splits/session5.json --seed 1
+base_sess_regnety_032_s0 0 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_regnety_032_s0 1 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_regnety_032_s0 2 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_regnety_032_s0 3 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_regnety_032_s0 4 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 0
+base_sess_regnety_032_s1 0 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_regnety_032_s1 1 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_regnety_032_s1 2 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_regnety_032_s1 3 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_regnety_032_s1 4 --backbone regnety_032.ra_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet101_s0 0 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet101_s0 1 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet101_s0 2 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet101_s0 3 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet101_s0 4 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet101_s1 0 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet101_s1 1 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet101_s1 2 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet101_s1 3 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet101_s1 4 --backbone resnet101.a1h_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s0 0 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet50_s0 1 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet50_s0 2 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet50_s0 3 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet50_s0 4 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 0
+base_sess_resnet50_s1 0 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s1 1 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s1 2 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s1 3 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s1 4 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 1
+base_sess_resnet50_s2 0 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 2
+base_sess_resnet50_s2 1 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 2
+base_sess_resnet50_s2 2 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 2
+base_sess_resnet50_s2 3 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 2
+base_sess_resnet50_s2 4 --backbone resnet50.a1_in1k --split data/splits/session5.json --seed 2
+base_sess_swin_tiny_patch4_window7_224_s0 0 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_swin_tiny_patch4_window7_224_s0 1 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_swin_tiny_patch4_window7_224_s0 2 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_swin_tiny_patch4_window7_224_s0 3 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_swin_tiny_patch4_window7_224_s0 4 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_swin_tiny_patch4_window7_224_s1 0 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_swin_tiny_patch4_window7_224_s1 1 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_swin_tiny_patch4_window7_224_s1 2 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_swin_tiny_patch4_window7_224_s1 3 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_swin_tiny_patch4_window7_224_s1 4 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s0 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_tf_efficientnetv2_s_s0 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_tf_efficientnetv2_s_s0 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_tf_efficientnetv2_s_s0 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_tf_efficientnetv2_s_s0 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_tf_efficientnetv2_s_s1 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s1 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s1 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s1 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s1 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_tf_efficientnetv2_s_s2 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_tf_efficientnetv2_s_s2 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_tf_efficientnetv2_s_s2 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_tf_efficientnetv2_s_s2 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_tf_efficientnetv2_s_s2 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --split data/splits/session5.json --seed 2
+base_sess_vit_small_patch14_dinov2_s0 0 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch14_dinov2_s0 1 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch14_dinov2_s0 2 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch14_dinov2_s0 3 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch14_dinov2_s0 4 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch14_dinov2_s1 0 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch14_dinov2_s1 1 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch14_dinov2_s1 2 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch14_dinov2_s1 3 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch14_dinov2_s1 4 --backbone vit_small_patch14_dinov2.lvd142m --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch16_224_s0 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch16_224_s0 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch16_224_s0 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch16_224_s0 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch16_224_s0 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 0
+base_sess_vit_small_patch16_224_s1 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch16_224_s1 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch16_224_s1 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch16_224_s1 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_sess_vit_small_patch16_224_s1 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --split data/splits/session5.json --seed 1
+base_swin_tiny_patch4_window7_224_s0 0 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 0
+base_swin_tiny_patch4_window7_224_s0 1 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 0
+base_swin_tiny_patch4_window7_224_s0 2 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 0
+base_swin_tiny_patch4_window7_224_s0 3 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 0
+base_swin_tiny_patch4_window7_224_s0 4 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 0
+base_swin_tiny_patch4_window7_224_s1 0 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 1
+base_swin_tiny_patch4_window7_224_s1 1 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 1
+base_swin_tiny_patch4_window7_224_s1 2 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 1
+base_swin_tiny_patch4_window7_224_s1 3 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 1
+base_swin_tiny_patch4_window7_224_s1 4 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 1
+base_swin_tiny_patch4_window7_224_s2 0 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 2
+base_swin_tiny_patch4_window7_224_s2 1 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 2
+base_swin_tiny_patch4_window7_224_s2 2 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 2
+base_swin_tiny_patch4_window7_224_s2 3 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 2
+base_swin_tiny_patch4_window7_224_s2 4 --backbone swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --seed 2
+base_tf_efficientnetv2_s_s0 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 0
+base_tf_efficientnetv2_s_s0 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 0
+base_tf_efficientnetv2_s_s0 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 0
+base_tf_efficientnetv2_s_s0 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 0
+base_tf_efficientnetv2_s_s0 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 0
+base_tf_efficientnetv2_s_s1 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 1
+base_tf_efficientnetv2_s_s1 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 1
+base_tf_efficientnetv2_s_s1 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 1
+base_tf_efficientnetv2_s_s1 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 1
+base_tf_efficientnetv2_s_s1 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 1
+base_tf_efficientnetv2_s_s2 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 2
+base_tf_efficientnetv2_s_s2 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 2
+base_tf_efficientnetv2_s_s2 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 2
+base_tf_efficientnetv2_s_s2 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 2
+base_tf_efficientnetv2_s_s2 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --seed 2
+base_tv_convnext_tiny_s0 0 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_convnext_tiny_s0 1 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_convnext_tiny_s0 2 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_convnext_tiny_s0 3 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_convnext_tiny_s0 4 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_convnext_tiny_s1 0 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_convnext_tiny_s1 1 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_convnext_tiny_s1 2 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_convnext_tiny_s1 3 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_convnext_tiny_s1 4 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_convnext_tiny_s2 0 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_convnext_tiny_s2 1 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_convnext_tiny_s2 2 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_convnext_tiny_s2 3 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_convnext_tiny_s2 4 --backbone convnext_tiny.fb_in22k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_tf_efficientnetv2_s_s0 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_tf_efficientnetv2_s_s0 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_tf_efficientnetv2_s_s0 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_tf_efficientnetv2_s_s0 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_tf_efficientnetv2_s_s0 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 0
+base_tv_tf_efficientnetv2_s_s1 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_tf_efficientnetv2_s_s1 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_tf_efficientnetv2_s_s1 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_tf_efficientnetv2_s_s1 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_tf_efficientnetv2_s_s1 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 1
+base_tv_tf_efficientnetv2_s_s2 0 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_tf_efficientnetv2_s_s2 1 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_tf_efficientnetv2_s_s2 2 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_tf_efficientnetv2_s_s2 3 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_tv_tf_efficientnetv2_s_s2 4 --backbone tf_efficientnetv2_s.in21k_ft_in1k --trainval 1 --epochs 40 --seed 2
+base_vit_small_patch14_dinov2_s0 0 --backbone vit_small_patch14_dinov2.lvd142m --seed 0
+base_vit_small_patch14_dinov2_s0 1 --backbone vit_small_patch14_dinov2.lvd142m --seed 0
+base_vit_small_patch14_dinov2_s0 2 --backbone vit_small_patch14_dinov2.lvd142m --seed 0
+base_vit_small_patch14_dinov2_s0 3 --backbone vit_small_patch14_dinov2.lvd142m --seed 0
+base_vit_small_patch14_dinov2_s0 4 --backbone vit_small_patch14_dinov2.lvd142m --seed 0
+base_vit_small_patch14_dinov2_s1 0 --backbone vit_small_patch14_dinov2.lvd142m --seed 1
+base_vit_small_patch14_dinov2_s1 1 --backbone vit_small_patch14_dinov2.lvd142m --seed 1
+base_vit_small_patch14_dinov2_s1 2 --backbone vit_small_patch14_dinov2.lvd142m --seed 1
+base_vit_small_patch14_dinov2_s1 3 --backbone vit_small_patch14_dinov2.lvd142m --seed 1
+base_vit_small_patch14_dinov2_s1 4 --backbone vit_small_patch14_dinov2.lvd142m --seed 1
+base_vit_small_patch14_dinov2_s2 0 --backbone vit_small_patch14_dinov2.lvd142m --seed 2
+base_vit_small_patch14_dinov2_s2 1 --backbone vit_small_patch14_dinov2.lvd142m --seed 2
+base_vit_small_patch14_dinov2_s2 2 --backbone vit_small_patch14_dinov2.lvd142m --seed 2
+base_vit_small_patch14_dinov2_s2 3 --backbone vit_small_patch14_dinov2.lvd142m --seed 2
+base_vit_small_patch14_dinov2_s2 4 --backbone vit_small_patch14_dinov2.lvd142m --seed 2
+base_vit_small_patch16_224_s0 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 0
+base_vit_small_patch16_224_s0 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 0
+base_vit_small_patch16_224_s0 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 0
+base_vit_small_patch16_224_s0 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 0
+base_vit_small_patch16_224_s0 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 0
+base_vit_small_patch16_224_s1 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 1
+base_vit_small_patch16_224_s1 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 1
+base_vit_small_patch16_224_s1 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 1
+base_vit_small_patch16_224_s1 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 1
+base_vit_small_patch16_224_s1 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 1
+base_vit_small_patch16_224_s2 0 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 2
+base_vit_small_patch16_224_s2 1 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 2
+base_vit_small_patch16_224_s2 2 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 2
+base_vit_small_patch16_224_s2 3 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 2
+base_vit_small_patch16_224_s2 4 --backbone vit_small_patch16_224.augreg_in21k_ft_in1k --seed 2
+e2e_v10 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 0
+e2e_v10 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 0
+e2e_v10 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 0
+e2e_v10 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 0
+e2e_v10 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 0
+e2e_v10_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 1
+e2e_v10_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 1
+e2e_v10_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 1
+e2e_v10_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 1
+e2e_v10_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 1
+e2e_v10_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 2
+e2e_v10_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 2
+e2e_v10_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 2
+e2e_v10_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 2
+e2e_v10_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 0 --seed 2
+e2e_v10_s3 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 3
+e2e_v10_s3 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 3
+e2e_v10_s3 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 3
+e2e_v10_s3 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 3
+e2e_v10_s3 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 3
+e2e_v10_s4 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 4
+e2e_v10_s4 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 4
+e2e_v10_s4 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 4
+e2e_v10_s4 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 4
+e2e_v10_s4 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --seed 4
+e2e_v10tv 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 0
+e2e_v10tv 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 0
+e2e_v10tv 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 0
+e2e_v10tv 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 0
+e2e_v10tv 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 0
+e2e_v10tv_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 1
+e2e_v10tv_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 1
+e2e_v10tv_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 1
+e2e_v10tv_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 1
+e2e_v10tv_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 1
+e2e_v10tv_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 2
+e2e_v10tv_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 2
+e2e_v10tv_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 2
+e2e_v10tv_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 2
+e2e_v10tv_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 2
+e2e_v10tv_s3 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 3
+e2e_v10tv_s3 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 3
+e2e_v10tv_s3 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 3
+e2e_v10tv_s3 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 3
+e2e_v10tv_s3 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --trainval 1 --epochs 40 --seed 3
+sess10_conconly_init_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 0
+sess10_conconly_init_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 0
+sess10_conconly_init_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 0
+sess10_conconly_init_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 0
+sess10_conconly_init_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 0
+sess10_conconly_init_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 1
+sess10_conconly_init_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 1
+sess10_conconly_init_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 1
+sess10_conconly_init_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 1
+sess10_conconly_init_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 1
+sess10_conconly_init_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 2
+sess10_conconly_init_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 2
+sess10_conconly_init_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 2
+sess10_conconly_init_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 2
+sess10_conconly_init_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 2
+sess10_conconly_init_s3 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 3
+sess10_conconly_init_s3 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 3
+sess10_conconly_init_s3 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 3
+sess10_conconly_init_s3 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 3
+sess10_conconly_init_s3 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 3
+sess10_conconly_init_s4 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 4
+sess10_conconly_init_s4 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 4
+sess10_conconly_init_s4 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 4
+sess10_conconly_init_s4 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 4
+sess10_conconly_init_s4 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --split data/splits/session5.json --seed 4
+sess10_conconly_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 0
+sess10_conconly_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 0
+sess10_conconly_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 0
+sess10_conconly_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 0
+sess10_conconly_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 0
+sess10_conconly_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 1
+sess10_conconly_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 1
+sess10_conconly_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 1
+sess10_conconly_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 1
+sess10_conconly_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 1
+sess10_conconly_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 2
+sess10_conconly_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 2
+sess10_conconly_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 2
+sess10_conconly_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 2
+sess10_conconly_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --w_seed 0 --w_drop 0 --w_map 0 --w_purity 0 --w_comp 0 --w_cov 0 --w_grow 0 --w_phase 0 --init none --split data/splits/session5.json --seed 2
+sess10_nocrystal_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 0
+sess10_nocrystal_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 0
+sess10_nocrystal_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 0
+sess10_nocrystal_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 0
+sess10_nocrystal_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 0
+sess10_nocrystal_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 1
+sess10_nocrystal_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 1
+sess10_nocrystal_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 1
+sess10_nocrystal_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 1
+sess10_nocrystal_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 1
+sess10_nocrystal_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 2
+sess10_nocrystal_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 2
+sess10_nocrystal_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 2
+sess10_nocrystal_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 2
+sess10_nocrystal_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_weights 1,1,10 --phase_feat 1 --no_crystals --split data/splits/session5.json --seed 2
+sess10_noinit_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 0
+sess10_noinit_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 0
+sess10_noinit_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 0
+sess10_noinit_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 0
+sess10_noinit_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 0
+sess10_noinit_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 1
+sess10_noinit_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 1
+sess10_noinit_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 1
+sess10_noinit_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 1
+sess10_noinit_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 1
+sess10_noinit_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 2
+sess10_noinit_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 2
+sess10_noinit_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 2
+sess10_noinit_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 2
+sess10_noinit_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --init none --split data/splits/session5.json --seed 2
+sess10_nosem_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 0
+sess10_nosem_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 0
+sess10_nosem_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 0
+sess10_nosem_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 0
+sess10_nosem_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 0
+sess10_nosem_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 1
+sess10_nosem_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 1
+sess10_nosem_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 1
+sess10_nosem_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 1
+sess10_nosem_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 1
+sess10_nosem_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 2
+sess10_nosem_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 2
+sess10_nosem_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 2
+sess10_nosem_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 2
+sess10_nosem_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --sem_branch 0 --split data/splits/session5.json --seed 2
+sess_v10_s0 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 0
+sess_v10_s0 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 0
+sess_v10_s0 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 0
+sess_v10_s0 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 0
+sess_v10_s0 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 0
+sess_v10_s1 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 1
+sess_v10_s1 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 1
+sess_v10_s1 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 1
+sess_v10_s1 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 1
+sess_v10_s1 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 1
+sess_v10_s2 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 2
+sess_v10_s2 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 2
+sess_v10_s2 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 2
+sess_v10_s2 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 2
+sess_v10_s2 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 2
+sess_v10_s3 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 3
+sess_v10_s3 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 3
+sess_v10_s3 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 3
+sess_v10_s3 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 3
+sess_v10_s3 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 3
+sess_v10_s4 0 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 4
+sess_v10_s4 1 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 4
+sess_v10_s4 2 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 4
+sess_v10_s4 3 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 4
+sess_v10_s4 4 --seeds pred --phase_label ref --ema 0.99 --sem_branch 1 --drop_key drop_hull --map_stats 1 --phase_feat 0 --phase_weights 1,1,10 --split data/splits/session5.json --seed 4

@@ -1,0 +1,39 @@
+{
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "torch_threads": 104,
+ "e2e": {
+  "params_M": 48.976058,
+  "params_unet_M": 24.437239,
+  "params_sem_branch_M": 23.508032,
+  "sec_per_image": 0.015874755382537842,
+  "n_seeds_examples": [
+   112,
+   150,
+   102,
+   86
+  ],
+  "ensemble7_sec_per_image": 0.1111232876777649,
+  "ensemble7_params_M": 342.832406
+ },
+ "resnet50": {
+  "params_M": 23.522375,
+  "sec_per_image": 0.003152632713317871
+ },
+ "convnext_tiny": {
+  "params_M": 27.825511,
+  "sec_per_image": 0.002676546573638916
+ },
+ "tf_efficientnetv2_s": {
+  "params_M": 20.186455,
+  "sec_per_image": 0.009459185600280761
+ },
+ "vit_small_patch16_224": {
+  "params_M": 21.894151,
+  "sec_per_image": 0.003023874759674072
+ },
+ "swin_tiny_patch4_window7_224": {
+  "params_M": 27.524737,
+  "sec_per_image": 0.005585920810699463
+ }
+}

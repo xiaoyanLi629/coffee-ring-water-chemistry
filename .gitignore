@@ -1,0 +1,19 @@
+# raw data, caches and large derived data (on autodl-fs only)
+data/Table_*/
+data/derived/e2e_targets/
+data/derived/crystal_ds3/
+cache/
+# model outputs
+*.pt
+*.pth
+*.npz
+*.npy
+*.mp4
+*.zip
+# build and tool files
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+.DS_Store
+._*

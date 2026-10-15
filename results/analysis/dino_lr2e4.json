@@ -1,0 +1,1 @@
+{"note": "ViT baselines at the CNN learning rate 2e-4 (3 seeds, recipe CV fold-mean R2; make_tables.metrics)", "R2": "0.354", "vit_small_patch16_224_R2": "0.645"}

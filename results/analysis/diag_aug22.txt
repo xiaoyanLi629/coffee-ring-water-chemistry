@@ -1,0 +1,98 @@
+/autodl-fs/data/CNN-Vision-Transformer_Model_for_Elements_Concentration_Estimation_by_Coffee-Ring_Effect_Residue_Patterns/scripts/diag_aug22.py:12: RuntimeWarning: divide by zero encountered in divide
+  def r2(p, y): return 1 - ((p - y) ** 2).sum(0) / ((y - y.mean(0)) ** 2).sum(0)
+== per-fold MgSO4 / Mg / S on session folds
+sess_v10_s0 f0:+0.35 bias -0.28 sd(true) 0.60 | f1:+0.20 bias -0.42 sd(true) 0.60 | f2:+0.29 bias -0.27 sd(true) 0.52 | f3:-1.73 bias +0.24 sd(true) 0.19 | f4:+0.74 bias -0.13 sd(true) 0.56
+sess_v10_s1 f0:+0.47 bias -0.26 sd(true) 0.60 | f1:+0.15 bias -0.45 sd(true) 0.60 | f2:-0.09 bias -0.35 sd(true) 0.52 | f3:-0.29 bias +0.16 sd(true) 0.19 | f4:+0.75 bias -0.04 sd(true) 0.56
+sess_v10_s2 f0:+0.47 bias -0.20 sd(true) 0.60 | f1:+0.30 bias -0.38 sd(true) 0.60 | f2:+0.11 bias -0.29 sd(true) 0.52 | f3:-0.77 bias +0.20 sd(true) 0.19 | f4:+0.41 bias -0.31 sd(true) 0.56
+sess_v10_s3 f0:+0.42 bias -0.24 sd(true) 0.60 | f1:+0.22 bias -0.36 sd(true) 0.60 | f2:+0.22 bias -0.22 sd(true) 0.52 | f3:-1.88 bias +0.28 sd(true) 0.19 | f4:+0.71 bias +0.09 sd(true) 0.56
+sess_v10_s4 f0:+0.47 bias -0.22 sd(true) 0.60 | f1:+0.41 bias -0.33 sd(true) 0.60 | f2:+0.01 bias -0.32 sd(true) 0.52 | f3:-1.10 bias +0.19 sd(true) 0.19 | f4:+0.77 bias -0.12 sd(true) 0.56
+base_sess_convnext_tiny_s0 f0:+0.65 bias -0.06 sd(true) 0.60 | f1:-0.16 bias -0.41 sd(true) 0.60 | f2:-0.28 bias -0.11 sd(true) 0.52 | f3:-1.71 bias +0.26 sd(true) 0.19 | f4:+0.72 bias -0.04 sd(true) 0.56
+base_sess_tf_efficientnetv2_s_s0 f0:+0.54 bias -0.09 sd(true) 0.60 | f1:+0.04 bias -0.37 sd(true) 0.60 | f2:-0.41 bias -0.39 sd(true) 0.52 | f3:-1.14 bias +0.23 sd(true) 0.19 | f4:+0.32 bias -0.25 sd(true) 0.56
+
+== fold 3 (22 Aug) detail, sess_v10 seeds averaged
+n test 65 element R2 {'C': np.float32(-inf), 'Ca': np.float32(0.89), 'Cl': np.float32(0.89), 'Mg': np.float32(-0.94), 'Na': np.float32(-inf), 'O': np.float32(-1.26), 'S': np.float32(-0.92)} bias {'C': np.float32(-0.08), 'Ca': np.float32(-0.0), 'Cl': np.float32(0.0), 'Mg': np.float32(0.22), 'Na': np.float32(-0.08), 'O': np.float32(0.61), 'S': np.float32(0.21)}
+  MgSO4 0.25: n=25 pred 0.40±0.08  Mg pred 0.65 (true 0.50)  S pred 0.40 (true 0.25)
+  MgSO4 0.50: n=25 pred 0.76±0.17  Mg pred 1.01 (true 0.75)  S pred 0.76 (true 0.50)
+  MgSO4 0.75: n=15 pred 1.00±0.19  Mg pred 1.25 (true 1.00)  S pred 1.00 (true 0.75)
+  Spearman pred vs true MgSO4: 0.783
+
+== SEM settings per session for Table 4 and neighbours
+2021-08-14 T1 86 {'BEC': 86} mag {'50': 86} kV {'15.0': 86} wd {'10.0': 86} spot {'58': 86} px {'1.0': 86} eds {'1010x757': 86} MgSO4 {'0.25': 10, '0.5': 15, '0.75': 21, '1.0': 20, '2.0': 20}
+2021-08-15 T1 29 {'BEC': 29} mag {'50': 28, '40': 1} kV {'15.0': 29} wd {'10.0': 29} spot {'58': 29} px {'1.0': 28, '1.25': 1} eds {'1010x757': 29} MgSO4 {'0.25': 5, '0.5': 10, '0.75': 4, '1.0': 5, '2.0': 5}
+2021-08-16 T1 10 {'BEC': 10} mag {'50': 10} kV {'15.0': 10} wd {'10.0': 10} spot {'58': 10} px {'1.0': 10} eds {'1010x757': 10} MgSO4 {'0.25': 10}
+2021-08-16 T2 55 {'BEC': 55} mag {'50': 47, '45': 8} kV {'15.0': 55} wd {'10.0': 55} spot {'58': 55} px {'1.0': 47, '1.1111111111111112': 8} eds {'1010x757': 55} MgSO4 {'0.25': 15, '0.5': 15, '0.75': 10, '1.0': 10, '2.0': 5}
+2021-08-17 T2 50 {'BEC': 50} mag {'50': 35, '45': 15} kV {'15.0': 50} wd {'10.0': 50} spot {'58': 50} px {'1.0': 35, '1.1111111111111112': 15} eds {'1010x757': 50} MgSO4 {'0.75': 15, '1.0': 15, '2.0': 20}
+2021-08-19 T2 20 {'SEI': 20} mag {'50': 17, '43': 3} kV {'15.0': 20} wd {'10.0': 20} spot {'56': 1, '58': 19} px {'1.0': 17, '1.1627906976744187': 3} eds {'1010x757': 20} MgSO4 {'0.25': 10, '0.5': 10}
+2021-08-19 T5 32 {'SEI': 32} mag {'50': 32} kV {'15.0': 32} wd {'10.0': 32} spot {'58': 32} px {'1.0': 32} eds {'1010x757': 31, '909x682': 1} MgSO4 {'0.25': 25, '0.5': 7}
+2021-08-20 T5 23 {'SEI': 23} mag {'50': 23} kV {'15.0': 21, '10.0': 2} wd {'10.0': 23} spot {'58': 23} px {'1.0': 23} eds {'1010x757': 22, '1010x751': 1} MgSO4 {'0.5': 8, '1.0': 5, '2.0': 10}
+2021-08-21 T5 70 {'SEI': 70} mag {'50': 56, '45': 14} kV {'15.0': 70} wd {'10.0': 70} spot {'58': 70} px {'1.0': 56, '1.1111111111111112': 14} eds {'1048x786': 70} MgSO4 {'0.5': 10, '0.75': 25, '1.0': 20, '2.0': 15}
+2021-08-22 T4 65 {'SEI': 65} mag {'50': 32, '43': 10, '45': 11, '40': 12} kV {'15.0': 65} wd {'10.0': 65} spot {'58': 65} px {'1.0': 32, '1.1627906976744187': 10, '1.1111111111111112': 11, '1.25': 12} eds {'1010x758': 65} MgSO4 {'0.25': 25, '0.5': 25, '0.75': 15}
+2021-08-23 T3 15 {'SEI': 15} mag {'50': 15} kV {'15.0': 15} wd {'10.0': 15} spot {'58': 15} px {'1.0': 15} eds {'1010x758': 15} MgSO4 {'0.25': 15}
+2021-08-23 T4 60 {'SEI': 60} mag {'50': 40, '45': 12, '55': 2, '43': 6} kV {'15.0': 60} wd {'10.0': 60} spot {'58': 60} px {'1.0': 40, '1.1111111111111112': 12, '0.9090909090909091': 2, '1.1627906976744187': 6} eds {'1010x758': 60} MgSO4 {'0.75': 10, '1.0': 25, '2.0': 25}
+2021-08-24 T3 25 {'SEI': 25} mag {'45': 11, '50': 14} kV {'15.0': 25} wd {'10.0': 25} spot {'58': 25} px {'1.1111111111111112': 11, '1.0': 14} eds {'1010x758': 25} MgSO4 {'0.25': 10, '0.5': 15}
+2021-08-27 T3 77 {'BEC': 77} mag {'50': 53, '45': 24} kV {'15.0': 77} wd {'10.0': 77} spot {'58': 77} px {'1.0': 53, '1.1111111111111112': 24} eds {'1010x758': 77} MgSO4 {'0.5': 5, '0.75': 25, '1.0': 25, '2.0': 22}
+2021-08-28 T3 8 {'BEC': 8} mag {'50': 6, '45': 2} kV {'15.0': 8} wd {'10.0': 8} spot {'58': 8} px {'1.0': 6, '1.1111111111111112': 2} eds {'1010x758': 8} MgSO4 {'0.5': 5, '2.0': 3}
+
+== image statistics per session (mean over droplets): SEM mean/std, EDS mean intensity of Mg and S, and slope vs true level
+2021-08-14 T1 n= 86 SEM  115.8/ 41.6  Mg  12.5 S   7.1 Ca   5.6 Cl   4.7 Na  10.9 | slope S~MgSO4 +1.09 Mg~MgSO4 -3.20 Ca~CaCl2 +0.50
+2021-08-15 T1 n= 29 SEM  110.3/ 34.7  Mg  12.4 S   6.9 Ca   5.9 Cl   6.0 Na  11.6 | slope S~MgSO4 +3.01 Mg~MgSO4 +0.71 Ca~CaCl2 +0.85
+2021-08-16 T1 n= 10 SEM  109.6/ 28.1  Mg  12.8 S   5.9 Ca   6.2 Cl   5.1 Na  10.2 | slope S~MgSO4 +nan Mg~MgSO4 +nan Ca~CaCl2 -0.54
+2021-08-16 T2 n= 55 SEM  101.8/ 26.3  Mg  11.5 S   6.7 Ca   5.3 Cl   4.3 Na  10.6 | slope S~MgSO4 +1.28 Mg~MgSO4 +0.79 Ca~CaCl2 +0.45
+2021-08-17 T2 n= 50 SEM  109.6/ 30.4  Mg  11.9 S   6.9 Ca   5.0 Cl   6.2 Na  11.5 | slope S~MgSO4 +1.92 Mg~MgSO4 +0.40 Ca~CaCl2 +0.07
+2021-08-19 T2 n= 20 SEM  128.3/ 36.0  Mg  10.2 S   5.1 Ca   4.8 Cl   5.4 Na  11.5 | slope S~MgSO4 +0.28 Mg~MgSO4 -3.14 Ca~CaCl2 +0.49
+2021-08-19 T5 n= 32 SEM  116.4/ 38.3  Mg   4.8 S   5.7 Ca   5.1 Cl   4.0 Na  10.8 | slope S~MgSO4 +2.19 Mg~MgSO4 -2.56 Ca~CaCl2 +0.49
+2021-08-20 T5 n= 23 SEM  126.9/ 41.5  Mg   5.6 S   8.9 Ca   6.5 Cl   5.3 Na  14.2 | slope S~MgSO4 +2.52 Mg~MgSO4 +1.28 Ca~CaCl2 +1.23
+2021-08-21 T5 n= 70 SEM  128.2/ 37.8  Mg  11.9 S  10.1 Ca   8.4 Cl   5.6 Na  14.5 | slope S~MgSO4 +1.37 Mg~MgSO4 +6.27 Ca~CaCl2 -0.48
+2021-08-22 T4 n= 65 SEM  142.0/ 41.1  Mg  14.4 S   8.3 Ca   7.3 Cl   5.7 Na  15.6 | slope S~MgSO4 +2.37 Mg~MgSO4 -1.72 Ca~CaCl2 -0.66
+2021-08-23 T3 n= 15 SEM  140.3/ 40.4  Mg  14.5 S   9.1 Ca   7.7 Cl   4.3 Na  10.4 | slope S~MgSO4 +nan Mg~MgSO4 +nan Ca~CaCl2 +1.79
+2021-08-23 T4 n= 60 SEM  142.7/ 43.9  Mg  15.7 S  10.0 Ca   6.9 Cl   7.5 Na  19.3 | slope S~MgSO4 +2.56 Mg~MgSO4 +0.30 Ca~CaCl2 -1.31
+2021-08-24 T3 n= 25 SEM  147.8/ 44.2  Mg  13.7 S   8.4 Ca   7.1 Cl   5.7 Na  15.1 | slope S~MgSO4 +6.27 Mg~MgSO4 +15.32 Ca~CaCl2 +0.14
+2021-08-27 T3 n= 77 SEM  135.1/ 52.0  Mg  13.9 S   9.2 Ca   7.2 Cl   6.7 Na  17.8 | slope S~MgSO4 +1.65 Mg~MgSO4 -3.91 Ca~CaCl2 -0.18
+2021-08-28 T3 n=  8 SEM  143.3/ 53.4  Mg  10.9 S   7.7 Ca   6.4 Cl   5.8 Na  13.7 | slope S~MgSO4 +0.54 Mg~MgSO4 -3.76 Ca~CaCl2 -0.41
+
+== MgSO4 residual by (day, true level)
+('2021-08-14', 0.25) session-held-out +0.13  recipe-CV +0.23
+('2021-08-14', 0.5) session-held-out -0.01  recipe-CV +0.12
+('2021-08-14', 0.75) session-held-out -0.08  recipe-CV +0.05
+('2021-08-14', 1.0) session-held-out -0.38  recipe-CV -0.09
+('2021-08-14', 2.0) session-held-out -0.62  recipe-CV -0.51
+('2021-08-17', 0.75) session-held-out -0.30  recipe-CV -0.08
+('2021-08-17', 1.0) session-held-out -0.27  recipe-CV -0.10
+('2021-08-17', 2.0) session-held-out -0.32  recipe-CV -0.16
+('2021-08-20', 0.5) session-held-out -0.08  recipe-CV -0.08
+('2021-08-20', 1.0) session-held-out -0.46  recipe-CV -0.18
+('2021-08-20', 2.0) session-held-out -1.03  recipe-CV -0.63
+('2021-08-21', 0.5) session-held-out -0.16  recipe-CV +0.04
+('2021-08-21', 0.75) session-held-out -0.18  recipe-CV +0.07
+('2021-08-21', 1.0) session-held-out -0.10  recipe-CV +0.04
+('2021-08-21', 2.0) session-held-out -0.81  recipe-CV -0.73
+('2021-08-22', 0.25) session-held-out +0.15  recipe-CV +0.18
+('2021-08-22', 0.5) session-held-out +0.26  recipe-CV +0.18
+('2021-08-22', 0.75) session-held-out +0.25  recipe-CV +0.05
+('2021-08-27', 0.5) session-held-out +0.27  recipe-CV +0.34
+('2021-08-27', 0.75) session-held-out -0.07  recipe-CV +0.06
+('2021-08-27', 1.0) session-held-out -0.11  recipe-CV +0.01
+('2021-08-27', 2.0) session-held-out -0.24  recipe-CV -0.30
+('2021-08-28', 0.5) session-held-out +0.12  recipe-CV +0.33
+('2021-08-28', 2.0) session-held-out -0.30  recipe-CV -0.10
+
+== 22 Aug MgSO4 residual by magnification, session-held-out (sess_v10 seeds)
+  40x: n=12 mean residual +0.15
+  43x: n=10 mean residual +0.18
+  45x: n=11 mean residual +0.16
+  50x: n=32 mean residual +0.27
+% generated by scripts/diag_aug22.py -- do not edit
+\newcommand{\AugFullMAE}{0.22}
+\newcommand{\AugFullMAEother}{0.33}
+\newcommand{\AugFullSpear}{0.86}
+\newcommand{\AugFullRsq}{$-$1.2}
+\newcommand{\AugSd}{0.19}
+\newcommand{\AugSdOther}{0.52--0.60}
+\newcommand{\AugConvNeXtMAE}{0.26}
+\newcommand{\AugConvNeXtMAEother}{0.33}
+\newcommand{\AugConvNeXtSpear}{0.74}
+\newcommand{\AugConvNeXtRsq}{$-$1.8}
+\newcommand{\AugResidHeld}{+0.26}
+\newcommand{\AugResidCV}{+0.11}
+\newcommand{\AugResidOther}{$-$0.10}
+
