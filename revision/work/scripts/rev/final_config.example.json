@@ -1,0 +1,19 @@
+{
+ "note": "EXAMPLE ONLY. Write the real one with --config_from_selection after eval_select.py has locked the selection.",
+ "main": "C0",
+ "baseline_variants": {
+  "swin_tiny_patch4_window7_224": "C0",
+  "convnext_tiny": "C0",
+  "vit_small_patch14_dinov2": "C0"
+ },
+ "nested_formal_needed": {},
+ "baseline_mode": "retrain_all",
+ "session_detach": true,
+ "group_overrides": {},
+ "skip_baseline_groups": [
+  "base_lr3e5_vit_small_patch16_224",
+  "base_sess_lr3e5_vit_small_patch16_224",
+  "base_vit_small_patch14_dinov2",
+  "base_sess_vit_small_patch14_dinov2"
+ ]
+}

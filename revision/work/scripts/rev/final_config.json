@@ -1,0 +1,27 @@
+{
+ "selection": {
+  "path": "results/rev_eval/selection.json",
+  "sha256": "7ad4cca9d3cc78977adcc3a8412fcacaed7ccbc49bb28a2ec87fb03826f29c57",
+  "created": "2026-11-27T09:34:38+08:00"
+ },
+ "main": "C3",
+ "baseline_variants": {
+  "swin_tiny_patch4_window7_224": "C0",
+  "convnext_tiny": "C0",
+  "vit_small_patch14_dinov2": "C0"
+ },
+ "nested_formal_needed": {
+  "C0": [
+   1
+  ]
+ },
+ "baseline_mode": "retrain_all",
+ "session_detach": true,
+ "group_overrides": {},
+ "skip_baseline_groups": [
+  "base_lr3e5_vit_small_patch16_224",
+  "base_sess_lr3e5_vit_small_patch16_224",
+  "base_vit_small_patch14_dinov2",
+  "base_sess_vit_small_patch14_dinov2"
+ ]
+}

@@ -1,0 +1,1447 @@
+{
+ "created": "2026-11-30T00:05:34+08:00",
+ "version": "mg-1",
+ "protocol": {
+  "path": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/PROTOCOL.md",
+  "found": true,
+  "sha256": "b07b4982424ccd6a5474ae71a4fe3a421109cd14a31e2affd7e9e1d8d2416faa",
+  "recorded_sha256": [
+   "6ad6f07a608d1bea9f04fc16881dab5dfb1e112cf47669c413eb3f540fe79a03",
+   "becfba2bd9d294d8c92e6d66e8d81043b31d29cd788478727f4cdd1e34d6b851",
+   "ea8f27739ae6b59930f9f00fb9856e6909b401ad3c959abafcae0ccc27a0cbe9",
+   "4475bd47f5e83bd62a2592f94d46fd3cbf86126961e912a90413656db9d8179c",
+   "52bf3ff8d958c7d95e649a315b76b243b32f6831c10ea10cab2e18655ed5d291",
+   "ecd89b4ff8951babef41afdf025a7cfe94708585ee6ded82000cb3e6cec59469",
+   "70363629132cb6ffbe688daf1c153883c253d32707fb46b7e8b9618c848070e6",
+   "0332578e7b8482574c134e45a1bedb23722701ed03b4fac5a8a2a22786740d8d",
+   "b6a396c97910bf5091bbe8c4d48f934d6337ebb722164fe560e1b6e9fa42e1e5",
+   "57259f2c554fdf626adcfaf9274b5bcc79e74ac5da8a4d81d2a4fce95de4e01d",
+   "6813c5d685414614c08c544b9776933d98ca7c4f49e70177888bf6c594f7388b",
+   "33056b81b0addcc67fdbc9177722db66ca8d7564e010a88497ecef0acb7ccc8b",
+   "0bcb72a57de04c6081a501c12a44c015fc0c984481fbee30c86202313556a6dd",
+   "05eadc2334c358de8773081f757554382afb7560b1536f39702febf262a42ac7",
+   "5d25b805ae008400cc0f64a6e4d1e9a92dcf353e467673484ca68ae849eaed4d",
+   "73d0fdc13f3ffbbae925632941b6d882f8fc4fa2e3ccb56cec7ff4f0c78bbbcc",
+   "d7dcb68859f26a6365c780bdbcd7c9f62cd6a173ad5e6581aa6e4d6e4762696a",
+   "9954492b930c28b918bb15637176b48470a352c5e80d4050a980e92060feb273",
+   "b07b4982424ccd6a5474ae71a4fe3a421109cd14a31e2affd7e9e1d8d2416faa"
+  ],
+  "matches_last_recorded": true
+ },
+ "selftest": false,
+ "n_boot": 1000,
+ "reader": {
+  "part": "test",
+  "folds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "n_droplets": 625,
+  "conditions": {
+   "original": {
+    "label": "original maps",
+    "R2_MgSO4": 0.8508632947542104
+   },
+   "blur1": {
+    "label": "Mg and S blurred, sigma 1",
+    "R2_MgSO4": 0.8415622999118657,
+    "minus_original": {
+     "delta": -0.0093009948423447,
+     "ci95": [
+      -0.031187717007443532,
+      0.0013401280667225028
+     ]
+    }
+   },
+   "blur2": {
+    "label": "Mg and S blurred, sigma 2",
+    "R2_MgSO4": 0.8353249069727593,
+    "minus_original": {
+     "delta": -0.015538387781451113,
+     "ci95": [
+      -0.03406544335841032,
+      -0.005024791869789058
+     ]
+    }
+   },
+   "blur4": {
+    "label": "Mg and S blurred, sigma 4",
+    "R2_MgSO4": 0.825584515501572,
+    "minus_original": {
+     "delta": -0.02527877925263844,
+     "ci95": [
+      -0.04955207017376567,
+      -0.011273550320896778
+     ]
+    }
+   },
+   "blur8": {
+    "label": "Mg and S blurred, sigma 8",
+    "R2_MgSO4": 0.8074141805151618,
+    "minus_original": {
+     "delta": -0.043449114239048625,
+     "ci95": [
+      -0.07548221359740202,
+      -0.023272201526086358
+     ]
+    }
+   },
+   "flat_Mg": {
+    "label": "Mg replaced by inside / outside means",
+    "R2_MgSO4": 0.8442716580921653,
+    "minus_original": {
+     "delta": -0.006591636662045097,
+     "ci95": [
+      -0.01955401394306137,
+      0.0012658565304955818
+     ]
+    }
+   },
+   "flat_S": {
+    "label": "S replaced by inside / outside means",
+    "R2_MgSO4": 0.8195967754687075,
+    "minus_original": {
+     "delta": -0.03126651928550295,
+     "ci95": [
+      -0.09349843337156438,
+      -0.010852833887233872
+     ]
+    }
+   },
+   "flat_Mg_S": {
+    "label": "Mg and S replaced by inside / outside means",
+    "R2_MgSO4": 0.8184018525700697,
+    "minus_original": {
+     "delta": -0.03246144218414071,
+     "ci95": [
+      -0.08953479294072131,
+      -0.010901378625817339
+     ]
+    }
+   }
+  },
+  "n_empty_or_full_mask": 0,
+  "mask_fraction_median": 0.34731744260204084,
+  "reproduction": [
+   {
+    "compared": "stored pred_test.npz (identity forward)",
+    "mean_abs_diff_sd": 0.000201923821804764,
+    "max_abs_diff_sd": 0.0010418542939505005
+   },
+   {
+    "compared": "stored pred_test.npz (identity forward)",
+    "mean_abs_diff_sd": 0.0002974806764352332,
+    "max_abs_diff_sd": 0.0017384506602924313
+   },
+   {
+    "compared": "stored pred_test.npz (identity forward)",
+    "mean_abs_diff_sd": 0.00024383042283974496,
+    "max_abs_diff_sd": 0.0012894908659183237
+   },
+   {
+    "compared": "stored pred_test.npz (identity forward)",
+    "mean_abs_diff_sd": 0.0002051992372395033,
+    "max_abs_diff_sd": 0.0012515295414123506
+   },
+   {
+    "compared": "stored pred_test.npz (identity forward)",
+    "mean_abs_diff_sd": 0.00028715267687489055,
+    "max_abs_diff_sd": 0.0017969580810660653
+   }
+  ],
+  "agreement_with_tta_reference": [
+   {
+    "fold": 0,
+    "max_abs_diff_mM": 1.9073486328125e-06
+   },
+   {
+    "fold": 1,
+    "max_abs_diff_mM": 1.9073486328125e-06
+   },
+   {
+    "fold": 2,
+    "max_abs_diff_mM": 1.9073486328125e-06
+   },
+   {
+    "fold": 3,
+    "max_abs_diff_mM": 1.9073486328125e-06
+   },
+   {
+    "fold": 4,
+    "max_abs_diff_mM": 1.9073486328125e-06
+   }
+  ],
+  "caveats": [
+   "读出器没有重训，模糊和压平后的输入偏离其训练分布，指标变化同时包含分布偏移。",
+   "液滴内外比值特征假设逐图灰度拉伸只是乘性缩放，该前提未核实，核实前不写成机制解释。"
+  ]
+ },
+ "probes": {
+  "n_droplets": 625,
+  "runs": [
+   "main_recipe_s0",
+   "main_recipe_s1",
+   "main_recipe_s2",
+   "main_recipe_s3",
+   "main_recipe_s4"
+  ],
+  "alphas": [
+   0.001,
+   0.01,
+   0.1,
+   1.0,
+   10.0,
+   100.0,
+   1000.0
+  ],
+  "feature_sets": {
+   "inside": "inside means (log) + log area",
+   "ratio": "inside / outside log ratios + log area",
+   "outside": "outside means (log) only"
+  },
+  "eps": 0.001,
+  "summary": {
+   "inside": {
+    "reference": {
+     "NaHCO3": 0.6690808661259735,
+     "CaCl2": 0.5503969426628085,
+     "MgSO4": 0.53722407359521
+    },
+    "predicted": {
+     "NaHCO3": 0.6818343878578951,
+     "CaCl2": 0.3658612639253292,
+     "MgSO4": 0.38903011188976544
+    },
+    "predicted_seeds": {
+     "main_recipe_s0": {
+      "NaHCO3": 0.7075465311749918,
+      "CaCl2": 0.40723028054208416,
+      "MgSO4": 0.38282206794284435
+     },
+     "main_recipe_s1": {
+      "NaHCO3": 0.6757450112914132,
+      "CaCl2": 0.35215790929433066,
+      "MgSO4": 0.39135943472401347
+     },
+     "main_recipe_s2": {
+      "NaHCO3": 0.6973880364953372,
+      "CaCl2": 0.2941430133991105,
+      "MgSO4": 0.3613240700535738
+     },
+     "main_recipe_s3": {
+      "NaHCO3": 0.6748767426650939,
+      "CaCl2": 0.38096768933110353,
+      "MgSO4": 0.39082122937391767
+     },
+     "main_recipe_s4": {
+      "NaHCO3": 0.6536156176626395,
+      "CaCl2": 0.3948074270600171,
+      "MgSO4": 0.4188237573544777
+     }
+    }
+   },
+   "ratio": {
+    "reference": {
+     "NaHCO3": 0.7348745784621847,
+     "CaCl2": 0.7875556917605048,
+     "MgSO4": 0.7844184176637535
+    },
+    "predicted": {
+     "NaHCO3": 0.6483078359921322,
+     "CaCl2": -0.03249206223041638,
+     "MgSO4": 0.2970445967503753
+    },
+    "predicted_seeds": {
+     "main_recipe_s0": {
+      "NaHCO3": 0.6270019710077642,
+      "CaCl2": -0.10316255201666591,
+      "MgSO4": 0.21376942932196438
+     },
+     "main_recipe_s1": {
+      "NaHCO3": 0.6557510675714081,
+      "CaCl2": -0.049124903233208596,
+      "MgSO4": 0.3822310511226708
+     },
+     "main_recipe_s2": {
+      "NaHCO3": 0.6776444616172244,
+      "CaCl2": 0.08397937363913881,
+      "MgSO4": 0.22295997299746154
+     },
+     "main_recipe_s3": {
+      "NaHCO3": 0.6535032505452466,
+      "CaCl2": -0.11760532065369692,
+      "MgSO4": 0.28222817504387343
+     },
+     "main_recipe_s4": {
+      "NaHCO3": 0.6276384292190175,
+      "CaCl2": 0.023453091112350676,
+      "MgSO4": 0.38403435526590673
+     }
+    }
+   },
+   "outside": {
+    "reference": {
+     "NaHCO3": 0.31856437896079504,
+     "CaCl2": 0.14075751093888433,
+     "MgSO4": 0.20871573101208832
+    },
+    "predicted": {
+     "NaHCO3": -1.5468637511139878,
+     "CaCl2": -0.23246581035392996,
+     "MgSO4": -0.2951762337952778
+    },
+    "predicted_seeds": {
+     "main_recipe_s0": {
+      "NaHCO3": -0.6542776741979182,
+      "CaCl2": -0.016085300047909958,
+      "MgSO4": -0.09994085501719034
+     },
+     "main_recipe_s1": {
+      "NaHCO3": -1.6211538514599333,
+      "CaCl2": -0.018055128798287988,
+      "MgSO4": -0.2615270990453387
+     },
+     "main_recipe_s2": {
+      "NaHCO3": -2.075701083410733,
+      "CaCl2": -0.021327697772792597,
+      "MgSO4": -0.18834109936657378
+     },
+     "main_recipe_s3": {
+      "NaHCO3": -0.8303645966582751,
+      "CaCl2": -0.4014086771853334,
+      "MgSO4": -0.2958932058661764
+     },
+     "main_recipe_s4": {
+      "NaHCO3": -2.552821549843079,
+      "CaCl2": -0.7054522479653259,
+      "MgSO4": -0.6301789096811096
+     }
+    }
+   }
+  },
+  "per_source": {
+   "reference": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.6690808661259735,
+      "CaCl2": 0.5503969426628085,
+      "MgSO4": 0.53722407359521
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       100.0,
+       0.001,
+       0.001
+      ],
+      "CaCl2": [
+       10.0,
+       100.0,
+       100.0,
+       100.0,
+       0.1
+      ],
+      "MgSO4": [
+       0.001,
+       0.001,
+       0.001,
+       0.001,
+       10.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.6968106490467629,
+       0.6364561147865895,
+       0.6386578468826123,
+       0.6628805097918464,
+       0.7105992101220567
+      ],
+      "CaCl2": [
+       0.6263369377976554,
+       0.363606102512363,
+       0.5154509188136986,
+       0.7203678818206911,
+       0.526222872369634
+      ],
+      "MgSO4": [
+       0.6216529217371081,
+       0.6010531447621714,
+       0.4311234144121524,
+       0.5762150665287504,
+       0.4560758205358675
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.7348745784621847,
+      "CaCl2": 0.7875556917605048,
+      "MgSO4": 0.7844184176637535
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       10.0,
+       0.001,
+       100.0,
+       10.0
+      ],
+      "CaCl2": [
+       100.0,
+       10.0,
+       100.0,
+       100.0,
+       0.001
+      ],
+      "MgSO4": [
+       10.0,
+       0.001,
+       10.0,
+       100.0,
+       10.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7294412937234657,
+       0.7868995188347049,
+       0.6979635821048709,
+       0.6768754287816316,
+       0.7831930688662512
+      ],
+      "CaCl2": [
+       0.7421291646764436,
+       0.6729356658442498,
+       0.7680155616191522,
+       0.8777243057576203,
+       0.8769737609050582
+      ],
+      "MgSO4": [
+       0.7967397518374442,
+       0.8333556407215608,
+       0.7092619369133055,
+       0.7047995013448156,
+       0.8779352575016411
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": 0.31856437896079504,
+      "CaCl2": 0.14075751093888433,
+      "MgSO4": 0.20871573101208832
+     },
+     "alpha": {
+      "NaHCO3": [
+       10.0,
+       100.0,
+       100.0,
+       1000.0,
+       10.0
+      ],
+      "CaCl2": [
+       0.001,
+       100.0,
+       1000.0,
+       100.0,
+       0.001
+      ],
+      "MgSO4": [
+       1000.0,
+       0.001,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.4867535141138084,
+       0.28199145393632497,
+       0.36633874169673886,
+       0.13014908671274283,
+       0.3275890983443601
+      ],
+      "CaCl2": [
+       0.08848601817141577,
+       0.11401117482457168,
+       0.09833614717273542,
+       0.13734526059727015,
+       0.26560895392842865
+      ],
+      "MgSO4": [
+       0.17731339165540239,
+       0.24748317877424564,
+       0.2549787392275529,
+       0.33613512964457504,
+       0.027668215758665626
+      ]
+     }
+    }
+   },
+   "main_recipe_s0": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.7075465311749918,
+      "CaCl2": 0.40723028054208416,
+      "MgSO4": 0.38282206794284435
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       10.0,
+       10.0
+      ],
+      "CaCl2": [
+       0.001,
+       100.0,
+       100.0,
+       1000.0,
+       10.0
+      ],
+      "MgSO4": [
+       0.001,
+       0.001,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7185001227843089,
+       0.7539685599302794,
+       0.545936875107307,
+       0.6859540731217313,
+       0.8333730249313323
+      ],
+      "CaCl2": [
+       0.6565092236948344,
+       0.3507312842865552,
+       0.2996690074845745,
+       0.1875471390376896,
+       0.5416947482067671
+      ],
+      "MgSO4": [
+       0.3752445702431588,
+       0.4275489932682468,
+       0.4172518678077177,
+       0.45854418584935897,
+       0.2355207225457394
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.6270019710077642,
+      "CaCl2": -0.10316255201666591,
+      "MgSO4": 0.21376942932196438
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       0.001,
+       10.0
+      ],
+      "CaCl2": [
+       1000.0,
+       100.0,
+       100.0,
+       1000.0,
+       1.0
+      ],
+      "MgSO4": [
+       100.0,
+       0.001,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.6999209799545745,
+       0.667649134370432,
+       0.5713697731976785,
+       0.62900616777618,
+       0.5670637997399564
+      ],
+      "CaCl2": [
+       0.27682274257550665,
+       -0.07593520645729335,
+       0.0748012481237128,
+       0.1394022176087747,
+       -0.9309037619340303
+      ],
+      "MgSO4": [
+       0.3239326912536562,
+       0.5150795543105737,
+       0.14351495890997856,
+       -0.18563733290797946,
+       0.2719572750435929
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": -0.6542776741979182,
+      "CaCl2": -0.016085300047909958,
+      "MgSO4": -0.09994085501719034
+     },
+     "alpha": {
+      "NaHCO3": [
+       0.001,
+       0.001,
+       1.0,
+       10.0,
+       0.001
+      ],
+      "CaCl2": [
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0
+      ],
+      "MgSO4": [
+       1000.0,
+       10.0,
+       1.0,
+       1000.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.47325202737792293,
+       -0.3030174073569818,
+       -2.3756873042597806,
+       0.3717772201138059,
+       -1.437712906864557
+      ],
+      "CaCl2": [
+       0.004718578503165705,
+       -0.026419057648016997,
+       -0.018873271768929945,
+       -0.03373925369233555,
+       -0.006113495633432997
+      ],
+      "MgSO4": [
+       0.0006345718001642409,
+       -0.14812235685272745,
+       -0.32163273366951484,
+       0.01185113613637434,
+       -0.04243489250024801
+      ]
+     }
+    }
+   },
+   "main_recipe_s1": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.6757450112914132,
+      "CaCl2": 0.35215790929433066,
+      "MgSO4": 0.39135943472401347
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       1.0,
+       100.0
+      ],
+      "CaCl2": [
+       10.0,
+       100.0,
+       100.0,
+       1000.0,
+       100.0
+      ],
+      "MgSO4": [
+       1.0,
+       10.0,
+       0.001,
+       100.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7345344247252257,
+       0.7325374061203115,
+       0.5006720961654438,
+       0.638656436258922,
+       0.7723246931871628
+      ],
+      "CaCl2": [
+       0.46005075598365797,
+       0.29157393316003344,
+       0.25885745263932813,
+       0.2547468454995335,
+       0.49556055918910025
+      ],
+      "MgSO4": [
+       0.3822735573418389,
+       0.4239463348503201,
+       0.41321303113331087,
+       0.5467425692037573,
+       0.19062168109084032
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.6557510675714081,
+      "CaCl2": -0.049124903233208596,
+      "MgSO4": 0.3822310511226708
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       10.0,
+       100.0
+      ],
+      "CaCl2": [
+       100.0,
+       100.0,
+       100.0,
+       1000.0,
+       10.0
+      ],
+      "MgSO4": [
+       0.001,
+       10.0,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7058235731151388,
+       0.670003925571545,
+       0.574300462442159,
+       0.6422669539816872,
+       0.6863604227465103
+      ],
+      "CaCl2": [
+       0.3980578223915182,
+       -0.04394717914299262,
+       0.1046645379138299,
+       0.19992488598994484,
+       -0.9043245833183433
+      ],
+      "MgSO4": [
+       0.3018473942252622,
+       0.4672669544184074,
+       0.37965942209530057,
+       0.4850332836626692,
+       0.27734820121171466
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": -1.6211538514599333,
+      "CaCl2": -0.018055128798287988,
+      "MgSO4": -0.2615270990453387
+     },
+     "alpha": {
+      "NaHCO3": [
+       0.001,
+       100.0,
+       1.0,
+       0.001,
+       10.0
+      ],
+      "CaCl2": [
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0
+      ],
+      "MgSO4": [
+       1000.0,
+       10.0,
+       10.0,
+       1000.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.14223853320462476,
+       0.10807380633327535,
+       -1.288051378898892,
+       0.26171672228588216,
+       -7.329746940224556
+      ],
+      "CaCl2": [
+       -0.0002139704575845336,
+       -0.04011011516791996,
+       -0.004265960971373994,
+       -0.046570644897740765,
+       0.0008850475031793037
+      ],
+      "MgSO4": [
+       -0.032208502914911064,
+       -0.8647995427524042,
+       -0.3765456811678942,
+       0.019439545287170734,
+       -0.05352131367865476
+      ]
+     }
+    }
+   },
+   "main_recipe_s2": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.6973880364953372,
+      "CaCl2": 0.2941430133991105,
+      "MgSO4": 0.3613240700535738
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       10.0,
+       10.0,
+       10.0,
+       10.0
+      ],
+      "CaCl2": [
+       100.0,
+       100.0,
+       100.0,
+       1000.0,
+       10.0
+      ],
+      "MgSO4": [
+       0.001,
+       0.001,
+       0.001,
+       10.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7404880547909274,
+       0.7459447050826249,
+       0.5072619756715064,
+       0.6577113523403353,
+       0.8355340945912924
+      ],
+      "CaCl2": [
+       0.29593832959843336,
+       0.20512118930141,
+       0.2210246462255161,
+       0.2521510682699555,
+       0.4964798336002376
+      ],
+      "MgSO4": [
+       0.341454861732853,
+       0.28713694166861126,
+       0.38814649551785185,
+       0.602971470531617,
+       0.18691058081693612
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.6776444616172244,
+      "CaCl2": 0.08397937363913881,
+      "MgSO4": 0.22295997299746154
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       0.001,
+       0.001,
+       1.0
+      ],
+      "CaCl2": [
+       1000.0,
+       100.0,
+       100.0,
+       1000.0,
+       1.0
+      ],
+      "MgSO4": [
+       10.0,
+       10.0,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7119382892021108,
+       0.7057580848736629,
+       0.6287001730154964,
+       0.6282715764733307,
+       0.7135541845215212
+      ],
+      "CaCl2": [
+       0.33575922982800377,
+       -0.0030052043330921485,
+       0.29032392573975874,
+       0.22259523517218527,
+       -0.4257763182111616
+      ],
+      "MgSO4": [
+       -0.04382311295086749,
+       0.42014098265005606,
+       0.21884600948339383,
+       0.30276980000671794,
+       0.21686618579800743
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": -2.075701083410733,
+      "CaCl2": -0.021327697772792597,
+      "MgSO4": -0.18834109936657378
+     },
+     "alpha": {
+      "NaHCO3": [
+       0.001,
+       1.0,
+       10.0,
+       0.001,
+       1.0
+      ],
+      "CaCl2": [
+       1000.0,
+       0.001,
+       1000.0,
+       1000.0,
+       1000.0
+      ],
+      "MgSO4": [
+       1000.0,
+       10.0,
+       0.001,
+       1000.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.2777745097508194,
+       0.15753286235178665,
+       -0.5459864800984429,
+       -0.009674569679590794,
+       -10.258151739378237
+      ],
+      "CaCl2": [
+       0.03502956018245407,
+       -0.06625587684664236,
+       -0.0028119064575240493,
+       -0.03826539229724202,
+       -0.03433487344500863
+      ],
+      "MgSO4": [
+       -0.012697683253944714,
+       -0.5605239669841486,
+       -0.34956717375417834,
+       0.01329950661286361,
+       -0.03221617945346078
+      ]
+     }
+    }
+   },
+   "main_recipe_s3": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.6748767426650939,
+      "CaCl2": 0.38096768933110353,
+      "MgSO4": 0.39082122937391767
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       10.0,
+       1.0,
+       10.0,
+       10.0
+      ],
+      "CaCl2": [
+       10.0,
+       100.0,
+       100.0,
+       1000.0,
+       0.001
+      ],
+      "MgSO4": [
+       10.0,
+       10.0,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7150815573586228,
+       0.7403956811813817,
+       0.4256014892045622,
+       0.6617337653680604,
+       0.8315712202128431
+      ],
+      "CaCl2": [
+       0.5585370598461094,
+       0.37216604174980505,
+       0.21946215981538686,
+       0.20460673987600864,
+       0.5500664453682078
+      ],
+      "MgSO4": [
+       0.42546828351217547,
+       0.4150396576482094,
+       0.4733544531309768,
+       0.40845044226729665,
+       0.23179331031092998
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.6535032505452466,
+      "CaCl2": -0.11760532065369692,
+      "MgSO4": 0.28222817504387343
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       1.0,
+       10.0
+      ],
+      "CaCl2": [
+       100.0,
+       100.0,
+       100.0,
+       1000.0,
+       0.001
+      ],
+      "MgSO4": [
+       100.0,
+       0.001,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7398116902351375,
+       0.6798645426140233,
+       0.4836659634753424,
+       0.6912183092057806,
+       0.672955747195949
+      ],
+      "CaCl2": [
+       0.45144243738489276,
+       -0.1027721285764529,
+       0.14142719028382134,
+       0.1452351928089588,
+       -1.2233592951697045
+      ],
+      "MgSO4": [
+       0.38646311409266054,
+       0.4920138559605898,
+       0.3476577340331377,
+       -0.07823051229502531,
+       0.26323668342800455
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": -0.8303645966582751,
+      "CaCl2": -0.4014086771853334,
+      "MgSO4": -0.2958932058661764
+     },
+     "alpha": {
+      "NaHCO3": [
+       0.001,
+       0.001,
+       1.0,
+       0.001,
+       0.001
+      ],
+      "CaCl2": [
+       1000.0,
+       0.001,
+       1000.0,
+       1000.0,
+       1000.0
+      ],
+      "MgSO4": [
+       1000.0,
+       100.0,
+       1.0,
+       1000.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.5760210953524683,
+       -0.2946345338200571,
+       -0.6059407839903923,
+       -0.6831000769450761,
+       -3.144168683888318
+      ],
+      "CaCl2": [
+       0.014040698365912596,
+       -1.9897550745082158,
+       -0.00038874461860971543,
+       -0.03864602162343922,
+       0.007705756457685009
+      ],
+      "MgSO4": [
+       -0.016126306496416554,
+       -0.1613345801642112,
+       -1.2319017134118777,
+       0.012754590188672754,
+       -0.08285801944704918
+      ]
+     }
+    }
+   },
+   "main_recipe_s4": {
+    "n_empty_mask": 0,
+    "n_full_mask": 0,
+    "inside": {
+     "R2": {
+      "NaHCO3": 0.6536156176626395,
+      "CaCl2": 0.3948074270600171,
+      "MgSO4": 0.4188237573544777
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       10.0,
+       10.0,
+       10.0
+      ],
+      "CaCl2": [
+       1.0,
+       100.0,
+       100.0,
+       1000.0,
+       0.001
+      ],
+      "MgSO4": [
+       10.0,
+       10.0,
+       0.001,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.6744435852361583,
+       0.7278195644650518,
+       0.5072784127172587,
+       0.5323607960378736,
+       0.826175729856855
+      ],
+      "CaCl2": [
+       0.4656529236659781,
+       0.36278417380368266,
+       0.32279598947244226,
+       0.20762494435410161,
+       0.6151791040038808
+      ],
+      "MgSO4": [
+       0.4147091063300261,
+       0.42615677545651254,
+       0.43915086311060403,
+       0.5950622746599596,
+       0.21903976721528629
+      ]
+     }
+    },
+    "ratio": {
+     "R2": {
+      "NaHCO3": 0.6276384292190175,
+      "CaCl2": 0.023453091112350676,
+      "MgSO4": 0.38403435526590673
+     },
+     "alpha": {
+      "NaHCO3": [
+       100.0,
+       100.0,
+       0.001,
+       0.001,
+       0.001
+      ],
+      "CaCl2": [
+       100.0,
+       100.0,
+       100.0,
+       1000.0,
+       0.001
+      ],
+      "MgSO4": [
+       10.0,
+       0.001,
+       0.001,
+       10.0,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       0.7161948213460307,
+       0.6806007785520289,
+       0.4343401608742359,
+       0.6435908561989958,
+       0.6634655291237956
+      ],
+      "CaCl2": [
+       0.4003498393416385,
+       -0.021334834248040613,
+       0.23834360505290175,
+       0.1685224031597139,
+       -0.6686155577444601
+      ],
+      "MgSO4": [
+       0.3877400156913102,
+       0.2475970987907663,
+       0.3935848111317226,
+       0.5974866041249727,
+       0.2937632465907618
+      ]
+     }
+    },
+    "outside": {
+     "R2": {
+      "NaHCO3": -2.552821549843079,
+      "CaCl2": -0.7054522479653259,
+      "MgSO4": -0.6301789096811096
+     },
+     "alpha": {
+      "NaHCO3": [
+       1.0,
+       10.0,
+       10.0,
+       0.001,
+       0.001
+      ],
+      "CaCl2": [
+       1000.0,
+       0.001,
+       1000.0,
+       1000.0,
+       1000.0
+      ],
+      "MgSO4": [
+       1000.0,
+       0.001,
+       1.0,
+       0.001,
+       1000.0
+      ]
+     },
+     "fold_R2": {
+      "NaHCO3": [
+       -0.5701668407877067,
+       -4.7746630950904425,
+       0.21834844509212348,
+       -0.5623426730733865,
+       -7.075283585355983
+      ],
+      "CaCl2": [
+       0.0152388225804998,
+       -3.5009738044283925,
+       -0.005111037050580691,
+       -0.035422795848941924,
+       -0.0009924250792141542
+      ],
+      "MgSO4": [
+       -0.0058570111329252494,
+       -0.6108476887162271,
+       -0.9917166564996616,
+       -1.5187794423442136,
+       -0.02369374971252025
+      ]
+     }
+    }
+   }
+  },
+  "ratio_correlation": {
+   "C": {
+    "r": 0.1784297005419706,
+    "per_fold": [
+     0.16198745608118167,
+     0.28463480294099164,
+     0.048461715756763835,
+     0.109047882414353,
+     0.28801664551656303
+    ],
+    "n_folds_undefined": 0
+   },
+   "Ca": {
+    "r": 0.1768245323923153,
+    "per_fold": [
+     0.1617019918142823,
+     0.20037279149816004,
+     0.13274940539676125,
+     0.39405080627594247,
+     -0.004752333023569563
+    ],
+    "n_folds_undefined": 0
+   },
+   "Cl": {
+    "r": 0.3337541296005246,
+    "per_fold": [
+     0.169980606314387,
+     0.2719148983395824,
+     0.3366870230892922,
+     0.4847873041104608,
+     0.4054008161489005
+    ],
+    "n_folds_undefined": 0
+   },
+   "Mg": {
+    "r": 0.7040158723695699,
+    "per_fold": [
+     0.7947186964135098,
+     0.8242072862374868,
+     0.7265062705033742,
+     0.4194993329508298,
+     0.7551477757426487
+    ],
+    "n_folds_undefined": 0
+   },
+   "Na": {
+    "r": 0.8853013072882995,
+    "per_fold": [
+     0.8493958001241874,
+     0.9172626975863862,
+     0.8891272646880534,
+     0.8970829807439191,
+     0.8736377932989514
+    ],
+    "n_folds_undefined": 0
+   },
+   "O": {
+    "r": 0.7893273065377243,
+    "per_fold": [
+     0.8075517885725565,
+     0.8126691429848151,
+     0.7353491751713243,
+     0.8051188920529976,
+     0.7859475339069277
+    ],
+    "n_folds_undefined": 0
+   },
+   "S": {
+    "r": 0.7970184975573156,
+    "per_fold": [
+     0.8121935473565056,
+     0.7182701275807586,
+     0.8529200083688497,
+     0.8164687581668625,
+     0.7852400463136014
+    ],
+    "n_folds_undefined": 0
+   }
+  },
+  "map_files": {
+   "main_recipe_s0": [
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold0/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold0/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold1/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold1/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold2/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold2/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold3/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold3/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold4/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s0/fold4/maps224.npz"
+   ],
+   "main_recipe_s1": [
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold0/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold0/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold1/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold1/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold2/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold2/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold3/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold3/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold4/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s1/fold4/maps224.npz"
+   ],
+   "main_recipe_s2": [
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold0/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold0/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold1/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold1/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold2/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold2/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold3/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold3/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold4/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s2/fold4/maps224.npz"
+   ],
+   "main_recipe_s3": [
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold0/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold0/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold1/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold1/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold2/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold2/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold3/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold3/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold4/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s3/fold4/maps224.npz"
+   ],
+   "main_recipe_s4": [
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold0/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold0/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold1/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold1/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold2/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold2/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold3/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold3/maps224.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold4/identity.npz",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/main_recipe_s4/fold4/maps224.npz"
+   ]
+  }
+ }
+}

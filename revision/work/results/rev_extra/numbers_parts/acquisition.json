@@ -1,0 +1,417 @@
+{
+ "macros": {
+  "SpearAugSixteen": {
+   "value": 0.6204545454545455,
+   "tex": "0.62",
+   "source": {
+    "definition": "Spearman correlation of predicted and true NaHCO3 within 2021-08-16, 7-run ensemble, recipe split",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "SpearAugNineteen": {
+   "value": 0.8428059471757984,
+   "tex": "0.84",
+   "source": {
+    "definition": "Spearman correlation of predicted and true NaHCO3 within 2021-08-19, 7-run ensemble, recipe split",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "SpearAugTwentythree": {
+   "value": 0.2478995150679565,
+   "tex": "0.25",
+   "source": {
+    "definition": "Spearman correlation of predicted and true NaHCO3 within 2021-08-23, 7-run ensemble, recipe split",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeSEIna": {
+   "value": 0.8935714013226855,
+   "tex": "0.89",
+   "source": {
+    "definition": "R2 of NaHCO3 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeSEIca": {
+   "value": 0.8254644570587919,
+   "tex": "0.83",
+   "source": {
+    "definition": "R2 of CaCl2 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeSEImg": {
+   "value": 0.65731876710766,
+   "tex": "0.66",
+   "source": {
+    "definition": "R2 of MgSO4 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeBECna": {
+   "value": 0.6678741694239183,
+   "tex": "0.67",
+   "source": {
+    "definition": "R2 of NaHCO3 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeBECca": {
+   "value": 0.6873792145011806,
+   "tex": "0.69",
+   "source": {
+    "definition": "R2 of CaCl2 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "ModeBECmg": {
+   "value": 0.700649314628419,
+   "tex": "0.70",
+   "source": {
+    "definition": "R2 of MgSO4 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_tv_s0",
+     "main_recipe_tv_s1",
+     "main_recipe_tv_s2",
+     "main_recipe_tv_s3"
+    ]
+   }
+  },
+  "AugFullMAE": {
+   "value": 0.26725216292417964,
+   "tex": "0.27",
+   "source": {
+    "definition": "MAE of MgSO4 on the fold holding out 22 August, ours (single model), mean over seeds",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "AugFullMAEother": {
+   "value": 0.36057374998468716,
+   "tex": "0.36",
+   "source": {
+    "definition": "mean MAE of MgSO4 on the four other session folds, ours (single model)",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "AugFullSpear": {
+   "value": 0.5927563916653619,
+   "tex": "0.59",
+   "source": {
+    "definition": "Spearman correlation for MgSO4 on the 22 August fold, ours (single model)",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "AugFullRsq": {
+   "value": -1.8655691839637139,
+   "tex": "$-$1.9",
+   "source": {
+    "definition": "R2 of MgSO4 on the 22 August fold, ours (single model)",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "AugConvNeXtMAE": {
+   "value": 0.25596789598464964,
+   "tex": "0.26",
+   "source": {
+    "definition": "MAE of MgSO4 on the fold holding out 22 August, ConvNeXt-T, mean over seeds",
+    "section": "acquisition",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "AugConvNeXtMAEother": {
+   "value": 0.33453674340081196,
+   "tex": "0.33",
+   "source": {
+    "definition": "mean MAE of MgSO4 on the four other session folds, ConvNeXt-T",
+    "section": "acquisition",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "AugConvNeXtSpear": {
+   "value": 0.7399637952421934,
+   "tex": "0.74",
+   "source": {
+    "definition": "Spearman correlation for MgSO4 on the 22 August fold, ConvNeXt-T",
+    "section": "acquisition",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "AugConvNeXtRsq": {
+   "value": -1.6919802453855752,
+   "tex": "$-$1.7",
+   "source": {
+    "definition": "R2 of MgSO4 on the 22 August fold, ConvNeXt-T",
+    "section": "acquisition",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "AugSd": {
+   "value": 0.19230769230769232,
+   "tex": "0.19",
+   "source": {
+    "definition": "SD of the true MgSO4 on the 22 August fold (mM)",
+    "section": "acquisition"
+   }
+  },
+  "AugSdOther": {
+   "value": [
+    0.5190872090624512,
+    0.5985807634571416
+   ],
+   "tex": "0.52--0.60",
+   "source": {
+    "definition": "range of the SD of the true MgSO4 on the other session folds (mM)",
+    "section": "acquisition"
+   }
+  },
+  "AugResidHeld": {
+   "value": 0.20922768676280978,
+   "tex": "+0.21",
+   "source": {
+    "definition": "mean over the 0.5 and 0.75 mM levels of the mean MgSO4 residual on 22 August with the day held out (seed-mean prediction)",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "AugResidCV": {
+   "value": 0.09149487537145616,
+   "tex": "+0.09",
+   "source": {
+    "definition": "the same for the droplets of 22 August under the recipe split (seed-mean prediction of all main_recipe seeds)",
+    "section": "acquisition",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "AugResidOther": {
+   "value": -0.020170687774355094,
+   "tex": "$-$0.02",
+   "source": {
+    "definition": "droplet mean of the residual of the other held-out days at 0.5 and 0.75 mM (129 droplets), session split",
+    "section": "acquisition",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  }
+ },
+ "data": {
+  "within_day_spearman_NaHCO3": {
+   "2021-08-16": 0.6204545454545455,
+   "2021-08-19": 0.8428059471757984,
+   "2021-08-23": 0.2478995150679565
+  },
+  "fold_stats": {
+   "Full": {
+    "fold0": {
+     "MAE": 0.27017593071904294,
+     "spearman": 0.729478819082049,
+     "R2": 0.6192089572768147,
+     "sd_true": 0.5973465868614685
+    },
+    "fold1": {
+     "MAE": 0.4566228010474819,
+     "spearman": 0.7856659856520449,
+     "R2": -0.027633131756258433,
+     "sd_true": 0.5985807634571416
+    },
+    "fold2": {
+     "MAE": 0.47142223877566203,
+     "spearman": 0.5044171414064629,
+     "R2": -0.37634895402098956,
+     "sd_true": 0.5190872090624512
+    },
+    "fold3": {
+     "MAE": 0.26725216292417964,
+     "spearman": 0.5927563916653619,
+     "R2": -1.8655691839637139,
+     "sd_true": 0.19230769230769232
+    },
+    "fold4": {
+     "MAE": 0.24407402939656203,
+     "spearman": 0.7498104249405846,
+     "R2": 0.6751720454256098,
+     "sd_true": 0.561910975721847
+    }
+   },
+   "ConvNeXt": {
+    "fold0": {
+     "MAE": 0.26724151754102043,
+     "spearman": 0.7217222216771275,
+     "R2": 0.6060886520845381,
+     "sd_true": 0.5973465868614685
+    },
+    "fold1": {
+     "MAE": 0.43144072118687304,
+     "spearman": 0.6591098221880515,
+     "R2": -0.12682209908562586,
+     "sd_true": 0.5985807634571416
+    },
+    "fold2": {
+     "MAE": 0.3956910424147333,
+     "spearman": 0.4439549948197231,
+     "R2": -0.1659680086002378,
+     "sd_true": 0.5190872090624512
+    },
+    "fold3": {
+     "MAE": 0.25596789598464964,
+     "spearman": 0.7399637952421934,
+     "R2": -1.6919802453855752,
+     "sd_true": 0.19230769230769232
+    },
+    "fold4": {
+     "MAE": 0.24377369246062114,
+     "spearman": 0.7346695231464011,
+     "R2": 0.7351476190111003,
+     "sd_true": 0.561910975721847
+    }
+   }
+  }
+ },
+ "warnings": [],
+ "signature": "4dd9fddfcab966dd201f2ed52100d2098d39d1dcfdd5d1b05bdad22e69ccc88c",
+ "created": "2026-11-30T00:17:59+08:00"
+}

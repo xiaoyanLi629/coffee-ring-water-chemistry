@@ -1,0 +1,24 @@
+{
+ "run": "dev_ours_C2_recipe_s2",
+ "fold": 0,
+ "part": "test",
+ "n": 125,
+ "limit": 0,
+ "checkpoint_sha256": "67fbbfbc2b2f1e845867826935ac52f83b415c22c87b0d0926faa525d0492adb",
+ "epoch": 45,
+ "args_assertions": {
+  "candidate": "C2",
+  "differs_from_main": null,
+  "differs_from_C0": [
+   "out",
+   "substrate_stats"
+  ]
+ },
+ "tta": 8,
+ "size": 448,
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "seconds": 7.0,
+ "script_sha256": "1d604b9a1cbf5619dd13b618f0423ea2544a2f9dd7d3edda7ff01c35bf419817",
+ "created": "2026-11-29T22:38:53+08:00"
+}

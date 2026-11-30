@@ -1,0 +1,2246 @@
+{
+ "macros": {
+  "RadCa": {
+   "value": 0.9785728519783443,
+   "tex": "0.98",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Ca maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadS": {
+   "value": 0.9825924197399598,
+   "tex": "0.98",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS S maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadCl": {
+   "value": 0.9228973553891893,
+   "tex": "0.92",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Cl maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadO": {
+   "value": 0.9006263145521729,
+   "tex": "0.90",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS O maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadNa": {
+   "value": 0.8745901109032361,
+   "tex": "0.87",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Na maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadMg": {
+   "value": 0.7754784588710972,
+   "tex": "0.78",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Mg maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "RadC": {
+   "value": 0.5853633042132387,
+   "tex": "0.59",
+   "source": {
+    "definition": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS C maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PhaseGypCa": {
+   "value": 0.6920522135885172,
+   "tex": "0.69",
+   "source": {
+    "definition": "Spearman correlation of the predicted gypsum area share (sum of area x probability over the soft droplet area, the head input) with the CaCl2 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PhaseHalNa": {
+   "value": 0.4817027731493705,
+   "tex": "0.48",
+   "source": {
+    "definition": "Spearman correlation of the predicted halite area share (sum of area x probability over the soft droplet area, the head input) with the NaHCO3 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PhaseGypNa": {
+   "value": -0.5003455709210111,
+   "tex": "$-$0.50",
+   "source": {
+    "definition": "Spearman correlation of the predicted gypsum area share (sum of area x probability over the soft droplet area, the head input) with the NaHCO3 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "AttGyp": {
+   "value": 0.6538098981566999,
+   "tex": "65\\%",
+   "source": {
+    "definition": "attention mass on gypsum (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "AttHal": {
+   "value": 0.23604466569596583,
+   "tex": "24\\%",
+   "source": {
+    "definition": "attention mass on halite (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "AttOther": {
+   "value": 0.11014543647468497,
+   "tex": "11\\%",
+   "source": {
+    "definition": "attention mass on other (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomRgyp": {
+   "value": 0.953144604564464,
+   "tex": "0.95",
+   "source": {
+    "definition": "median over droplets of the area-weighted radial position of predicted gypsum; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomRgypIQR": {
+   "value": [
+    0.9096099013839674,
+    0.9738047028371207
+   ],
+   "tex": "0.91--0.97",
+   "source": {
+    "definition": "interquartile range of that position, gypsum; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomRhal": {
+   "value": 0.7341987806583312,
+   "tex": "0.73",
+   "source": {
+    "definition": "median over droplets of the area-weighted radial position of predicted halite; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomRhalIQR": {
+   "value": [
+    0.6331488292705073,
+    0.8199012096764839
+   ],
+   "tex": "0.63--0.82",
+   "source": {
+    "definition": "interquartile range of that position, halite; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PosOther": {
+   "value": 0.6956740146021146,
+   "tex": "0.70",
+   "source": {
+    "definition": "median over droplets of the area-weighted radial position of predicted other; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PosOtherIQR": {
+   "value": [
+    0.6217696844751959,
+    0.7839135375876939
+   ],
+   "tex": "0.62--0.78",
+   "source": {
+    "definition": "interquartile range of that position, other; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "SeedsMean": {
+   "value": 193.78176000000002,
+   "tex": "194",
+   "source": {
+    "definition": "mean number of seeds per droplet; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "SeedsMedian": {
+   "value": 171.2,
+   "tex": "171",
+   "source": {
+    "definition": "median number of seeds per droplet; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomSeedCaLo": {
+   "value": 130.95520000000002,
+   "tex": "131",
+   "source": {
+    "definition": "mean seeds per droplet at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomSeedCaHi": {
+   "value": 259.28319999999997,
+   "tex": "259",
+   "source": {
+    "definition": "mean seeds per droplet at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomAttCaLo": {
+   "value": 0.3034723526553302,
+   "tex": "0.30",
+   "source": {
+    "definition": "mean attention mass on gypsum at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomAttCaHi": {
+   "value": 0.9217952245303968,
+   "tex": "0.92",
+   "source": {
+    "definition": "mean attention mass on gypsum at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomAttMgLo": {
+   "value": 0.6465927035373352,
+   "tex": "0.65",
+   "source": {
+    "definition": "mean attention mass on gypsum at MgSO4 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomAttMgHi": {
+   "value": 0.6192100447467632,
+   "tex": "0.62",
+   "source": {
+    "definition": "mean attention mass on gypsum at MgSO4 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypCaLo": {
+   "value": 0.41498407701117684,
+   "tex": "0.4\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypCaHi": {
+   "value": 4.741003987118601,
+   "tex": "4.7\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypMgLo": {
+   "value": 2.6700082656694577,
+   "tex": "2.7\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at MgSO4 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypMgHi": {
+   "value": 2.6184631371049907,
+   "tex": "2.6\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at MgSO4 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomHalNaLo": {
+   "value": 1.2505395025789041,
+   "tex": "1.3\\%",
+   "source": {
+    "definition": "mean predicted halite area (% of the soft droplet area) at NaHCO3 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomHalNaHi": {
+   "value": 3.136258482374251,
+   "tex": "3.1\\%",
+   "source": {
+    "definition": "mean predicted halite area (% of the soft droplet area) at NaHCO3 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypNaLo": {
+   "value": 4.491011266677815,
+   "tex": "4.5\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at NaHCO3 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomGypNaHi": {
+   "value": 0.718968419097364,
+   "tex": "0.7\\%",
+   "source": {
+    "definition": "mean predicted gypsum area (% of the soft droplet area) at NaHCO3 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomSeedMgLo": {
+   "value": 173.816,
+   "tex": "174",
+   "source": {
+    "definition": "smallest of the seed-averaged mean seed counts over the five MgSO4 levels; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "ZoomSeedMgHi": {
+   "value": 221.69279999999998,
+   "tex": "222",
+   "source": {
+    "definition": "largest of the seed-averaged mean seed counts over the five MgSO4 levels; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+    "section": "identity",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  }
+ },
+ "data": {
+  "runs": [
+   "main_recipe_s0",
+   "main_recipe_s1",
+   "main_recipe_s2",
+   "main_recipe_s3",
+   "main_recipe_s4"
+  ],
+  "n_droplets": 625,
+  "folds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "mean_over_seeds": {
+   "radial_median_r": {
+    "C": 0.5853633042132387,
+    "Ca": 0.9785728519783443,
+    "Cl": 0.9228973553891893,
+    "Mg": 0.7754784588710972,
+    "Na": 0.8745901109032361,
+    "O": 0.9006263145521729,
+    "S": 0.9825924197399598
+   },
+   "phase_salt_spearman": {
+    "gypsum": {
+     "NaHCO3": -0.5003455709210111,
+     "CaCl2": 0.6920522135885172,
+     "MgSO4": -0.05811686470022849
+    },
+    "halite": {
+     "NaHCO3": 0.4817027731493705,
+     "CaCl2": 0.05336618084503617,
+     "MgSO4": -0.33092876423120865
+    },
+    "other": {
+     "NaHCO3": -0.10672859954368027,
+     "CaCl2": 0.006517767497779185,
+     "MgSO4": -0.11681188811057361
+    }
+   },
+   "radial_position": {
+    "gypsum": {
+     "q25": 0.9096099013839674,
+     "median": 0.953144604564464,
+     "q75": 0.9738047028371207,
+     "n": 625.0
+    },
+    "halite": {
+     "q25": 0.6331488292705073,
+     "median": 0.7341987806583312,
+     "q75": 0.8199012096764839,
+     "n": 625.0
+    },
+    "other": {
+     "q25": 0.6217696844751959,
+     "median": 0.6956740146021146,
+     "q75": 0.7839135375876939,
+     "n": 625.0
+    }
+   },
+   "seeds": {
+    "mean": 193.78176000000002,
+    "median": 171.2,
+    "droplets_without_seed": 0.0
+   },
+   "attention_by_phase": {
+    "gypsum": 0.6538098981566999,
+    "halite": 0.23604466569596583,
+    "other": 0.11014543647468497
+   },
+   "by_level": {
+    "NaHCO3": {
+     "0.25": {
+      "n": 125.0,
+      "seeds": 208.2736,
+      "attention": {
+       "gypsum": 0.8639693263552946,
+       "halite": 0.069808214984435,
+       "other": 0.06622245841623864
+      },
+      "phase_area_percent": {
+       "gypsum": 4.491011266677815,
+       "halite": 1.2505395025789041,
+       "other": 0.9888967599230819
+      }
+     },
+     "0.5": {
+      "n": 125.0,
+      "seeds": 174.4816,
+      "attention": {
+       "gypsum": 0.8273702078994327,
+       "halite": 0.08713956820230354,
+       "other": 0.08549022435301357
+      },
+      "phase_area_percent": {
+       "gypsum": 3.4041143867897334,
+       "halite": 1.1899564451514744,
+       "other": 0.6962574307387694
+      }
+     },
+     "0.75": {
+      "n": 125.0,
+      "seeds": 173.2832,
+      "attention": {
+       "gypsum": 0.6994137099963337,
+       "halite": 0.23089117716633342,
+       "other": 0.06969511302469576
+      },
+      "phase_area_percent": {
+       "gypsum": 2.6755831325193866,
+       "halite": 1.9119520886614918,
+       "other": 0.2848814952769317
+      }
+     },
+     "1": {
+      "n": 125.0,
+      "seeds": 122.42080000000001,
+      "attention": {
+       "gypsum": 0.5780723913924536,
+       "halite": 0.3360893513883353,
+       "other": 0.08583825895276594
+      },
+      "phase_area_percent": {
+       "gypsum": 2.1786642273908363,
+       "halite": 1.9939592784876006,
+       "other": 0.21549856023979372
+      }
+     },
+     "2": {
+      "n": 125.0,
+      "seeds": 290.44960000000003,
+      "attention": {
+       "gypsum": 0.30022385513998473,
+       "halite": 0.45629501673842193,
+       "other": 0.24348112762671095
+      },
+      "phase_area_percent": {
+       "gypsum": 0.718968419097364,
+       "halite": 3.136258482374251,
+       "other": 1.3209871787019074
+      }
+     }
+    },
+    "CaCl2": {
+     "0.5": {
+      "n": 125.0,
+      "seeds": 130.95520000000002,
+      "attention": {
+       "gypsum": 0.3034723526553302,
+       "halite": 0.4647988582352795,
+       "other": 0.23172878833499544
+      },
+      "phase_area_percent": {
+       "gypsum": 0.41498407701117684,
+       "halite": 2.0870338291308146,
+       "other": 0.683907980301883
+      }
+     },
+     "0.75": {
+      "n": 125.0,
+      "seeds": 162.7616,
+      "attention": {
+       "gypsum": 0.4951046269349992,
+       "halite": 0.3595083371680704,
+       "other": 0.14538703509149867
+      },
+      "phase_area_percent": {
+       "gypsum": 1.403093788753904,
+       "halite": 1.78520421825815,
+       "other": 0.7138162573438603
+      }
+     },
+     "1": {
+      "n": 125.0,
+      "seeds": 189.98399999999998,
+      "attention": {
+       "gypsum": 0.7069061212964235,
+       "halite": 0.19743226253490007,
+       "other": 0.09566161944442014
+      },
+      "phase_area_percent": {
+       "gypsum": 2.395448292121291,
+       "halite": 1.803703854121268,
+       "other": 0.7402864079386927
+      }
+     },
+     "1.5": {
+      "n": 125.0,
+      "seeds": 225.9248,
+      "attention": {
+       "gypsum": 0.8417711653663495,
+       "halite": 0.11025696863209118,
+       "other": 0.04797186376173346
+      },
+      "phase_area_percent": {
+       "gypsum": 4.513811287470162,
+       "halite": 1.905924017690122,
+       "other": 0.6382438981998713
+      }
+     },
+     "2": {
+      "n": 125.0,
+      "seeds": 259.28319999999997,
+      "attention": {
+       "gypsum": 0.9217952245303968,
+       "halite": 0.0482269019094881,
+       "other": 0.029977875740777225
+      },
+      "phase_area_percent": {
+       "gypsum": 4.741003987118601,
+       "halite": 1.9007998780533673,
+       "other": 0.7302668810961769
+      }
+     }
+    },
+    "MgSO4": {
+     "0.25": {
+      "n": 125.0,
+      "seeds": 221.69279999999998,
+      "attention": {
+       "gypsum": 0.6465927035373352,
+       "halite": 0.2412584900455224,
+       "other": 0.11214880724004062
+      },
+      "phase_area_percent": {
+       "gypsum": 2.6700082656694577,
+       "halite": 2.5522036445140843,
+       "other": 0.9217283538449557
+      }
+     },
+     "0.5": {
+      "n": 125.0,
+      "seeds": 199.3008,
+      "attention": {
+       "gypsum": 0.6722581648326438,
+       "halite": 0.22554607347059136,
+       "other": 0.10219576430820121
+      },
+      "phase_area_percent": {
+       "gypsum": 2.750280457809567,
+       "halite": 2.337804861851036,
+       "other": 0.7398916548956185
+      }
+     },
+     "0.75": {
+      "n": 125.0,
+      "seeds": 173.816,
+      "attention": {
+       "gypsum": 0.6709722140760391,
+       "halite": 0.23779042125978694,
+       "other": 0.09123736528085855
+      },
+      "phase_area_percent": {
+       "gypsum": 2.746079377540154,
+       "halite": 1.606145242974162,
+       "other": 0.583712114384398
+      }
+     },
+     "1": {
+      "n": 125.0,
+      "seeds": 194.0256,
+      "attention": {
+       "gypsum": 0.660016363590718,
+       "halite": 0.23477709923673648,
+       "other": 0.10520653597095246
+      },
+      "phase_area_percent": {
+       "gypsum": 2.683510194350965,
+       "halite": 1.7607627502456311,
+       "other": 0.7003382807923481
+      }
+     },
+     "2": {
+      "n": 125.0,
+      "seeds": 180.0736,
+      "attention": {
+       "gypsum": 0.6192100447467632,
+       "halite": 0.24085124446719192,
+       "other": 0.13993870957337204
+      },
+      "phase_area_percent": {
+       "gypsum": 2.6184631371049907,
+       "halite": 1.225749297668808,
+       "other": 0.560851020963164
+      }
+     }
+    }
+   }
+  },
+  "per_seed": [
+   {
+    "radial_median_r": {
+     "C": 0.5822587409784326,
+     "Ca": 0.9786204107662041,
+     "Cl": 0.9183968946896653,
+     "Mg": 0.77521301559751,
+     "Na": 0.8741492786534251,
+     "O": 0.9018362968566606,
+     "S": 0.9821095593868678
+    },
+    "phase_salt_spearman": {
+     "gypsum": {
+      "NaHCO3": -0.5087733942008026,
+      "CaCl2": 0.6923105665045346,
+      "MgSO4": -0.058442941196172805
+     },
+     "halite": {
+      "NaHCO3": 0.47069142189561397,
+      "CaCl2": 0.05629209046330935,
+      "MgSO4": -0.3394707150854089
+     },
+     "other": {
+      "NaHCO3": -0.1255519923422502,
+      "CaCl2": 0.0026587775823151572,
+      "MgSO4": -0.110715511776784
+     }
+    },
+    "radial_position": {
+     "gypsum": {
+      "q25": 0.9146625451898801,
+      "median": 0.9556937279956729,
+      "q75": 0.9746981582918369,
+      "n": 625
+     },
+     "halite": {
+      "q25": 0.6350394591345334,
+      "median": 0.737609270075443,
+      "q75": 0.8201605915666812,
+      "n": 625
+     },
+     "other": {
+      "q25": 0.6131662670141249,
+      "median": 0.6994627889253241,
+      "q75": 0.7919183433957661,
+      "n": 625
+     }
+    },
+    "seeds": {
+     "mean": 200.1984,
+     "median": 174.0,
+     "droplets_without_seed": 0
+    },
+    "attention_by_phase": {
+     "gypsum": 0.6575583117042934,
+     "halite": 0.22841685507908396,
+     "other": 0.11402483039127714
+    },
+    "by_level": {
+     "NaHCO3": {
+      "0.25": {
+       "n": 125,
+       "seeds": 213.288,
+       "attention": {
+        "gypsum": 0.8586115180515257,
+        "halite": 0.06838688778442635,
+        "other": 0.07300158733647008
+       },
+       "phase_area_percent": {
+        "gypsum": 4.556351232714951,
+        "halite": 1.2934244978241622,
+        "other": 0.9971407289849594
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 178.408,
+       "attention": {
+        "gypsum": 0.8312710217023571,
+        "halite": 0.08119727232292416,
+        "other": 0.08753171056292605
+       },
+       "phase_area_percent": {
+        "gypsum": 3.471399698703317,
+        "halite": 1.2320513493497856,
+        "other": 0.6802861195523291
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 179.504,
+       "attention": {
+        "gypsum": 0.7160553700682036,
+        "halite": 0.21193751085471899,
+        "other": 0.07200711438733368
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7572779564186933,
+        "halite": 1.9389723846688867,
+        "other": 0.2982209878275171
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 125.952,
+       "attention": {
+        "gypsum": 0.5762484615582142,
+        "halite": 0.33089331204248507,
+        "other": 0.09285822499198365
+       },
+       "phase_area_percent": {
+        "gypsum": 2.2290561611793236,
+        "halite": 2.009483876521699,
+        "other": 0.2223282873048447
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 303.84,
+       "attention": {
+        "gypsum": 0.3056051871411665,
+        "halite": 0.4496692923908652,
+        "other": 0.24472551467767234
+       },
+       "phase_area_percent": {
+        "gypsum": 0.7470795928733424,
+        "halite": 3.1722609274089333,
+        "other": 1.249399493727833
+       }
+      }
+     },
+     "CaCl2": {
+      "0.5": {
+       "n": 125,
+       "seeds": 136.672,
+       "attention": {
+        "gypsum": 0.3156481598912547,
+        "halite": 0.44537392064247994,
+        "other": 0.23897791530502616
+       },
+       "phase_area_percent": {
+        "gypsum": 0.4491843966767192,
+        "halite": 2.0977874243748373,
+        "other": 0.6896642731619067
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 171.432,
+       "attention": {
+        "gypsum": 0.5132492799713769,
+        "halite": 0.34248610666615875,
+        "other": 0.14426460549309156
+       },
+       "phase_area_percent": {
+        "gypsum": 1.4552660224231657,
+        "halite": 1.8376766097499058,
+        "other": 0.6735976418829523
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 198.6,
+       "attention": {
+        "gypsum": 0.6935731036240923,
+        "halite": 0.19867824970912473,
+        "other": 0.10774864523663807
+       },
+       "phase_area_percent": {
+        "gypsum": 2.448262541485019,
+        "halite": 1.8158793456852438,
+        "other": 0.7428756299428642
+       }
+      },
+      "1.5": {
+       "n": 125,
+       "seeds": 230.824,
+       "attention": {
+        "gypsum": 0.847640807193758,
+        "halite": 0.10604548556615115,
+        "other": 0.04631370184422332
+       },
+       "phase_area_percent": {
+        "gypsum": 4.577799941319973,
+        "halite": 1.949696708470583,
+        "other": 0.6250053224270232
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 263.464,
+       "attention": {
+        "gypsum": 0.917680207840985,
+        "halite": 0.049500512811505144,
+        "other": 0.032819284077406766
+       },
+       "phase_area_percent": {
+        "gypsum": 4.830651739984751,
+        "halite": 1.9451529474928977,
+        "other": 0.716232749982737
+       }
+      }
+     },
+     "MgSO4": {
+      "0.25": {
+       "n": 125,
+       "seeds": 232.848,
+       "attention": {
+        "gypsum": 0.6627925433097376,
+        "halite": 0.2207744932335733,
+        "other": 0.11643295876734318
+       },
+       "phase_area_percent": {
+        "gypsum": 2.761097992118448,
+        "halite": 2.5877519818022847,
+        "other": 0.900117736402899
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 205.712,
+       "attention": {
+        "gypsum": 0.6751792357815602,
+        "halite": 0.21394518628097978,
+        "other": 0.11087557735165515
+       },
+       "phase_area_percent": {
+        "gypsum": 2.801553780166432,
+        "halite": 2.3940643530339,
+        "other": 0.7206130260252395
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 179.744,
+       "attention": {
+        "gypsum": 0.6767330846509869,
+        "halite": 0.23114647988871928,
+        "other": 0.09212043121102009
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7710584221873433,
+        "halite": 1.646178891323507,
+        "other": 0.5873023355030454
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 199.256,
+       "attention": {
+        "gypsum": 0.6616469923273512,
+        "halite": 0.23037659748167064,
+        "other": 0.10797640806951028
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7502854553982616,
+        "halite": 1.7797558352351188,
+        "other": 0.6788385948166251
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 183.432,
+       "attention": {
+        "gypsum": 0.6114397024518311,
+        "halite": 0.24584151851047686,
+        "other": 0.14271877655685705
+       },
+       "phase_area_percent": {
+        "gypsum": 2.677168992019142,
+        "halite": 1.2384419743786566,
+        "other": 0.5605039246496744
+       }
+      }
+     }
+    }
+   },
+   {
+    "radial_median_r": {
+     "C": 0.5916583314661501,
+     "Ca": 0.9783703059712743,
+     "Cl": 0.9231386177628547,
+     "Mg": 0.7750014603346279,
+     "Na": 0.8786498200368509,
+     "O": 0.8990368090381973,
+     "S": 0.9816420812843254
+    },
+    "phase_salt_spearman": {
+     "gypsum": {
+      "NaHCO3": -0.4967336466582433,
+      "CaCl2": 0.6930442386204093,
+      "MgSO4": -0.06413046776966301
+     },
+     "halite": {
+      "NaHCO3": 0.4858539789570245,
+      "CaCl2": 0.051388401620454514,
+      "MgSO4": -0.33583997871710586
+     },
+     "other": {
+      "NaHCO3": -0.1143901430580026,
+      "CaCl2": 0.009205390308581725,
+      "MgSO4": -0.1227239058101178
+     }
+    },
+    "radial_position": {
+     "gypsum": {
+      "q25": 0.9137234568490653,
+      "median": 0.9579873957713158,
+      "q75": 0.9780007154977385,
+      "n": 625
+     },
+     "halite": {
+      "q25": 0.6362677729434861,
+      "median": 0.733403675357449,
+      "q75": 0.8220169930808255,
+      "n": 625
+     },
+     "other": {
+      "q25": 0.6220294787950796,
+      "median": 0.6927903871507421,
+      "q75": 0.7826910612422515,
+      "n": 625
+     }
+    },
+    "seeds": {
+     "mean": 191.8576,
+     "median": 172.0,
+     "droplets_without_seed": 0
+    },
+    "attention_by_phase": {
+     "gypsum": 0.6578323917562499,
+     "halite": 0.22890912545894007,
+     "other": 0.11325848200993077
+    },
+    "by_level": {
+     "NaHCO3": {
+      "0.25": {
+       "n": 125,
+       "seeds": 206.352,
+       "attention": {
+        "gypsum": 0.8672796432205907,
+        "halite": 0.06169323325197041,
+        "other": 0.07102712746261877
+       },
+       "phase_area_percent": {
+        "gypsum": 4.526659526489675,
+        "halite": 1.2464068268425763,
+        "other": 0.971460639918223
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 175.08,
+       "attention": {
+        "gypsum": 0.8354557372532209,
+        "halite": 0.07952717273122042,
+        "other": 0.08501708746429543
+       },
+       "phase_area_percent": {
+        "gypsum": 3.4843036245089025,
+        "halite": 1.2037366016302258,
+        "other": 0.7042939998209476
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 171.256,
+       "attention": {
+        "gypsum": 0.7008727282984257,
+        "halite": 0.22916779193679784,
+        "other": 0.06995948094905341
+       },
+       "phase_area_percent": {
+        "gypsum": 2.680028478242457,
+        "halite": 1.948397685773671,
+        "other": 0.26002069688402113
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 120.376,
+       "attention": {
+        "gypsum": 0.5832688293729473,
+        "halite": 0.3363801601295094,
+        "other": 0.08035100436126248
+       },
+       "phase_area_percent": {
+        "gypsum": 2.195182589221804,
+        "halite": 2.008635155076627,
+        "other": 0.1964095623465255
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 286.224,
+       "attention": {
+        "gypsum": 0.30228502063606355,
+        "halite": 0.4377772692452024,
+        "other": 0.2599377098124238
+       },
+       "phase_area_percent": {
+        "gypsum": 0.7309485661331564,
+        "halite": 3.197263813018799,
+        "other": 1.324473064020276
+       }
+      }
+     },
+     "CaCl2": {
+      "0.5": {
+       "n": 125,
+       "seeds": 128.192,
+       "attention": {
+        "gypsum": 0.3077587852562628,
+        "halite": 0.456148798771838,
+        "other": 0.23609241160959965
+       },
+       "phase_area_percent": {
+        "gypsum": 0.4136441898299381,
+        "halite": 2.1005041228141637,
+        "other": 0.6734988282434642
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 158.008,
+       "attention": {
+        "gypsum": 0.49907006912417984,
+        "halite": 0.34567480404756123,
+        "other": 0.15525512531873226
+       },
+       "phase_area_percent": {
+        "gypsum": 1.4132259768797668,
+        "halite": 1.803586807625834,
+        "other": 0.6994849810027517
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 184.984,
+       "attention": {
+        "gypsum": 0.7141471183440923,
+        "halite": 0.19067647728145204,
+        "other": 0.09517640713908054
+       },
+       "phase_area_percent": {
+        "gypsum": 2.4197871655691414,
+        "halite": 1.8618061697110535,
+        "other": 0.7278010701877065
+       }
+      },
+      "1.5": {
+       "n": 125,
+       "seeds": 228.536,
+       "attention": {
+        "gypsum": 0.8440976564249969,
+        "halite": 0.10600728630613948,
+        "other": 0.04989505395057807
+       },
+       "phase_area_percent": {
+        "gypsum": 4.579993903730065,
+        "halite": 1.946075870655477,
+        "other": 0.630480527272448
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 259.568,
+       "attention": {
+        "gypsum": 0.9240883296317172,
+        "halite": 0.04603826088770962,
+        "other": 0.029873412031663372
+       },
+       "phase_area_percent": {
+        "gypsum": 4.7904715485870835,
+        "halite": 1.8924671115353702,
+        "other": 0.725392556283623
+       }
+      }
+     },
+     "MgSO4": {
+      "0.25": {
+       "n": 125,
+       "seeds": 218.336,
+       "attention": {
+        "gypsum": 0.6504200928008248,
+        "halite": 0.23621040816470135,
+        "other": 0.11336949946370561
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7191934863571077,
+        "halite": 2.6328262539580467,
+        "other": 0.9283585608005523
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 196.216,
+       "attention": {
+        "gypsum": 0.6745211408098837,
+        "halite": 0.21823191950575097,
+        "other": 0.10724694024876015
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7719125415198507,
+        "halite": 2.342355687171221,
+        "other": 0.7294874139828608
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 168.784,
+       "attention": {
+        "gypsum": 0.6797743064464423,
+        "halite": 0.22381838667554846,
+        "other": 0.09640730684910165
+       },
+       "phase_area_percent": {
+        "gypsum": 2.785956400819123,
+        "halite": 1.6070407215505838,
+        "other": 0.5639751653652638
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 194.288,
+       "attention": {
+        "gypsum": 0.6590900883107347,
+        "halite": 0.2318955250106299,
+        "other": 0.10901438748390793
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6955002199509184,
+        "halite": 1.800054301507771,
+        "other": 0.685836390615441
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 181.664,
+       "attention": {
+        "gypsum": 0.6253563304133635,
+        "halite": 0.23438938793806977,
+        "other": 0.14025427600417847
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6445601359489954,
+        "halite": 1.2221631181542763,
+        "other": 0.5490004322258756
+       }
+      }
+     }
+    }
+   },
+   {
+    "radial_median_r": {
+     "C": 0.5867399877306463,
+     "Ca": 0.9783146062652816,
+     "Cl": 0.9253289884144807,
+     "Mg": 0.7831733080686216,
+     "Na": 0.870989364156558,
+     "O": 0.9030966657258621,
+     "S": 0.9832119979551892
+    },
+    "phase_salt_spearman": {
+     "gypsum": {
+      "NaHCO3": -0.49522240751357843,
+      "CaCl2": 0.6799572838697212,
+      "MgSO4": -0.0598350370057812
+     },
+     "halite": {
+      "NaHCO3": 0.48646850773784267,
+      "CaCl2": 0.03087693588518829,
+      "MgSO4": -0.31953615391989026
+     },
+     "other": {
+      "NaHCO3": -0.11543735026613143,
+      "CaCl2": 0.001994083186736368,
+      "MgSO4": -0.11658488870378161
+     }
+    },
+    "radial_position": {
+     "gypsum": {
+      "q25": 0.8943600221699398,
+      "median": 0.9455846366196927,
+      "q75": 0.9710539639833735,
+      "n": 625
+     },
+     "halite": {
+      "q25": 0.6227852437117186,
+      "median": 0.7319549552582658,
+      "q75": 0.8200145839935913,
+      "n": 625
+     },
+     "other": {
+      "q25": 0.6286220265941652,
+      "median": 0.6996677017889326,
+      "q75": 0.7771771062418634,
+      "n": 625
+     }
+    },
+    "seeds": {
+     "mean": 188.8,
+     "median": 168.0,
+     "droplets_without_seed": 0
+    },
+    "attention_by_phase": {
+     "gypsum": 0.6518790452875577,
+     "halite": 0.23196694403744886,
+     "other": 0.11615401080130236
+    },
+    "by_level": {
+     "NaHCO3": {
+      "0.25": {
+       "n": 125,
+       "seeds": 209.64,
+       "attention": {
+        "gypsum": 0.8660905885139717,
+        "halite": 0.06471013296976813,
+        "other": 0.06919927421985916
+       },
+       "phase_area_percent": {
+        "gypsum": 4.411035956196429,
+        "halite": 1.2016573426459218,
+        "other": 1.0428000016137957
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 170.72,
+       "attention": {
+        "gypsum": 0.8237343600542067,
+        "halite": 0.08952840809833901,
+        "other": 0.0867372303506329
+       },
+       "phase_area_percent": {
+        "gypsum": 3.293773151142523,
+        "halite": 1.0955852108774706,
+        "other": 0.6822234920924529
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 170.496,
+       "attention": {
+        "gypsum": 0.6973624817902685,
+        "halite": 0.2258773888495089,
+        "other": 0.07676013216969593
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6073307311162353,
+        "halite": 1.8730776403099298,
+        "other": 0.2957095486810431
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 119.768,
+       "attention": {
+        "gypsum": 0.5703048903637866,
+        "halite": 0.34288974379894716,
+        "other": 0.08680536753372563
+       },
+       "phase_area_percent": {
+        "gypsum": 2.1220057515311055,
+        "halite": 1.9716520051006228,
+        "other": 0.21912497901939784
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 273.376,
+       "attention": {
+        "gypsum": 0.3019029057155549,
+        "halite": 0.43682904647068116,
+        "other": 0.26126804973259815
+       },
+       "phase_area_percent": {
+        "gypsum": 0.7028226860798895,
+        "halite": 3.01518560256809,
+        "other": 1.3023158080875874
+       }
+      }
+     },
+     "CaCl2": {
+      "0.5": {
+       "n": 125,
+       "seeds": 129.68,
+       "attention": {
+        "gypsum": 0.29974291009113974,
+        "halite": 0.47045424369774885,
+        "other": 0.22980285391348515
+       },
+       "phase_area_percent": {
+        "gypsum": 0.4303554563419311,
+        "halite": 2.088977860557497,
+        "other": 0.661037628003396
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 156.944,
+       "attention": {
+        "gypsum": 0.4831145314752323,
+        "halite": 0.34949309944371554,
+        "other": 0.16739236743693597
+       },
+       "phase_area_percent": {
+        "gypsum": 1.3700853604939767,
+        "halite": 1.7073382032569497,
+        "other": 0.743672252522083
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 181.728,
+       "attention": {
+        "gypsum": 0.7044260908271702,
+        "halite": 0.1945765624882374,
+        "other": 0.10099735473700858
+       },
+       "phase_area_percent": {
+        "gypsum": 2.3336943577975036,
+        "halite": 1.7131310679018499,
+        "other": 0.740051189577207
+       }
+      },
+      "1.5": {
+       "n": 125,
+       "seeds": 219.176,
+       "attention": {
+        "gypsum": 0.8426304604549856,
+        "halite": 0.10354550535332138,
+        "other": 0.05382402911694062
+       },
+       "phase_area_percent": {
+        "gypsum": 4.386480779852718,
+        "halite": 1.8166548788547516,
+        "other": 0.6729732999810949
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 256.472,
+       "attention": {
+        "gypsum": 0.9294812335892606,
+        "halite": 0.04176530920422109,
+        "other": 0.028753448802141413
+       },
+       "phase_area_percent": {
+        "gypsum": 4.616352321580052,
+        "halite": 1.8310557909309866,
+        "other": 0.7244394594104961
+       }
+      }
+     },
+     "MgSO4": {
+      "0.25": {
+       "n": 125,
+       "seeds": 208.72,
+       "attention": {
+        "gypsum": 0.634730256426018,
+        "halite": 0.25413712771367813,
+        "other": 0.11113262136356211
+       },
+       "phase_area_percent": {
+        "gypsum": 2.5469115331768992,
+        "halite": 2.434039284661412,
+        "other": 0.9100347245577723
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 201.864,
+       "attention": {
+        "gypsum": 0.6735642774924746,
+        "halite": 0.22181343836722156,
+        "other": 0.10462228702272687
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7425244488753378,
+        "halite": 2.274404147826135,
+        "other": 0.7648684569401667
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 168.36,
+       "attention": {
+        "gypsum": 0.6759559864752633,
+        "halite": 0.2198051542694513,
+        "other": 0.10423885934229707
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6930991699104196,
+        "halite": 1.5264275137335062,
+        "other": 0.5656519463984296
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 188.56,
+       "attention": {
+        "gypsum": 0.657124776168641,
+        "halite": 0.23158617970370832,
+        "other": 0.11128904456951902
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6273172252927903,
+        "halite": 1.7398407765664161,
+        "other": 0.692798734176904
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 176.496,
+       "attention": {
+        "gypsum": 0.6180199298753913,
+        "halite": 0.23249282013318506,
+        "other": 0.14948724170840672
+       },
+       "phase_area_percent": {
+        "gypsum": 2.5271158988107345,
+        "halite": 1.1824460787145654,
+        "other": 0.6088199674210045
+       }
+      }
+     }
+    }
+   },
+   {
+    "radial_median_r": {
+     "C": 0.5889687116403162,
+     "Ca": 0.9789459476296516,
+     "Cl": 0.9270528612756515,
+     "Mg": 0.7690516850959741,
+     "Na": 0.8799564248144454,
+     "O": 0.9000004769920307,
+     "S": 0.9833022343998532
+    },
+    "phase_salt_spearman": {
+     "gypsum": {
+      "NaHCO3": -0.49319697081761654,
+      "CaCl2": 0.7020364250662582,
+      "MgSO4": -0.057539960130480856
+     },
+     "halite": {
+      "NaHCO3": 0.48283150066769454,
+      "CaCl2": 0.07238271139779212,
+      "MgSO4": -0.3339399560580457
+     },
+     "other": {
+      "NaHCO3": -0.09925266880397242,
+      "CaCl2": 0.027384154957477102,
+      "MgSO4": -0.10599994398928166
+     }
+    },
+    "radial_position": {
+     "gypsum": {
+      "q25": 0.9125997776476105,
+      "median": 0.9517776683825204,
+      "q75": 0.9715658270091866,
+      "n": 625
+     },
+     "halite": {
+      "q25": 0.6374080372659103,
+      "median": 0.731136468447115,
+      "q75": 0.8163908918343357,
+      "n": 625
+     },
+     "other": {
+      "q25": 0.6139281852318045,
+      "median": 0.688786421840771,
+      "q75": 0.7788625536206748,
+      "n": 625
+     }
+    },
+    "seeds": {
+     "mean": 194.1408,
+     "median": 170.0,
+     "droplets_without_seed": 0
+    },
+    "attention_by_phase": {
+     "gypsum": 0.6487784403182272,
+     "halite": 0.24955634695138396,
+     "other": 0.10166521512579162
+    },
+    "by_level": {
+     "NaHCO3": {
+      "0.25": {
+       "n": 125,
+       "seeds": 205.36,
+       "attention": {
+        "gypsum": 0.8603756262978159,
+        "halite": 0.08212842389411722,
+        "other": 0.05749595446066178
+       },
+       "phase_area_percent": {
+        "gypsum": 4.4326340785715725,
+        "halite": 1.2649073051288724,
+        "other": 0.9433117535663769
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 174.44,
+       "attention": {
+        "gypsum": 0.8171743893954753,
+        "halite": 0.10102262800072696,
+        "other": 0.08180298399137165
+       },
+       "phase_area_percent": {
+        "gypsum": 3.3485678500728677,
+        "halite": 1.2094174550147727,
+        "other": 0.6920230807503686
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 171.72,
+       "attention": {
+        "gypsum": 0.6874121257976956,
+        "halite": 0.2512234353681229,
+        "other": 0.061364436140500335
+       },
+       "phase_area_percent": {
+        "gypsum": 2.647018774435855,
+        "halite": 1.891780005954206,
+        "other": 0.2659156559151597
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 122.192,
+       "attention": {
+        "gypsum": 0.5858410293862774,
+        "halite": 0.3345558016551256,
+        "other": 0.07960317408541835
+       },
+       "phase_area_percent": {
+        "gypsum": 2.1660580648778707,
+        "halite": 1.9934108213870785,
+        "other": 0.1970475013135001
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 296.992,
+       "attention": {
+        "gypsum": 0.29308903071387155,
+        "halite": 0.47885144583882716,
+        "other": 0.22805952695100595
+       },
+       "phase_area_percent": {
+        "gypsum": 0.7035008616512641,
+        "halite": 3.2123382519930606,
+        "other": 1.3627307899296284
+       }
+      }
+     },
+     "CaCl2": {
+      "0.5": {
+       "n": 125,
+       "seeds": 128.416,
+       "attention": {
+        "gypsum": 0.28389222384713303,
+        "halite": 0.49279208045326783,
+        "other": 0.22331569538241552
+       },
+       "phase_area_percent": {
+        "gypsum": 0.37488119247718715,
+        "halite": 2.0836967376293614,
+        "other": 0.6601951342308894
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 166.12,
+       "attention": {
+        "gypsum": 0.4903475976178679,
+        "halite": 0.38067083671470336,
+        "other": 0.12898157059194187
+       },
+       "phase_area_percent": {
+        "gypsum": 1.3672312480193796,
+        "halite": 1.8044741946621798,
+        "other": 0.7195700829848648
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 193.712,
+       "attention": {
+        "gypsum": 0.7114478992434486,
+        "halite": 0.2013204967830981,
+        "other": 0.08723160888012436
+       },
+       "phase_area_percent": {
+        "gypsum": 2.3837562553817406,
+        "halite": 1.840125535055995,
+        "other": 0.7370345816249028
+       }
+      },
+      "1.5": {
+       "n": 125,
+       "seeds": 225.184,
+       "attention": {
+        "gypsum": 0.8401016120758109,
+        "halite": 0.1184037002323267,
+        "other": 0.04149468785095386
+       },
+       "phase_area_percent": {
+        "gypsum": 4.493568810774013,
+        "halite": 1.9167756570503114,
+        "other": 0.627863925427664
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 257.272,
+       "attention": {
+        "gypsum": 0.9181028688068752,
+        "halite": 0.05459462057352395,
+        "other": 0.027302512923522478
+       },
+       "phase_area_percent": {
+        "gypsum": 4.67834212295711,
+        "halite": 1.9267817150801418,
+        "other": 0.7163650572067127
+       }
+      }
+     },
+     "MgSO4": {
+      "0.25": {
+       "n": 125,
+       "seeds": 226.744,
+       "attention": {
+        "gypsum": 0.6547255515003069,
+        "halite": 0.23353127397030643,
+        "other": 0.11174317680228824
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6701564707094803,
+        "halite": 2.6202970994636416,
+        "other": 0.9346680520335212
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 195.112,
+       "attention": {
+        "gypsum": 0.6585578372369562,
+        "halite": 0.24536240766492404,
+        "other": 0.09607975959386598
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6600265737157316,
+        "halite": 2.3182290459051726,
+        "other": 0.7285456879297272
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 174.24,
+       "attention": {
+        "gypsum": 0.653547078379554,
+        "halite": 0.27261525658917274,
+        "other": 0.07383766984017193
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6868765101768077,
+        "halite": 1.6365161133930086,
+        "other": 0.5655167273129337
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 195.472,
+       "attention": {
+        "gypsum": 0.6574075078469871,
+        "halite": 0.2440866767257502,
+        "other": 0.09850581114809143
+       },
+       "phase_area_percent": {
+        "gypsum": 2.669435072503984,
+        "halite": 1.7628385439515115,
+        "other": 0.7018274509347975
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 179.136,
+       "attention": {
+        "gypsum": 0.6196542266273315,
+        "halite": 0.2521861198067664,
+        "other": 0.12815965824454054
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6112850025034278,
+        "halite": 1.2339730367646553,
+        "other": 0.530470863264054
+       }
+      }
+     }
+    }
+   },
+   {
+    "radial_median_r": {
+     "C": 0.5771907492506481,
+     "Ca": 0.9786129892593102,
+     "Cl": 0.920569414803294,
+     "Mg": 0.7749528252587525,
+     "Na": 0.8692056668549012,
+     "O": 0.8991613241481136,
+     "S": 0.9826962256735634
+    },
+    "phase_salt_spearman": {
+     "gypsum": {
+      "NaHCO3": -0.5078014354148147,
+      "CaCl2": 0.6929125538816624,
+      "MgSO4": -0.050635917399044564
+     },
+     "halite": {
+      "NaHCO3": 0.48266845648867707,
+      "CaCl2": 0.05589076485843657,
+      "MgSO4": -0.32585701737559253
+     },
+     "other": {
+      "NaHCO3": -0.07901084324804478,
+      "CaCl2": -0.008653568546214428,
+      "MgSO4": -0.12803519027290303
+     }
+    },
+    "radial_position": {
+     "gypsum": {
+      "q25": 0.9127037050633402,
+      "median": 0.9546795940531191,
+      "q75": 0.9737048494034678,
+      "n": 625
+     },
+     "halite": {
+      "q25": 0.6342436332968875,
+      "median": 0.736889534153383,
+      "q75": 0.820922987906986,
+      "n": 625
+     },
+     "other": {
+      "q25": 0.6311024647408054,
+      "median": 0.6976627733048031,
+      "q75": 0.7889186234379139,
+      "n": 625
+     }
+    },
+    "seeds": {
+     "mean": 193.912,
+     "median": 172.0,
+     "droplets_without_seed": 0
+    },
+    "attention_by_phase": {
+     "gypsum": 0.6530013017171714,
+     "halite": 0.2413740569529723,
+     "other": 0.10562464404512298
+    },
+    "by_level": {
+     "NaHCO3": {
+      "0.25": {
+       "n": 125,
+       "seeds": 206.728,
+       "attention": {
+        "gypsum": 0.8674892556925696,
+        "halite": 0.0721223970218929,
+        "other": 0.06038834860158339
+       },
+       "phase_area_percent": {
+        "gypsum": 4.528375539416447,
+        "halite": 1.246301540452987,
+        "other": 0.9897706755320541
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 173.76,
+       "attention": {
+        "gypsum": 0.8292155310919035,
+        "halite": 0.08442235985830711,
+        "other": 0.0863621093958418
+       },
+       "phase_area_percent": {
+        "gypsum": 3.4225276095210573,
+        "halite": 1.208991608885117,
+        "other": 0.722460461477749
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 173.44,
+       "attention": {
+        "gypsum": 0.6953658440270746,
+        "halite": 0.2362497588225186,
+        "other": 0.06838440147689546
+       },
+       "phase_area_percent": {
+        "gypsum": 2.686259722383693,
+        "halite": 1.9075327266007664,
+        "other": 0.30454058707691734
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 123.816,
+       "attention": {
+        "gypsum": 0.5746987462810422,
+        "halite": 0.3357277393156095,
+        "other": 0.08957352379143957
+       },
+       "phase_area_percent": {
+        "gypsum": 2.1810185701440785,
+        "halite": 1.9866145343519745,
+        "other": 0.2425824712147005
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 291.816,
+       "attention": {
+        "gypsum": 0.2982371314932671,
+        "halite": 0.47834802974653357,
+        "other": 0.22341483695985465
+       },
+       "phase_area_percent": {
+        "gypsum": 0.7104903887491674,
+        "halite": 3.084243816882372,
+        "other": 1.3660167377442123
+       }
+      }
+     },
+     "CaCl2": {
+      "0.5": {
+       "n": 125,
+       "seeds": 131.816,
+       "attention": {
+        "gypsum": 0.3103196841908607,
+        "halite": 0.4592252476110629,
+        "other": 0.2304550654644507
+       },
+       "phase_area_percent": {
+        "gypsum": 0.40685514973010867,
+        "halite": 2.064203000278212,
+        "other": 0.7351440378697589
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 161.304,
+       "attention": {
+        "gypsum": 0.48974165648633916,
+        "halite": 0.3792168389682128,
+        "other": 0.1310415066167916
+       },
+       "phase_area_percent": {
+        "gypsum": 1.409660335953231,
+        "halite": 1.7729452759958804,
+        "other": 0.7327563283266499
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 190.896,
+       "attention": {
+        "gypsum": 0.7109363944433138,
+        "halite": 0.20190952641258794,
+        "other": 0.08715408122924913
+       },
+       "phase_area_percent": {
+        "gypsum": 2.391741140373051,
+        "halite": 1.7875771522521973,
+        "other": 0.7536695683607831
+       }
+      },
+      "1.5": {
+       "n": 125,
+       "seeds": 225.904,
+       "attention": {
+        "gypsum": 0.8343852906821971,
+        "halite": 0.11728286570251718,
+        "other": 0.048331846045971405
+       },
+       "phase_area_percent": {
+        "gypsum": 4.5312130016740415,
+        "halite": 1.9004169734194876,
+        "other": 0.6348964158911258
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 259.64,
+       "attention": {
+        "gypsum": 0.9196234827831459,
+        "halite": 0.0492358060704807,
+        "other": 0.031140720869152115
+       },
+       "phase_area_percent": {
+        "gypsum": 4.789202202484011,
+        "halite": 1.9085418252274395,
+        "other": 0.7689045825973153
+       }
+      }
+     },
+     "MgSO4": {
+      "0.25": {
+       "n": 125,
+       "seeds": 221.816,
+       "attention": {
+        "gypsum": 0.6302950736497889,
+        "halite": 0.2616391471453528,
+        "other": 0.10806577980330397
+       },
+       "phase_area_percent": {
+        "gypsum": 2.652681845985353,
+        "halite": 2.4861036026850343,
+        "other": 0.9354626954300329
+       }
+      },
+      "0.5": {
+       "n": 125,
+       "seeds": 197.6,
+       "attention": {
+        "gypsum": 0.6794683328423439,
+        "halite": 0.2283774155340806,
+        "other": 0.09215425732399792
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7753849447704853,
+        "halite": 2.3599710753187537,
+        "other": 0.7559436896000988
+       }
+      },
+      "0.75": {
+       "n": 125,
+       "seeds": 177.952,
+       "attention": {
+        "gypsum": 0.6688506144279489,
+        "halite": 0.24156682887604305,
+        "other": 0.08958255916170194
+       },
+       "phase_area_percent": {
+        "gypsum": 2.7934063846070787,
+        "halite": 1.614562974870205,
+        "other": 0.6361143973423168
+       }
+      },
+      "1": {
+       "n": 125,
+       "seeds": 192.552,
+       "attention": {
+        "gypsum": 0.6648124532998763,
+        "halite": 0.23594051726192336,
+        "other": 0.09924702858373367
+       },
+       "phase_area_percent": {
+        "gypsum": 2.675012998608872,
+        "halite": 1.7213242939673363,
+        "other": 0.742390233417973
+       }
+      },
+      "2": {
+       "n": 125,
+       "seeds": 179.64,
+       "attention": {
+        "gypsum": 0.621580034365899,
+        "halite": 0.2393463759474616,
+        "other": 0.1390735953528774
+       },
+       "phase_area_percent": {
+        "gypsum": 2.6321856562426547,
+        "halite": 1.2517222803318873,
+        "other": 0.5554599172552116
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ "warnings": [],
+ "signature": "63bd1f121edc61f9dfda1b4a7ee43d2b9ffbcc1c97f05b1cb64eaa27f59dfc4e",
+ "created": "2026-11-30T00:18:27+08:00"
+}

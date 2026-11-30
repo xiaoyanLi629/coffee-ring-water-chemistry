@@ -1,0 +1,557 @@
+{
+ "macros": {
+  "Rreader": {
+   "value": 0.8369134356261165,
+   "tex": "0.837",
+   "source": {
+    "definition": "7-element mean R2, fold mean: EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderThree": {
+   "value": 0.8380585416671881,
+   "tex": "0.838",
+   "source": {
+    "definition": "3-salt mean R2: EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNa": {
+   "value": 0.8788966019650151,
+   "tex": "0.88",
+   "source": {
+    "definition": "R2 of NaHCO3: EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderNa": {
+   "value": 0.15223956816196443,
+   "tex": "0.15",
+   "source": {
+    "definition": "MAE of NaHCO3 (mM): EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderCa": {
+   "value": 0.7844157281016539,
+   "tex": "0.78",
+   "source": {
+    "definition": "R2 of CaCl2: EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderCa": {
+   "value": 0.16980361802577973,
+   "tex": "0.17",
+   "source": {
+    "definition": "MAE of CaCl2 (mM): EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderMg": {
+   "value": 0.850863294934895,
+   "tex": "0.85",
+   "source": {
+    "definition": "R2 of MgSO4: EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderMg": {
+   "value": 0.154848086810112,
+   "tex": "0.15",
+   "source": {
+    "definition": "MAE of MgSO4 (mM): EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNoTTA": {
+   "value": 0.8331749201805814,
+   "tex": "0.833",
+   "source": {
+    "definition": "7-element mean R2, fold mean: EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNoTTAThree": {
+   "value": 0.8340692749651307,
+   "tex": "0.834",
+   "source": {
+    "definition": "3-salt mean R2: EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNoTTANa": {
+   "value": 0.8753240129930576,
+   "tex": "0.88",
+   "source": {
+    "definition": "R2 of NaHCO3: EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderNoTTANa": {
+   "value": 0.15537271864414218,
+   "tex": "0.16",
+   "source": {
+    "definition": "MAE of NaHCO3 (mM): EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNoTTACa": {
+   "value": 0.7780625101965093,
+   "tex": "0.78",
+   "source": {
+    "definition": "R2 of CaCl2: EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderNoTTACa": {
+   "value": 0.17345622456073762,
+   "tex": "0.17",
+   "source": {
+    "definition": "MAE of CaCl2 (mM): EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RreaderNoTTAMg": {
+   "value": 0.8488213017058255,
+   "tex": "0.85",
+   "source": {
+    "definition": "R2 of MgSO4: EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEreaderNoTTAMg": {
+   "value": 0.15684998363256453,
+   "tex": "0.16",
+   "source": {
+    "definition": "MAE of MgSO4 (mM): EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingle": {
+   "value": 0.6864392447331157,
+   "tex": "0.686",
+   "source": {
+    "definition": "7-element mean R2, fold mean: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleThree": {
+   "value": 0.6964738148291528,
+   "tex": "0.696",
+   "source": {
+    "definition": "3-salt mean R2: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNa": {
+   "value": 0.8903949711663,
+   "tex": "0.89",
+   "source": {
+    "definition": "R2 of NaHCO3: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleNa": {
+   "value": 0.14043854622046154,
+   "tex": "0.14",
+   "source": {
+    "definition": "MAE of NaHCO3 (mM): staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleCa": {
+   "value": 0.6865829489884101,
+   "tex": "0.69",
+   "source": {
+    "definition": "R2 of CaCl2: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleCa": {
+   "value": 0.20569747459093732,
+   "tex": "0.21",
+   "source": {
+    "definition": "MAE of CaCl2 (mM): staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleMg": {
+   "value": 0.5124435243327489,
+   "tex": "0.51",
+   "source": {
+    "definition": "R2 of MgSO4: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleMg": {
+   "value": 0.2987336367925008,
+   "tex": "0.30",
+   "source": {
+    "definition": "MAE of MgSO4 (mM): staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNoTTA": {
+   "value": 0.6761723496646389,
+   "tex": "0.676",
+   "source": {
+    "definition": "7-element mean R2, fold mean: staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNoTTAThree": {
+   "value": 0.6863487826746955,
+   "tex": "0.686",
+   "source": {
+    "definition": "3-salt mean R2: staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNoTTANa": {
+   "value": 0.8844785367178503,
+   "tex": "0.88",
+   "source": {
+    "definition": "R2 of NaHCO3: staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleNoTTANa": {
+   "value": 0.14314158420562745,
+   "tex": "0.14",
+   "source": {
+    "definition": "MAE of NaHCO3 (mM): staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNoTTACa": {
+   "value": 0.6711553877711213,
+   "tex": "0.67",
+   "source": {
+    "definition": "R2 of CaCl2: staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleNoTTACa": {
+   "value": 0.21083631296157837,
+   "tex": "0.21",
+   "source": {
+    "definition": "MAE of CaCl2 (mM): staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqSingleNoTTAMg": {
+   "value": 0.5034124235351148,
+   "tex": "0.50",
+   "source": {
+    "definition": "R2 of MgSO4: staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "MAEseqSingleNoTTAMg": {
+   "value": 0.30046143819491067,
+   "tex": "0.30",
+   "source": {
+    "definition": "MAE of MgSO4 (mM): staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "section": "reference",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/reference.json"
+    ]
+   }
+  },
+  "RseqEns": {
+   "value": 0.696321373150308,
+   "tex": "0.696",
+   "source": {
+    "definition": "staged pipeline, mean prediction of its 3 seeds with 8-fold augmentation: 7-element mean R2",
+    "section": "reference",
+    "runs": [
+     "step3_unet_pc448_reg",
+     "step3_unet_pc448_reg_s1",
+     "step3_unet_pc448_reg_s2"
+    ]
+   }
+  },
+  "RseqEnsThree": {
+   "value": 0.7056374788291168,
+   "tex": "0.706",
+   "source": {
+    "definition": "staged pipeline, 3-seed ensemble: 3-salt mean R2",
+    "section": "reference",
+    "runs": [
+     "step3_unet_pc448_reg",
+     "step3_unet_pc448_reg_s1",
+     "step3_unet_pc448_reg_s2"
+    ]
+   }
+  },
+  "DSeq": {
+   "value": 0.06917602931375255,
+   "tex": "$+0.069$ [0.047, 0.104]",
+   "source": {
+    "definition": "7-element mean R2: ours single model minus the staged pipeline (8-fold augmentation), recipe bootstrap",
+    "section": "reference",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4",
+     "step3_unet_pc448_reg",
+     "step3_unet_pc448_reg_s1",
+     "step3_unet_pc448_reg_s2"
+    ]
+   }
+  },
+  "DSeqThree": {
+   "value": 0.06810668988868551,
+   "tex": "$+0.068$ [0.046, 0.102]",
+   "source": {
+    "definition": "3-salt mean R2: ours single model minus the staged pipeline (8-fold augmentation), recipe bootstrap",
+    "section": "reference",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4",
+     "step3_unet_pc448_reg",
+     "step3_unet_pc448_reg_s1",
+     "step3_unet_pc448_reg_s2"
+    ]
+   }
+  }
+ },
+ "data": {
+  "rows": {
+   "reader": {
+    "label": "EDS reader (reads true EDS maps), with 8-fold augmentation",
+    "n_seeds": 1,
+    "mean": {
+     "R2_mean3": 0.8380585416671881,
+     "R2_NaHCO3": 0.8788966019650151,
+     "R2_CaCl2": 0.7844157281016539,
+     "R2_MgSO4": 0.850863294934895,
+     "R2_CaMg": 0.8176395115182744,
+     "MAE_mean3": 0.15896375766595205,
+     "MAE_NaHCO3": 0.15223956816196443,
+     "MAE_CaCl2": 0.16980361802577973,
+     "MAE_MgSO4": 0.154848086810112,
+     "R2_el7": 0.8369134356261165,
+     "MAE_el7": 0.2853094673837934,
+     "R2_C": 0.8774818014481023,
+     "R2_Ca": 0.7812313459097338,
+     "R2_Cl": 0.7839538908400666,
+     "R2_Mg": 0.852089678992052,
+     "R2_Na": 0.8788400653342368,
+     "R2_O": 0.8378696094859963,
+     "R2_S": 0.8469276573726271,
+     "hardness_acc": 0.8496
+    },
+    "hardness": {
+     "accuracy": 0.8496
+    },
+    "ours_minus_this": {
+     "R2_mean3": {
+      "delta": -0.07347803694934973,
+      "ci95": [
+       -0.12082779788053215,
+       -0.04721235317113502
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "readerNoTTA": {
+    "label": "EDS reader (reads true EDS maps), without 8-fold augmentation",
+    "n_seeds": 1,
+    "mean": {
+     "R2_mean3": 0.8340692749651307,
+     "R2_NaHCO3": 0.8753240129930576,
+     "R2_CaCl2": 0.7780625101965093,
+     "R2_MgSO4": 0.8488213017058255,
+     "R2_CaMg": 0.8134419059511674,
+     "MAE_mean3": 0.16189297561248142,
+     "MAE_NaHCO3": 0.15537271864414218,
+     "MAE_CaCl2": 0.17345622456073762,
+     "MAE_MgSO4": 0.15684998363256453,
+     "R2_el7": 0.8331749201805814,
+     "MAE_el7": 0.2884352117981229,
+     "R2_C": 0.8737427962011106,
+     "R2_Ca": 0.7732001987242831,
+     "R2_Cl": 0.7786003986986908,
+     "R2_Mg": 0.8487207408200341,
+     "R2_Na": 0.8750337901956449,
+     "R2_O": 0.8373216166653072,
+     "R2_S": 0.8456048999589989,
+     "hardness_acc": 0.8528
+    },
+    "hardness": {
+     "accuracy": 0.8528
+    }
+   },
+   "staged": {
+    "label": "staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.6964738148291528,
+     "R2_NaHCO3": 0.8903949711663,
+     "R2_CaCl2": 0.6865829489884101,
+     "R2_MgSO4": 0.5124435243327489,
+     "R2_CaMg": 0.5995132366605794,
+     "MAE_mean3": 0.2149565525346332,
+     "MAE_NaHCO3": 0.14043854622046154,
+     "MAE_CaCl2": 0.20569747459093732,
+     "MAE_MgSO4": 0.2987336367925008,
+     "R2_el7": 0.6864392447331157,
+     "MAE_el7": 0.40378472820463635,
+     "R2_C": 0.8885560816883501,
+     "R2_Ca": 0.6855180734144061,
+     "R2_Cl": 0.6837625392893486,
+     "R2_Mg": 0.518236689993983,
+     "R2_Na": 0.890993619364857,
+     "R2_O": 0.6332456270505105,
+     "R2_S": 0.5047620823303552,
+     "hardness_acc": 0.8058666666666667
+    },
+    "hardness": {
+     "accuracy": 0.8058666666666667
+    },
+    "ours_minus_this": {
+     "R2_mean3": {
+      "delta": 0.06810668988868551,
+      "ci95": [
+       0.04611514589987376,
+       0.10190718000279012
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "stagedNoTTA": {
+    "label": "staged pipeline, mean over 3 seeds, without 8-fold augmentation",
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.6863487826746955,
+     "R2_NaHCO3": 0.8844785367178503,
+     "R2_CaCl2": 0.6711553877711213,
+     "R2_MgSO4": 0.5034124235351148,
+     "R2_CaMg": 0.5872839056531182,
+     "MAE_mean3": 0.2181464451207055,
+     "MAE_NaHCO3": 0.14314158420562745,
+     "MAE_CaCl2": 0.21083631296157837,
+     "MAE_MgSO4": 0.30046143819491067,
+     "R2_el7": 0.6761723496646389,
+     "MAE_el7": 0.40907726762635366,
+     "R2_C": 0.8823471431115859,
+     "R2_Ca": 0.669331646908294,
+     "R2_Cl": 0.668442662116262,
+     "R2_Mg": 0.5090812070562049,
+     "R2_Na": 0.8849898008987095,
+     "R2_O": 0.6235052564676881,
+     "R2_S": 0.4955087310937281,
+     "hardness_acc": 0.8064
+    },
+    "hardness": {
+     "accuracy": 0.8064
+    }
+   }
+  }
+ },
+ "warnings": [],
+ "signature": "8886f89a507604a2b6ec45ddf66f39a40d78294f796f87a17539c7c4cac413d5",
+ "created": "2026-11-30T00:17:59+08:00"
+}

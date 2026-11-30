@@ -1,0 +1,76 @@
+{
+ "run": "step3_unet_pc448_reg_s2",
+ "kind": "staged",
+ "fold": 1,
+ "part": "test",
+ "split": "data/splits/cv5_seed2026.json",
+ "n": 125,
+ "limit": 0,
+ "tta": 8,
+ "precision": "float32",
+ "epoch": 79,
+ "reproduction": {
+  "reference": "stored pred_point of the first submission",
+  "source": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5/step3_unet_pc448_reg_s2/fold1/pred_test.npz",
+  "mean_abs_diff_std": 0.00305400462821126,
+  "max_abs_diff_std": 0.017920035868883133,
+  "max_abs_diff_mM": 0.052748680114746094,
+  "tol_mean": 0.02,
+  "tol_max": 0.5,
+  "pass": true
+ },
+ "tta_metrics": {
+  "R2_salt": {
+   "NaHCO3": 0.9439790778733005,
+   "CaCl2": 0.5224288465965395,
+   "MgSO4": 0.6404511526868396
+  },
+  "MAE_salt": {
+   "NaHCO3": 0.10024630618095398,
+   "CaCl2": 0.2361245356798172,
+   "MgSO4": 0.2962578428983688
+  },
+  "R2_el7": 0.6938191926147652,
+  "hardness_acc": 0.712
+ },
+ "identity_metrics": {
+  "R2_salt": {
+   "NaHCO3": 0.9335476179635217,
+   "CaCl2": 0.4610696184616161,
+   "MgSO4": 0.6270283338823428
+  },
+  "MAE_salt": {
+   "NaHCO3": 0.1094923722743988,
+   "CaCl2": 0.24967775523662566,
+   "MgSO4": 0.2981791840791702
+  },
+  "R2_el7": 0.6674709793138451,
+  "hardness_acc": 0.712
+ },
+ "train_sd_mM": [
+  0.6086228489875793,
+  0.5499943494796753,
+  1.0999886989593506,
+  0.5598229765892029,
+  0.6086228489875793,
+  2.943558931350708,
+  0.5598229765892029
+ ],
+ "checkpoint": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5/step3_unet_pc448_reg_s2/fold1/best.pt",
+ "checkpoint_sha256": "f336e9fc4d4bc05d3cfca77da269dc38ae9b4035e97982d915d5cc53a648bfdb",
+ "stage1_checkpoint": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5/unet_pc448_reg/fold1/best.pt",
+ "stage1_checkpoint_sha256": "11acbec2f3d63609b881aed5866057ae4a4e4c59c22bbc9038c68443ae89ecd7",
+ "stage1_cache_check": {
+  "checked": true,
+  "path": "/root/autodl-tmp/coffee_cache/unet_pc448_reg/fold1/maps_test.npz",
+  "mean_abs_diff_255": 0.005134839650145773,
+  "max_abs_diff_255": 1,
+  "share_of_equal_pixels": 0.9948651603498543,
+  "tol_mean_255": 0.5,
+  "pass": true
+ },
+ "device": "cpu",
+ "torch": "2.14.0+cu130",
+ "script_sha256": "1eef510dc712e07b364f4668d7dceb169353082b16a7ff723316aef99d45f83d",
+ "created": "2026-11-29T20:53:17+08:00"
+}

@@ -1,0 +1,315 @@
+{
+ "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/data/derived/eds_registration.json",
+ "grid": [
+  758,
+  1010
+ ],
+ "rule": "per-droplet fit used if 0.995 <= s <= 1.03 and |tx|, |ty| <= 20, else the median of such fits",
+ "median_all_droplets": {
+  "s": 1.008,
+  "tx": -3.0,
+  "ty": 4.0
+ },
+ "n_droplets": 625,
+ "n_fallback": 119,
+ "n_fallback_stored": 119,
+ "splits": {
+  "recipe": {
+   "folds": [
+    {
+     "fold": 0,
+     "train_droplets": 425,
+     "train_droplets_with_typical_fit": 340,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 85,
+     "fallback_droplets_in_val": 9,
+     "fallback_droplets_in_test": 25
+    },
+    {
+     "fold": 1,
+     "train_droplets": 425,
+     "train_droplets_with_typical_fit": 356,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 69,
+     "fallback_droplets_in_val": 24,
+     "fallback_droplets_in_test": 26
+    },
+    {
+     "fold": 2,
+     "train_droplets": 425,
+     "train_droplets_with_typical_fit": 347,
+     "median": {
+      "s": 1.006,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": -0.0020000000000000018,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 78,
+     "fallback_droplets_in_val": 18,
+     "fallback_droplets_in_test": 23
+    },
+    {
+     "fold": 3,
+     "train_droplets": 425,
+     "train_droplets_with_typical_fit": 347,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 78,
+     "fallback_droplets_in_val": 21,
+     "fallback_droplets_in_test": 20
+    },
+    {
+     "fold": 4,
+     "train_droplets": 425,
+     "train_droplets_with_typical_fit": 338,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 87,
+     "fallback_droplets_in_val": 7,
+     "fallback_droplets_in_test": 25
+    }
+   ],
+   "max_abs_change": {
+    "s": 0.0020000000000000018,
+    "tx": 0.0,
+    "ty": 0.0
+   }
+  },
+  "session": {
+   "folds": [
+    {
+     "fold": 0,
+     "train_droplets": 485,
+     "train_droplets_with_typical_fit": 373,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 112,
+     "fallback_droplets_in_val": 3,
+     "fallback_droplets_in_test": 4
+    },
+    {
+     "fold": 1,
+     "train_droplets": 495,
+     "train_droplets_with_typical_fit": 412,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 83,
+     "fallback_droplets_in_val": 23,
+     "fallback_droplets_in_test": 13
+    },
+    {
+     "fold": 2,
+     "train_droplets": 500,
+     "train_droplets_with_typical_fit": 403,
+     "median": {
+      "s": 1.006,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": -0.0020000000000000018,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 97,
+     "fallback_droplets_in_val": 9,
+     "fallback_droplets_in_test": 13
+    },
+    {
+     "fold": 3,
+     "train_droplets": 505,
+     "train_droplets_with_typical_fit": 413,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 92,
+     "fallback_droplets_in_val": 4,
+     "fallback_droplets_in_test": 23
+    },
+    {
+     "fold": 4,
+     "train_droplets": 490,
+     "train_droplets_with_typical_fit": 402,
+     "median": {
+      "s": 1.006,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": -0.0020000000000000018,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 88,
+     "fallback_droplets_in_val": 7,
+     "fallback_droplets_in_test": 24
+    }
+   ],
+   "max_abs_change": {
+    "s": 0.0020000000000000018,
+    "tx": 0.0,
+    "ty": 0.0
+   }
+  },
+  "sessiondev": {
+   "folds": [
+    {
+     "fold": 0,
+     "train_droplets": 540,
+     "train_droplets_with_typical_fit": 435,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 105,
+     "fallback_droplets_in_val": 7,
+     "fallback_droplets_in_test": 7
+    },
+    {
+     "fold": 1,
+     "train_droplets": 505,
+     "train_droplets_with_typical_fit": 400,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 105,
+     "fallback_droplets_in_val": 12,
+     "fallback_droplets_in_test": 2
+    },
+    {
+     "fold": 2,
+     "train_droplets": 515,
+     "train_droplets_with_typical_fit": 414,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 101,
+     "fallback_droplets_in_val": 18,
+     "fallback_droplets_in_test": 0
+    },
+    {
+     "fold": 3,
+     "train_droplets": 495,
+     "train_droplets_with_typical_fit": 412,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 83,
+     "fallback_droplets_in_val": 9,
+     "fallback_droplets_in_test": 27
+    },
+    {
+     "fold": 4,
+     "train_droplets": 540,
+     "train_droplets_with_typical_fit": 441,
+     "median": {
+      "s": 1.008,
+      "tx": -3.0,
+      "ty": 4.0
+     },
+     "change": {
+      "s": 0.0,
+      "tx": 0.0,
+      "ty": 0.0
+     },
+     "fallback_droplets_in_train": 99,
+     "fallback_droplets_in_val": 14,
+     "fallback_droplets_in_test": 6
+    }
+   ],
+   "max_abs_change": {
+    "s": 0.0,
+    "tx": 0.0,
+    "ty": 0.0
+   }
+  }
+ }
+}

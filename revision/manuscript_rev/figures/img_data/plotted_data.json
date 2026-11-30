@@ -1,0 +1,236 @@
+{
+ "grid": [
+  [
+   "T1_S18_1_rep",
+   "T2_S18_3_rep",
+   "T3_S18_2_rep",
+   "T4_S18_4_rep",
+   "T5_S18_5_rep"
+  ],
+  [
+   "T4_S16_5_rep",
+   "T4_S17_3_rep",
+   "T4_S18_4_rep",
+   "T4_S19_1_rep",
+   "T4_S20_5_rep"
+  ],
+  [
+   "T4_S3_5_rep",
+   "T4_S8_2_rep",
+   "T4_S13_3_rep",
+   "T4_S18_4_rep",
+   "T4_S23_2_rep"
+  ]
+ ],
+ "feature": "T3_S3_5_rep",
+ "tiles": [
+  {
+   "sid": "T1_S18_1_rep",
+   "level": 0.25,
+   "salt": "NaHCO3",
+   "recipe": [
+    0.25,
+    1.0,
+    1.0
+   ],
+   "detector": "BEC",
+   "date": "2021-08-14",
+   "mag": "50"
+  },
+  {
+   "sid": "T2_S18_3_rep",
+   "level": 0.5,
+   "salt": "NaHCO3",
+   "recipe": [
+    0.5,
+    1.0,
+    1.0
+   ],
+   "detector": "BEC",
+   "date": "2021-08-16",
+   "mag": "50"
+  },
+  {
+   "sid": "T3_S18_2_rep",
+   "level": 0.75,
+   "salt": "NaHCO3",
+   "recipe": [
+    0.75,
+    1.0,
+    1.0
+   ],
+   "detector": "BEC",
+   "date": "2021-08-27",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S18_4_rep",
+   "level": 1.0,
+   "salt": "NaHCO3",
+   "recipe": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  },
+  {
+   "sid": "T5_S18_5_rep",
+   "level": 2.0,
+   "salt": "NaHCO3",
+   "recipe": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-21",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S16_5_rep",
+   "level": 0.5,
+   "salt": "CaCl2",
+   "recipe": [
+    1.0,
+    0.5,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "55"
+  },
+  {
+   "sid": "T4_S17_3_rep",
+   "level": 0.75,
+   "salt": "CaCl2",
+   "recipe": [
+    1.0,
+    0.75,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S18_4_rep",
+   "level": 1.0,
+   "salt": "CaCl2",
+   "recipe": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S19_1_rep",
+   "level": 1.5,
+   "salt": "CaCl2",
+   "recipe": [
+    1.0,
+    1.5,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S20_5_rep",
+   "level": 2.0,
+   "salt": "CaCl2",
+   "recipe": [
+    1.0,
+    2.0,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "43"
+  },
+  {
+   "sid": "T4_S3_5_rep",
+   "level": 0.25,
+   "salt": "MgSO4",
+   "recipe": [
+    1.0,
+    1.0,
+    0.25
+   ],
+   "detector": "SEI",
+   "date": "2021-08-22",
+   "mag": "40"
+  },
+  {
+   "sid": "T4_S8_2_rep",
+   "level": 0.5,
+   "salt": "MgSO4",
+   "recipe": [
+    1.0,
+    1.0,
+    0.5
+   ],
+   "detector": "SEI",
+   "date": "2021-08-22",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S13_3_rep",
+   "level": 0.75,
+   "salt": "MgSO4",
+   "recipe": [
+    1.0,
+    1.0,
+    0.75
+   ],
+   "detector": "SEI",
+   "date": "2021-08-22",
+   "mag": "45"
+  },
+  {
+   "sid": "T4_S18_4_rep",
+   "level": 1.0,
+   "salt": "MgSO4",
+   "recipe": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  },
+  {
+   "sid": "T4_S23_2_rep",
+   "level": 2.0,
+   "salt": "MgSO4",
+   "recipe": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "detector": "SEI",
+   "date": "2021-08-23",
+   "mag": "50"
+  }
+ ],
+ "feature_recipe": [
+  0.75,
+  1.0,
+  0.25
+ ],
+ "feature_meta": {
+  "sem_signal": "SEI",
+  "sem_date": "2021-08-23",
+  "sem_mag": "50"
+ },
+ "mg_inside_mean_over_outside_median": 1.234001874923706,
+ "mg_inside_mean_over_outside_mean": 1.0585319995880127,
+ "mg_inside_median_over_outside_median": 1.0714285373687744
+}

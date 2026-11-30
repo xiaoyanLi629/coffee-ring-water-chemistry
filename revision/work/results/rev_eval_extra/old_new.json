@@ -1,0 +1,6763 @@
+{
+ "created": "2026-11-30T00:14:40+08:00",
+ "protocol": {
+  "path": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/PROTOCOL.md",
+  "found": true,
+  "sha256": "b07b4982424ccd6a5474ae71a4fe3a421109cd14a31e2affd7e9e1d8d2416faa",
+  "recorded_sha256": [
+   "6ad6f07a608d1bea9f04fc16881dab5dfb1e112cf47669c413eb3f540fe79a03",
+   "becfba2bd9d294d8c92e6d66e8d81043b31d29cd788478727f4cdd1e34d6b851",
+   "ea8f27739ae6b59930f9f00fb9856e6909b401ad3c959abafcae0ccc27a0cbe9",
+   "4475bd47f5e83bd62a2592f94d46fd3cbf86126961e912a90413656db9d8179c",
+   "52bf3ff8d958c7d95e649a315b76b243b32f6831c10ea10cab2e18655ed5d291",
+   "ecd89b4ff8951babef41afdf025a7cfe94708585ee6ded82000cb3e6cec59469",
+   "70363629132cb6ffbe688daf1c153883c253d32707fb46b7e8b9618c848070e6",
+   "0332578e7b8482574c134e45a1bedb23722701ed03b4fac5a8a2a22786740d8d",
+   "b6a396c97910bf5091bbe8c4d48f934d6337ebb722164fe560e1b6e9fa42e1e5",
+   "57259f2c554fdf626adcfaf9274b5bcc79e74ac5da8a4d81d2a4fce95de4e01d",
+   "6813c5d685414614c08c544b9776933d98ca7c4f49e70177888bf6c594f7388b",
+   "33056b81b0addcc67fdbc9177722db66ca8d7564e010a88497ecef0acb7ccc8b",
+   "0bcb72a57de04c6081a501c12a44c015fc0c984481fbee30c86202313556a6dd",
+   "05eadc2334c358de8773081f757554382afb7560b1536f39702febf262a42ac7",
+   "5d25b805ae008400cc0f64a6e4d1e9a92dcf353e467673484ca68ae849eaed4d",
+   "73d0fdc13f3ffbbae925632941b6d882f8fc4fa2e3ccb56cec7ff4f0c78bbbcc",
+   "d7dcb68859f26a6365c780bdbcd7c9f62cd6a173ad5e6581aa6e4d6e4762696a",
+   "9954492b930c28b918bb15637176b48470a352c5e80d4050a980e92060feb273",
+   "b07b4982424ccd6a5474ae71a4fe3a421109cd14a31e2affd7e9e1d8d2416faa"
+  ],
+  "matches_last_recorded": true
+ },
+ "script_sha256": "070cbddc4f31a1f686b2d00ce32baf2cfebabfee84c410c0b2290aa393a37d1a",
+ "selftest": false,
+ "old_evaluation_run_now": [
+  {
+   "script": "eval_primary.py",
+   "command": [
+    "/root/autodl-tmp/coffee-env/bin/python",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/scripts/rev/eval_primary.py",
+    "--preset",
+    "old",
+    "--results",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5",
+    "--out",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_old",
+    "--n_boot",
+    "1000",
+    "--allow_provisional"
+   ],
+   "log": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/old_new/eval_primary_old.log"
+  },
+  {
+   "script": "eval_secondary.py",
+   "command": [
+    "/root/autodl-tmp/coffee-env/bin/python",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/scripts/rev/eval_secondary.py",
+    "--preset",
+    "old",
+    "--results",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5",
+    "--out",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_old",
+    "--n_boot",
+    "1000"
+   ],
+   "log": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/old_new/eval_secondary_old.log"
+  },
+  {
+   "script": "eval_day.py",
+   "command": [
+    "/root/autodl-tmp/coffee-env/bin/python",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/scripts/rev/eval_day.py",
+    "--preset",
+    "old",
+    "--results",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5",
+    "--out",
+    "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_old",
+    "--n_boot",
+    "1000"
+   ],
+   "log": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_extra/old_new/eval_day_old.log"
+  }
+ ],
+ "inputs": {
+  "new_results": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/cv5",
+  "old_results": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5",
+  "new_eval": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval",
+  "old_eval": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_old"
+ },
+ "old_initialisation": {
+  "Ours (single model)": "results/cv5/unet_pc448_reg/fold{fold}/best.pt",
+  "No crystal branch": "results/cv5/unet_pc448_reg/fold{fold}/best.pt",
+  "No EDS-pretrained init": "none",
+  "Step losses off, no init": "none",
+  "Step losses off, init kept": "results/cv5/unet_pc448_reg/fold{fold}/best.pt",
+  "No SEM branch": "results/cv5/unet_pc448_reg/fold{fold}/best.pt"
+ },
+ "metrics": {
+  "recipe": [
+   {
+    "label": "Ours (single model)",
+    "kind": "ours",
+    "old": {
+     "n_seeds": 5,
+     "runs": [
+      "e2e_v10",
+      "e2e_v10_s1",
+      "e2e_v10_s2",
+      "e2e_v10_s3",
+      "e2e_v10_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9042560492082025,
+      "R2_CaCl2": 0.713529621270992,
+      "R2_MgSO4": 0.576661970684661,
+      "MAE_NaHCO3": 0.12103451492309569,
+      "MAE_CaCl2": 0.20260387113571166,
+      "MAE_MgSO4": 0.2798028411579132,
+      "R2_mean3": 0.7314825470546186,
+      "R2_el7": 0.7197623506774433
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2",
+      "main_recipe_s3",
+      "main_recipe_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9137659593836979,
+      "R2_CaCl2": 0.7345473242748523,
+      "R2_MgSO4": 0.6454282304949649,
+      "MAE_NaHCO3": 0.11360723627567293,
+      "MAE_CaCl2": 0.19662354637145996,
+      "MAE_MgSO4": 0.2591728261423111,
+      "R2_mean3": 0.7645805047178383,
+      "R2_el7": 0.7556152740468682
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Ours, 7-run ensemble",
+    "kind": "ensemble",
+    "old": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "e2e_v10",
+      "e2e_v10_s1",
+      "e2e_v10_s2",
+      "e2e_v10tv",
+      "e2e_v10tv_s1",
+      "e2e_v10tv_s2",
+      "e2e_v10tv_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9283752141564658,
+      "R2_CaCl2": 0.7290676757136969,
+      "R2_MgSO4": 0.6155461983352979,
+      "MAE_NaHCO3": 0.10650689757210866,
+      "MAE_CaCl2": 0.19685477036067417,
+      "MAE_MgSO4": 0.2647422061409269,
+      "R2_mean3": 0.7576630294018202,
+      "R2_el7": 0.7475524678741958
+     }
+    },
+    "new": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2",
+      "main_recipe_tv_s0",
+      "main_recipe_tv_s1",
+      "main_recipe_tv_s2",
+      "main_recipe_tv_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9361296549470943,
+      "R2_CaCl2": 0.7367484058375826,
+      "R2_MgSO4": 0.688047710177265,
+      "MAE_NaHCO3": 0.09892423519747598,
+      "MAE_CaCl2": 0.19527912952559334,
+      "MAE_MgSO4": 0.23856125811849319,
+      "R2_mean3": 0.786975256987314,
+      "R2_el7": 0.7803402035091044
+     }
+    },
+    "old_note": "第一次投稿的 7 次集成"
+   },
+   {
+    "label": "Swin-T, 7-run ensemble",
+    "kind": "ensemble",
+    "old": null,
+    "new": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "base_swin_tiny_patch4_window7_224_s0",
+      "base_swin_tiny_patch4_window7_224_s1",
+      "base_swin_tiny_patch4_window7_224_s2",
+      "base_tv_swin_tiny_patch4_window7_224_s0",
+      "base_tv_swin_tiny_patch4_window7_224_s1",
+      "base_tv_swin_tiny_patch4_window7_224_s2",
+      "base_tv_swin_tiny_patch4_window7_224_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9346267850726365,
+      "R2_CaCl2": 0.7172863672510724,
+      "R2_MgSO4": 0.6311171677559952,
+      "MAE_NaHCO3": 0.09871562122617449,
+      "MAE_CaCl2": 0.19820402977125978,
+      "MAE_MgSO4": 0.2448850489003318,
+      "R2_mean3": 0.7610101066932348,
+      "R2_el7": 0.7508277615766048
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "ConvNeXt-T, 7-run ensemble",
+    "kind": "ensemble",
+    "old": null,
+    "new": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "base_convnext_tiny_s0",
+      "base_convnext_tiny_s1",
+      "base_convnext_tiny_s2",
+      "base_tv_convnext_tiny_s0",
+      "base_tv_convnext_tiny_s1",
+      "base_tv_convnext_tiny_s2",
+      "base_tv_convnext_tiny_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9294882056989483,
+      "R2_CaCl2": 0.7117887199572426,
+      "R2_MgSO4": 0.6110495745004516,
+      "MAE_NaHCO3": 0.09949499956880298,
+      "MAE_CaCl2": 0.19709127103941776,
+      "MAE_MgSO4": 0.251438056744848,
+      "R2_mean3": 0.7507755000522142,
+      "R2_el7": 0.7385300833145788
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "DINOv2 ViT-S/14, 7-run ensemble",
+    "kind": "ensemble",
+    "old": null,
+    "new": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "base_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_tv_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_tv_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_tv_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_tv_lr3e5_vit_small_patch14_dinov2_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9289775261480611,
+      "R2_CaCl2": 0.694341142816341,
+      "R2_MgSO4": 0.5988436267033213,
+      "MAE_NaHCO3": 0.09545586402075631,
+      "MAE_CaCl2": 0.20722607145990649,
+      "MAE_MgSO4": 0.25779286539214,
+      "R2_mean3": 0.7407207652225744,
+      "R2_el7": 0.7297327551697281
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "EfficientNetV2-S, 7-run ensemble",
+    "kind": "ensemble",
+    "old": null,
+    "new": {
+     "n_seeds": "7-run ensemble",
+     "runs": [
+      "base_tf_efficientnetv2_s_s0",
+      "base_tf_efficientnetv2_s_s1",
+      "base_tf_efficientnetv2_s_s2",
+      "base_tv_tf_efficientnetv2_s_s0",
+      "base_tv_tf_efficientnetv2_s_s1",
+      "base_tv_tf_efficientnetv2_s_s2",
+      "base_tv_tf_efficientnetv2_s_s3"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9192266211690427,
+      "R2_CaCl2": 0.7429210019052543,
+      "R2_MgSO4": 0.6066835784189388,
+      "MAE_NaHCO3": 0.11270109644957953,
+      "MAE_CaCl2": 0.18949545531954087,
+      "MAE_MgSO4": 0.26407774579525,
+      "R2_mean3": 0.756277067164412,
+      "R2_el7": 0.7432948572426202
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_noglobal_s0",
+      "abl_noglobal_s1",
+      "abl_noglobal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8982887541639334,
+      "R2_CaCl2": 0.7094816895745902,
+      "R2_MgSO4": 0.6173769293771117,
+      "MAE_NaHCO3": 0.13038754640420278,
+      "MAE_CaCl2": 0.20238483940760296,
+      "MAE_MgSO4": 0.26888940793673194,
+      "R2_mean3": 0.7417157910385451,
+      "R2_el7": 0.7347166440016984
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass, concept gradient cut",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_noglobal_detach_s0",
+      "abl_noglobal_detach_s1",
+      "abl_noglobal_detach_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8772939624480404,
+      "R2_CaCl2": 0.6993569775243654,
+      "R2_MgSO4": 0.4780030449781057,
+      "MAE_NaHCO3": 0.14189006253083547,
+      "MAE_CaCl2": 0.20878193378448487,
+      "MAE_MgSO4": 0.3280781861305237,
+      "R2_mean3": 0.6848846616501705,
+      "R2_el7": 0.6709833106781101
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No crystal branch",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "abl10_nocrystal",
+      "abl10_nocrystal_s1",
+      "abl10_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8980145116850132,
+      "R2_CaCl2": 0.7067465057228816,
+      "R2_MgSO4": 0.5579633959140092,
+      "MAE_NaHCO3": 0.12410112618605296,
+      "MAE_CaCl2": 0.2050656513214111,
+      "MAE_MgSO4": 0.28526205717722575,
+      "R2_mean3": 0.720908137773968,
+      "R2_el7": 0.7100239843729298
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_nocrystal_s0",
+      "abl_nocrystal_s1",
+      "abl_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9141272867703939,
+      "R2_CaCl2": 0.7224337885832813,
+      "R2_MgSO4": 0.6479307350334794,
+      "MAE_NaHCO3": 0.1145791319767634,
+      "MAE_CaCl2": 0.1984423979918162,
+      "MAE_MgSO4": 0.25973873673280085,
+      "R2_mean3": 0.7614972701290514,
+      "R2_el7": 0.7533284332206186
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No EDS-pretrained init",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "abl10_noinit",
+      "abl10_noinit_s1",
+      "abl10_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8899422239095204,
+      "R2_CaCl2": 0.7021453551278722,
+      "R2_MgSO4": 0.490620542508557,
+      "MAE_NaHCO3": 0.1272965304851532,
+      "MAE_CaCl2": 0.20582784660657247,
+      "MAE_MgSO4": 0.3082539175669352,
+      "R2_mean3": 0.6942360405153165,
+      "R2_el7": 0.6745159700996535
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_noinit_s0",
+      "abl_noinit_s1",
+      "abl_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8905509869490311,
+      "R2_CaCl2": 0.7188178105000987,
+      "R2_MgSO4": 0.5025787345252263,
+      "MAE_NaHCO3": 0.128382981133461,
+      "MAE_CaCl2": 0.1983190379301707,
+      "MAE_MgSO4": 0.30627263017495476,
+      "R2_mean3": 0.7039825106581188,
+      "R2_el7": 0.6862509107037159
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Step losses off, no init",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "abl10_conconly",
+      "abl10_conconly_s1",
+      "abl10_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8844410925446723,
+      "R2_CaCl2": 0.6777172297240321,
+      "R2_MgSO4": 0.4868006708522064,
+      "MAE_NaHCO3": 0.1280691029071808,
+      "MAE_CaCl2": 0.21819682332674661,
+      "MAE_MgSO4": 0.2996052853981654,
+      "R2_mean3": 0.6829863310403036,
+      "R2_el7": 0.6638643470708591
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_conconly_s0",
+      "abl_conconly_s1",
+      "abl_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9005377266417559,
+      "R2_CaCl2": 0.729735595693194,
+      "R2_MgSO4": 0.5558244806848086,
+      "MAE_NaHCO3": 0.1158562640984853,
+      "MAE_CaCl2": 0.19489051604270932,
+      "MAE_MgSO4": 0.2795421429713567,
+      "R2_mean3": 0.7286992676732528,
+      "R2_el7": 0.7125171724889078
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Step losses off, init kept",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "abl10_conconly_init",
+      "abl10_conconly_init_s1",
+      "abl10_conconly_init_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9077533194679829,
+      "R2_CaCl2": 0.7111852573447274,
+      "R2_MgSO4": 0.5479013399244418,
+      "MAE_NaHCO3": 0.11463396543661752,
+      "MAE_CaCl2": 0.19925830677350365,
+      "MAE_MgSO4": 0.27607981786727903,
+      "R2_mean3": 0.7222799722457175,
+      "R2_el7": 0.7090295788167834
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_conconly_init_s0",
+      "abl_conconly_init_s1",
+      "abl_conconly_init_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9233613181135244,
+      "R2_CaCl2": 0.7041119062533939,
+      "R2_MgSO4": 0.609141271443914,
+      "MAE_NaHCO3": 0.10991441150506338,
+      "MAE_CaCl2": 0.1988602874279022,
+      "MAE_MgSO4": 0.25588799184958144,
+      "R2_mean3": 0.7455381652702774,
+      "R2_el7": 0.7367620712484634
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No SEM branch",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "abl10_nosem",
+      "abl10_nosem_s1",
+      "abl10_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8986795139876751,
+      "R2_CaCl2": 0.7001362759202913,
+      "R2_MgSO4": 0.5724092023518915,
+      "MAE_NaHCO3": 0.12815962246259055,
+      "MAE_CaCl2": 0.2033450395266215,
+      "MAE_MgSO4": 0.2807160856485367,
+      "R2_mean3": 0.7237416640866193,
+      "R2_el7": 0.7145280615919313
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_nosem_s0",
+      "abl_nosem_s1",
+      "abl_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9183115412849038,
+      "R2_CaCl2": 0.7098215849988749,
+      "R2_MgSO4": 0.6506030129719315,
+      "MAE_NaHCO3": 0.11231024064222972,
+      "MAE_CaCl2": 0.2017844662030538,
+      "MAE_MgSO4": 0.25586130956013997,
+      "R2_mean3": 0.7595787130852366,
+      "R2_el7": 0.7532009434421761
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No map loss",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_nomap_s0",
+      "abl_nomap_s1",
+      "abl_nomap_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8755937478960142,
+      "R2_CaCl2": 0.6972214127415577,
+      "R2_MgSO4": 0.5015882664032283,
+      "MAE_NaHCO3": 0.13673659950892128,
+      "MAE_CaCl2": 0.20577434360186256,
+      "MAE_MgSO4": 0.3128130513032278,
+      "R2_mean3": 0.6914678090136,
+      "R2_el7": 0.6734943353254487
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No map loss, init kept",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_nomap_init_s0",
+      "abl_nomap_init_s1",
+      "abl_nomap_init_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9213181668634801,
+      "R2_CaCl2": 0.7082401052013201,
+      "R2_MgSO4": 0.6441977109925111,
+      "MAE_NaHCO3": 0.1104584451595942,
+      "MAE_CaCl2": 0.20699938023885092,
+      "MAE_MgSO4": 0.2602211899995804,
+      "R2_mean3": 0.7579186610191037,
+      "R2_el7": 0.7492998424962134
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No ring statistics",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_nostats_s0",
+      "abl_nostats_s1",
+      "abl_nostats_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9239344315589918,
+      "R2_CaCl2": 0.7282081275483255,
+      "R2_MgSO4": 0.6179276050205535,
+      "MAE_NaHCO3": 0.10884801277319589,
+      "MAE_CaCl2": 0.19808823002179463,
+      "MAE_MgSO4": 0.27362019941012067,
+      "R2_mean3": 0.7566900547092903,
+      "R2_el7": 0.748381934006212
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No concept CNN",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_noconcept_s0",
+      "abl_noconcept_s1",
+      "abl_noconcept_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.924906983648059,
+      "R2_CaCl2": 0.7265396317363692,
+      "R2_MgSO4": 0.6310513421045879,
+      "MAE_NaHCO3": 0.10364597734610241,
+      "MAE_CaCl2": 0.1966206369082133,
+      "MAE_MgSO4": 0.25931155393918354,
+      "R2_mean3": 0.7608326524963386,
+      "R2_el7": 0.7507751189668794
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Mean pooling",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_meanpool_s0",
+      "abl_meanpool_s1",
+      "abl_meanpool_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9160549310564918,
+      "R2_CaCl2": 0.7100974362513611,
+      "R2_MgSO4": 0.6491902071219392,
+      "MAE_NaHCO3": 0.1122764583349228,
+      "MAE_CaCl2": 0.20430551265080768,
+      "MAE_MgSO4": 0.26189079104264573,
+      "R2_mean3": 0.7584475248099306,
+      "R2_el7": 0.7500285714310809
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No radial prior",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_noradial_s0",
+      "abl_noradial_s1",
+      "abl_noradial_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9140468903140228,
+      "R2_CaCl2": 0.7077003977799844,
+      "R2_MgSO4": 0.6340241933842665,
+      "MAE_NaHCO3": 0.114505455493927,
+      "MAE_CaCl2": 0.20394833790461223,
+      "MAE_MgSO4": 0.26695346398353575,
+      "R2_mean3": 0.7519238271594245,
+      "R2_el7": 0.7437231897296951
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Fixed disks",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_fixeddisk_s0",
+      "abl_fixeddisk_s1",
+      "abl_fixeddisk_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9110728201332469,
+      "R2_CaCl2": 0.7150357000231754,
+      "R2_MgSO4": 0.6495391752773189,
+      "MAE_NaHCO3": 0.11883517365455627,
+      "MAE_CaCl2": 0.20571808212598164,
+      "MAE_MgSO4": 0.2618404408931732,
+      "R2_mean3": 0.758549231811247,
+      "R2_el7": 0.7502052720323201
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "One growth round",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_iters1_s0",
+      "abl_iters1_s1",
+      "abl_iters1_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.915522737720382,
+      "R2_CaCl2": 0.7156548724948548,
+      "R2_MgSO4": 0.650442102160687,
+      "MAE_NaHCO3": 0.1123661871910095,
+      "MAE_CaCl2": 0.2030471577167511,
+      "MAE_MgSO4": 0.2603080673058828,
+      "R2_mean3": 0.7605399041253079,
+      "R2_el7": 0.7516723480666759
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Cellpose seeds",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_cellpose_s0",
+      "abl_cellpose_s1",
+      "abl_cellpose_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.914090134339007,
+      "R2_CaCl2": 0.7141018340661747,
+      "R2_MgSO4": 0.640947215570619,
+      "MAE_NaHCO3": 0.11591522303422293,
+      "MAE_CaCl2": 0.20536853874524433,
+      "MAE_MgSO4": 0.2669435183763504,
+      "R2_mean3": 0.7563797279919334,
+      "R2_el7": 0.7485974007308446
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Window radius 6",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_r6_s0",
+      "abl_r6_s1",
+      "abl_r6_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.912985125145962,
+      "R2_CaCl2": 0.7146041768775873,
+      "R2_MgSO4": 0.6283523330019715,
+      "MAE_NaHCO3": 0.1148245653629303,
+      "MAE_CaCl2": 0.20538954507509866,
+      "MAE_MgSO4": 0.2696754124323527,
+      "R2_mean3": 0.751980545008507,
+      "R2_el7": 0.7430013700797091
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Window radius 15",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_r15_s0",
+      "abl_r15_s1",
+      "abl_r15_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9122390669923043,
+      "R2_CaCl2": 0.7301696616603776,
+      "R2_MgSO4": 0.6506769857225843,
+      "MAE_NaHCO3": 0.1162414490779241,
+      "MAE_CaCl2": 0.199729323387146,
+      "MAE_MgSO4": 0.25816822047233584,
+      "R2_mean3": 0.7643619047917554,
+      "R2_el7": 0.7560695172689864
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Window radius 20",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_r20_s0",
+      "abl_r20_s1",
+      "abl_r20_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9105790668783055,
+      "R2_CaCl2": 0.7180074283185669,
+      "R2_MgSO4": 0.6532843302030467,
+      "MAE_NaHCO3": 0.11819881707827251,
+      "MAE_CaCl2": 0.20531347777048747,
+      "MAE_MgSO4": 0.2607534511089325,
+      "R2_mean3": 0.7606236084666397,
+      "R2_el7": 0.7526624768900585
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Hot-spot threshold z=3",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_z3_s0",
+      "abl_z3_s1",
+      "abl_z3_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9174799039937133,
+      "R2_CaCl2": 0.7129354778428603,
+      "R2_MgSO4": 0.6529573551422175,
+      "MAE_NaHCO3": 0.11381394430001575,
+      "MAE_CaCl2": 0.2013112623214722,
+      "MAE_MgSO4": 0.260809920501709,
+      "R2_mean3": 0.7611242456595969,
+      "R2_el7": 0.7535776478699564
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Hot-spot threshold z=5",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "abl_z5_s0",
+      "abl_z5_s1",
+      "abl_z5_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9112273983853858,
+      "R2_CaCl2": 0.726953801138461,
+      "R2_MgSO4": 0.6380231829067691,
+      "MAE_NaHCO3": 0.1165450923760732,
+      "MAE_CaCl2": 0.19949121932983402,
+      "MAE_MgSO4": 0.26742759927113846,
+      "R2_mean3": 0.7587347941435386,
+      "R2_el7": 0.7505722925917316
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "ConvNeXt-T, train+val",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_tv_convnext_tiny_s0",
+      "base_tv_convnext_tiny_s1",
+      "base_tv_convnext_tiny_s2",
+      "base_tv_convnext_tiny_s3",
+      "base_tv_convnext_tiny_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9348900503135471,
+      "R2_CaCl2": 0.7044092154967656,
+      "R2_MgSO4": 0.5904155864383286,
+      "MAE_NaHCO3": 0.09776852222919466,
+      "MAE_CaCl2": 0.2001143377971649,
+      "MAE_MgSO4": 0.2515253641033173,
+      "R2_mean3": 0.7432382840828804,
+      "R2_el7": 0.7308506652810448
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "EfficientNetV2-S, train+val",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_tv_tf_efficientnetv2_s_s0",
+      "base_tv_tf_efficientnetv2_s_s1",
+      "base_tv_tf_efficientnetv2_s_s2",
+      "base_tv_tf_efficientnetv2_s_s3",
+      "base_tv_tf_efficientnetv2_s_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9259499754441783,
+      "R2_CaCl2": 0.728894002012286,
+      "R2_MgSO4": 0.6009117529225352,
+      "MAE_NaHCO3": 0.1122247430229187,
+      "MAE_CaCl2": 0.19527219950675961,
+      "MAE_MgSO4": 0.2639126203012466,
+      "R2_mean3": 0.7519185767929999,
+      "R2_el7": 0.7388212867843434
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "ResNet-50",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_resnet50_s0",
+      "base_resnet50_s1",
+      "base_resnet50_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8569961235993926,
+      "R2_CaCl2": 0.5935449683787991,
+      "R2_MgSO4": 0.447937566925144,
+      "MAE_NaHCO3": 0.15130263117154438,
+      "MAE_CaCl2": 0.24035847819646197,
+      "MAE_MgSO4": 0.3184504506270091,
+      "R2_mean3": 0.6328262196344453,
+      "R2_el7": 0.613928212581014
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_resnet50_s0",
+      "base_resnet50_s1",
+      "base_resnet50_s2",
+      "base_resnet50_s3",
+      "base_resnet50_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.865588189195028,
+      "R2_CaCl2": 0.6306226699681139,
+      "R2_MgSO4": 0.47033654750053044,
+      "MAE_NaHCO3": 0.14605375752925873,
+      "MAE_CaCl2": 0.23075555631637573,
+      "MAE_MgSO4": 0.31275618658542637,
+      "R2_mean3": 0.6555158022212241,
+      "R2_el7": 0.6384521489710734
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ResNet-101",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_resnet101_s0",
+      "base_resnet101_s1",
+      "base_resnet101_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8691319178088635,
+      "R2_CaCl2": 0.6246904710873219,
+      "R2_MgSO4": 0.4481842639184277,
+      "MAE_NaHCO3": 0.14388654430707296,
+      "MAE_CaCl2": 0.23350201193491618,
+      "MAE_MgSO4": 0.3128247730573019,
+      "R2_mean3": 0.6473355509382043,
+      "R2_el7": 0.6289137451593244
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_resnet101_s0",
+      "base_resnet101_s1",
+      "base_resnet101_s2",
+      "base_resnet101_s3",
+      "base_resnet101_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8782231315300285,
+      "R2_CaCl2": 0.6319698289011627,
+      "R2_MgSO4": 0.4729048109273151,
+      "MAE_NaHCO3": 0.13565055446624757,
+      "MAE_CaCl2": 0.22752851164817808,
+      "MAE_MgSO4": 0.3093842366981506,
+      "R2_mean3": 0.6610325904528354,
+      "R2_el7": 0.6439188072492856
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "DenseNet-121",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_densenet121_s0",
+      "base_densenet121_s1",
+      "base_densenet121_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8875142280223901,
+      "R2_CaCl2": 0.6921435255358865,
+      "R2_MgSO4": 0.5216552719696791,
+      "MAE_NaHCO3": 0.13521995741526285,
+      "MAE_CaCl2": 0.20868320390383402,
+      "MAE_MgSO4": 0.29526337003707886,
+      "R2_mean3": 0.7004376751759853,
+      "R2_el7": 0.6820386051067926
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_densenet121_s0",
+      "base_densenet121_s1",
+      "base_densenet121_s2",
+      "base_densenet121_s3",
+      "base_densenet121_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8959684844132569,
+      "R2_CaCl2": 0.7007473646846413,
+      "R2_MgSO4": 0.5487682446399571,
+      "MAE_NaHCO3": 0.12730314386367797,
+      "MAE_CaCl2": 0.20612852388381958,
+      "MAE_MgSO4": 0.2856601106977463,
+      "R2_mean3": 0.7151613645792851,
+      "R2_el7": 0.6986790548573056
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "RegNetY-3.2GF",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_regnety_032_s0",
+      "base_regnety_032_s1",
+      "base_regnety_032_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8969908477263976,
+      "R2_CaCl2": 0.6592181333536843,
+      "R2_MgSO4": 0.47767120282343717,
+      "MAE_NaHCO3": 0.12028096597194671,
+      "MAE_CaCl2": 0.2262300718307495,
+      "MAE_MgSO4": 0.2954251395702362,
+      "R2_mean3": 0.6779600613011731,
+      "R2_el7": 0.6582781365280416
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_regnety_032_s0",
+      "base_regnety_032_s1",
+      "base_regnety_032_s2",
+      "base_regnety_032_s3",
+      "base_regnety_032_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9041617282198443,
+      "R2_CaCl2": 0.6801773466596284,
+      "R2_MgSO4": 0.5204750846011015,
+      "MAE_NaHCO3": 0.11847838169097899,
+      "MAE_CaCl2": 0.21605555430412293,
+      "MAE_MgSO4": 0.28350559780120854,
+      "R2_mean3": 0.701604719826858,
+      "R2_el7": 0.6846011497630741
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "EfficientNet-B4",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_efficientnet_b4_s0",
+      "base_efficientnet_b4_s1",
+      "base_efficientnet_b4_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8613575747644591,
+      "R2_CaCl2": 0.6327824217090051,
+      "R2_MgSO4": 0.44626141971256156,
+      "MAE_NaHCO3": 0.15733608553409578,
+      "MAE_CaCl2": 0.23714565887451175,
+      "MAE_MgSO4": 0.3211602894306183,
+      "R2_mean3": 0.6468004720620085,
+      "R2_el7": 0.6170384628571243
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_efficientnet_b4_s0",
+      "base_efficientnet_b4_s1",
+      "base_efficientnet_b4_s2",
+      "base_efficientnet_b4_s3",
+      "base_efficientnet_b4_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8775751618792679,
+      "R2_CaCl2": 0.624825370500984,
+      "R2_MgSO4": 0.46305447508643105,
+      "MAE_NaHCO3": 0.145821217341423,
+      "MAE_CaCl2": 0.2319791815853119,
+      "MAE_MgSO4": 0.31772581738948824,
+      "R2_mean3": 0.655151669155561,
+      "R2_el7": 0.6303806376350263
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "EfficientNetV2-S",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_tf_efficientnetv2_s_s0",
+      "base_tf_efficientnetv2_s_s1",
+      "base_tf_efficientnetv2_s_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.892674544600735,
+      "R2_CaCl2": 0.7298526209163955,
+      "R2_MgSO4": 0.5814652813682969,
+      "MAE_NaHCO3": 0.129628200674057,
+      "MAE_CaCl2": 0.1971950795650482,
+      "MAE_MgSO4": 0.27685322670141854,
+      "R2_mean3": 0.7346641489618092,
+      "R2_el7": 0.7180000734208344
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_tf_efficientnetv2_s_s0",
+      "base_tf_efficientnetv2_s_s1",
+      "base_tf_efficientnetv2_s_s2",
+      "base_tf_efficientnetv2_s_s3",
+      "base_tf_efficientnetv2_s_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.897684280304329,
+      "R2_CaCl2": 0.7240913489016885,
+      "R2_MgSO4": 0.5765620923846164,
+      "MAE_NaHCO3": 0.12619337638378142,
+      "MAE_CaCl2": 0.19823487447738647,
+      "MAE_MgSO4": 0.277742212638855,
+      "R2_mean3": 0.7327792405302114,
+      "R2_el7": 0.7175226576189362
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ConvNeXt-T",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_convnext_tiny_s0",
+      "base_convnext_tiny_s1",
+      "base_convnext_tiny_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9110122313041855,
+      "R2_CaCl2": 0.6949319528942426,
+      "R2_MgSO4": 0.6079348916671915,
+      "MAE_NaHCO3": 0.11400849610964457,
+      "MAE_CaCl2": 0.20027965003649392,
+      "MAE_MgSO4": 0.261960620657603,
+      "R2_mean3": 0.7379596919552065,
+      "R2_el7": 0.7250605848517493
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_convnext_tiny_s0",
+      "base_convnext_tiny_s1",
+      "base_convnext_tiny_s2",
+      "base_convnext_tiny_s3",
+      "base_convnext_tiny_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9066434915336993,
+      "R2_CaCl2": 0.6956332416359402,
+      "R2_MgSO4": 0.5821472056160847,
+      "MAE_NaHCO3": 0.11485186638355253,
+      "MAE_CaCl2": 0.20320718708038327,
+      "MAE_MgSO4": 0.2680818846988678,
+      "R2_mean3": 0.7281413129285748,
+      "R2_el7": 0.7145106565455054
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ConvNeXt-S",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_convnext_small_s0",
+      "base_convnext_small_s1",
+      "base_convnext_small_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8938850323958841,
+      "R2_CaCl2": 0.6689330854026961,
+      "R2_MgSO4": 0.5829492054030933,
+      "MAE_NaHCO3": 0.12081859125296274,
+      "MAE_CaCl2": 0.21703788510958355,
+      "MAE_MgSO4": 0.26761643812656405,
+      "R2_mean3": 0.7152557744005578,
+      "R2_el7": 0.7013577508590196
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_convnext_small_s0",
+      "base_convnext_small_s1",
+      "base_convnext_small_s2",
+      "base_convnext_small_s3",
+      "base_convnext_small_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8977702328312068,
+      "R2_CaCl2": 0.6742868399465662,
+      "R2_MgSO4": 0.5670833436241358,
+      "MAE_NaHCO3": 0.11899880882263184,
+      "MAE_CaCl2": 0.21524486610412596,
+      "MAE_MgSO4": 0.2740090421056748,
+      "R2_mean3": 0.7130468054673029,
+      "R2_el7": 0.699299935239474
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ViT-S/16",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_lr3e5_vit_small_patch16_224_s0",
+      "base_lr3e5_vit_small_patch16_224_s1",
+      "base_lr3e5_vit_small_patch16_224_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.8832532217845867,
+      "R2_CaCl2": 0.6544685061012755,
+      "R2_MgSO4": 0.5235459767715999,
+      "MAE_NaHCO3": 0.1295353579680125,
+      "MAE_CaCl2": 0.2301627994219462,
+      "MAE_MgSO4": 0.2935156183242798,
+      "R2_mean3": 0.6870892348858205,
+      "R2_el7": 0.668155467628284
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_vit_small_patch16_224_s0",
+      "base_vit_small_patch16_224_s1",
+      "base_vit_small_patch16_224_s2",
+      "base_vit_small_patch16_224_s3",
+      "base_vit_small_patch16_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9006878628633814,
+      "R2_CaCl2": 0.6453681183243135,
+      "R2_MgSO4": 0.49930766500399787,
+      "MAE_NaHCO3": 0.11640246691703797,
+      "MAE_CaCl2": 0.2332327069473267,
+      "MAE_MgSO4": 0.28592494982242583,
+      "R2_mean3": 0.6817878820638976,
+      "R2_el7": 0.6651510637555429
+     }
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）"
+   },
+   {
+    "label": "DINOv2 ViT-S/14",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_lr3e5_vit_small_patch14_dinov2_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9105763587475227,
+      "R2_CaCl2": 0.679846715967298,
+      "R2_MgSO4": 0.5658202306833294,
+      "MAE_NaHCO3": 0.10837669665018718,
+      "MAE_CaCl2": 0.2141762536048889,
+      "MAE_MgSO4": 0.27078889559904734,
+      "R2_mean3": 0.71874776846605,
+      "R2_el7": 0.7049733112705577
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_lr3e5_vit_small_patch14_dinov2_s3",
+      "base_lr3e5_vit_small_patch14_dinov2_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9054729464415928,
+      "R2_CaCl2": 0.6736592264240202,
+      "R2_MgSO4": 0.5450567324493004,
+      "MAE_NaHCO3": 0.11316169677734375,
+      "MAE_CaCl2": 0.21726483043670655,
+      "MAE_MgSO4": 0.2766224640846252,
+      "R2_mean3": 0.7080629684383044,
+      "R2_el7": 0.6935044266849568
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "Swin-T",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_swin_tiny_patch4_window7_224_s0",
+      "base_swin_tiny_patch4_window7_224_s1",
+      "base_swin_tiny_patch4_window7_224_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9077338565752803,
+      "R2_CaCl2": 0.694827375310125,
+      "R2_MgSO4": 0.5699939966326233,
+      "MAE_NaHCO3": 0.11330037884712219,
+      "MAE_CaCl2": 0.20589053626060486,
+      "MAE_MgSO4": 0.26807590083281196,
+      "R2_mean3": 0.7241850761726761,
+      "R2_el7": 0.7100233912766911
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_swin_tiny_patch4_window7_224_s0",
+      "base_swin_tiny_patch4_window7_224_s1",
+      "base_swin_tiny_patch4_window7_224_s2",
+      "base_swin_tiny_patch4_window7_224_s3",
+      "base_swin_tiny_patch4_window7_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.9095528589282535,
+      "R2_CaCl2": 0.6955244050714267,
+      "R2_MgSO4": 0.5984547462821446,
+      "MAE_NaHCO3": 0.11193617140769958,
+      "MAE_CaCl2": 0.2050452900505066,
+      "MAE_MgSO4": 0.2604537737703323,
+      "R2_mean3": 0.7345106700939417,
+      "R2_el7": 0.7219625121782971
+     }
+    },
+    "old_note": "旧基线：没有测试增强"
+   }
+  ],
+  "session": [
+   {
+    "label": "Ours (single model)",
+    "kind": "ours",
+    "old": {
+     "n_seeds": 5,
+     "runs": [
+      "sess_v10_s0",
+      "sess_v10_s1",
+      "sess_v10_s2",
+      "sess_v10_s3",
+      "sess_v10_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7602271263520992,
+      "R2_CaCl2": 0.7269275379775046,
+      "R2_MgSO4": 0.49258862343596055,
+      "MAE_NaHCO3": 0.23274339843236674,
+      "MAE_CaCl2": 0.20154723341043518,
+      "MAE_MgSO4": 0.305238830728707,
+      "R2_mean3": 0.6599144292551882,
+      "R2_el7": 0.6390586925498052
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "main_session_s0",
+      "main_session_s1",
+      "main_session_s2",
+      "main_session_s3",
+      "main_session_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7266603582198331,
+      "R2_CaCl2": 0.677448673461962,
+      "R2_MgSO4": 0.39727525559095844,
+      "MAE_NaHCO3": 0.2436007019633668,
+      "MAE_CaCl2": 0.22679689152259624,
+      "MAE_MgSO4": 0.3369019375234292,
+      "R2_mean3": 0.6004614290909178,
+      "R2_el7": 0.5711807562501534
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No global bypass",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_noglobal_s0",
+      "sess_noglobal_s1",
+      "sess_noglobal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7241277213721237,
+      "R2_CaCl2": 0.643124993270608,
+      "R2_MgSO4": 0.45562211676416337,
+      "MAE_NaHCO3": 0.26174161049128625,
+      "MAE_CaCl2": 0.2443875746446004,
+      "MAE_MgSO4": 0.3193635370716675,
+      "R2_mean3": 0.6076249438022984,
+      "R2_el7": 0.5862382794011396
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass, concept gradient cut",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_noglobal_detach_s0",
+      "sess_noglobal_detach_s1",
+      "sess_noglobal_detach_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7712284064212399,
+      "R2_CaCl2": 0.6960229683326711,
+      "R2_MgSO4": 0.26825917183220127,
+      "MAE_NaHCO3": 0.23266746713177824,
+      "MAE_CaCl2": 0.22588662175410867,
+      "MAE_MgSO4": 0.38682083823540386,
+      "R2_mean3": 0.5785035155287042,
+      "R2_el7": 0.5545841705314419
+     }
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No crystal branch",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "sess10_nocrystal_s0",
+      "sess10_nocrystal_s1",
+      "sess10_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7288441616321797,
+      "R2_CaCl2": 0.7430764397979751,
+      "R2_MgSO4": 0.46013082705817493,
+      "MAE_NaHCO3": 0.24786691123860494,
+      "MAE_CaCl2": 0.19511258405557094,
+      "MAE_MgSO4": 0.318916836273492,
+      "R2_mean3": 0.6440171428294432,
+      "R2_el7": 0.6163569170422335
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_nocrystal_s0",
+      "sess_nocrystal_s1",
+      "sess_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7337705822914549,
+      "R2_CaCl2": 0.6873572674029137,
+      "R2_MgSO4": 0.4020127447294217,
+      "MAE_NaHCO3": 0.24427065761758238,
+      "MAE_CaCl2": 0.21764375519731535,
+      "MAE_MgSO4": 0.34176329206822725,
+      "R2_mean3": 0.6077135314745967,
+      "R2_el7": 0.5807500679978822
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No EDS-pretrained init",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "sess10_noinit_s0",
+      "sess10_noinit_s1",
+      "sess10_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6647783259283243,
+      "R2_CaCl2": 0.6618296673947418,
+      "R2_MgSO4": 0.2865510066199559,
+      "MAE_NaHCO3": 0.2928622381904194,
+      "MAE_CaCl2": 0.2288752060871745,
+      "MAE_MgSO4": 0.3654625564420444,
+      "R2_mean3": 0.5377196666476739,
+      "R2_el7": 0.4967298488113361
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_noinit_s0",
+      "sess_noinit_s1",
+      "sess_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6545121073716514,
+      "R2_CaCl2": 0.6800222174598384,
+      "R2_MgSO4": 0.28375284791050204,
+      "MAE_NaHCO3": 0.2965937214088524,
+      "MAE_CaCl2": 0.22617816285491513,
+      "MAE_MgSO4": 0.3678318334050417,
+      "R2_mean3": 0.539429057580664,
+      "R2_el7": 0.4940231738613821
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "label": "Step losses off, no init",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "sess10_conconly_s0",
+      "sess10_conconly_s1",
+      "sess10_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6340643322850832,
+      "R2_CaCl2": 0.6781000591790262,
+      "R2_MgSO4": 0.25413589880627907,
+      "MAE_NaHCO3": 0.29887311511796716,
+      "MAE_CaCl2": 0.22778753903526536,
+      "MAE_MgSO4": 0.3662441028454058,
+      "R2_mean3": 0.5221000967567963,
+      "R2_el7": 0.48077541411261965
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_conconly_s0",
+      "sess_conconly_s1",
+      "sess_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5948660000575811,
+      "R2_CaCl2": 0.7274342615334802,
+      "R2_MgSO4": 0.20145909325601422,
+      "MAE_NaHCO3": 0.3024591932510638,
+      "MAE_CaCl2": 0.2057588449568736,
+      "MAE_MgSO4": 0.38402068042241383,
+      "R2_mean3": 0.5079197849490251,
+      "R2_el7": 0.45540209395445636
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "label": "Step losses off, init kept",
+    "kind": "control",
+    "old": {
+     "n_seeds": 5,
+     "runs": [
+      "sess10_conconly_init_s0",
+      "sess10_conconly_init_s1",
+      "sess10_conconly_init_s2",
+      "sess10_conconly_init_s3",
+      "sess10_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7118172353795147,
+      "R2_CaCl2": 0.7052166455345089,
+      "R2_MgSO4": 0.47781304837620253,
+      "MAE_NaHCO3": 0.24034807031733382,
+      "MAE_CaCl2": 0.2084521499346932,
+      "MAE_MgSO4": 0.3135726042268773,
+      "R2_mean3": 0.631615643096742,
+      "R2_el7": 0.6091706336049512
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "sess_conconly_init_s0",
+      "sess_conconly_init_s1",
+      "sess_conconly_init_s2",
+      "sess_conconly_init_s3",
+      "sess_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7065028588955669,
+      "R2_CaCl2": 0.6457270493171856,
+      "R2_MgSO4": 0.3407305598077291,
+      "MAE_NaHCO3": 0.2578405374587368,
+      "MAE_CaCl2": 0.23026380108025585,
+      "MAE_MgSO4": 0.3557146811076394,
+      "R2_mean3": 0.5643201560068272,
+      "R2_el7": 0.5316804620266947
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No SEM branch",
+    "kind": "control",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "sess10_nosem_s0",
+      "sess10_nosem_s1",
+      "sess10_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6791926222549134,
+      "R2_CaCl2": 0.7103906616025797,
+      "R2_MgSO4": 0.5288405299024639,
+      "MAE_NaHCO3": 0.25612279274742544,
+      "MAE_CaCl2": 0.20814225664763675,
+      "MAE_MgSO4": 0.28643218087804034,
+      "R2_mean3": 0.6394746045866523,
+      "R2_el7": 0.6193111485984306
+     }
+    },
+    "new": {
+     "n_seeds": 3,
+     "runs": [
+      "sess_nosem_s0",
+      "sess_nosem_s1",
+      "sess_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6992425917824794,
+      "R2_CaCl2": 0.6281525870228694,
+      "R2_MgSO4": 0.38791513121700794,
+      "MAE_NaHCO3": 0.2643773050662605,
+      "MAE_CaCl2": 0.24572405753789917,
+      "MAE_MgSO4": 0.3331093021464537,
+      "R2_mean3": 0.5717701033407856,
+      "R2_el7": 0.544803355851004
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "ResNet-50",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6233593040544559,
+      "R2_CaCl2": 0.4539705547822585,
+      "R2_MgSO4": 0.32963788297934515,
+      "MAE_NaHCO3": 0.3051626699449938,
+      "MAE_CaCl2": 0.3068496239688591,
+      "MAE_MgSO4": 0.3514434414389056,
+      "R2_mean3": 0.46898924727201985,
+      "R2_el7": 0.4387045761929367
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2",
+      "base_sess_resnet50_s3",
+      "base_sess_resnet50_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6116842106840513,
+      "R2_CaCl2": 0.4862922502842396,
+      "R2_MgSO4": 0.3588699956013436,
+      "MAE_NaHCO3": 0.30931689665311246,
+      "MAE_CaCl2": 0.2995844307235175,
+      "MAE_MgSO4": 0.33733017513808605,
+      "R2_mean3": 0.48561548552321154,
+      "R2_el7": 0.45375628583208644
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ResNet-101",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5999074076698656,
+      "R2_CaCl2": 0.6149497065327859,
+      "R2_MgSO4": 0.3029991885536504,
+      "MAE_NaHCO3": 0.31051950325752,
+      "MAE_CaCl2": 0.24829194099104185,
+      "MAE_MgSO4": 0.35646285203170025,
+      "R2_mean3": 0.5059521009187672,
+      "R2_el7": 0.4691222057019616
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1",
+      "base_sess_resnet101_s2",
+      "base_sess_resnet101_s3",
+      "base_sess_resnet101_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6297669939203716,
+      "R2_CaCl2": 0.5829363363461393,
+      "R2_MgSO4": 0.32111704520018874,
+      "MAE_NaHCO3": 0.30114870039171154,
+      "MAE_CaCl2": 0.2637824051927451,
+      "MAE_MgSO4": 0.35101368914021663,
+      "R2_mean3": 0.5112734584888999,
+      "R2_el7": 0.47529355548149005
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "DenseNet-121",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.623708281863442,
+      "R2_CaCl2": 0.5616330453361355,
+      "R2_MgSO4": 0.35683837749487296,
+      "MAE_NaHCO3": 0.3001474636879634,
+      "MAE_CaCl2": 0.27505413625674385,
+      "MAE_MgSO4": 0.3440182558150279,
+      "R2_mean3": 0.5140599015648168,
+      "R2_el7": 0.4796306233270323
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1",
+      "base_sess_densenet121_s2",
+      "base_sess_densenet121_s3",
+      "base_sess_densenet121_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5784536646153315,
+      "R2_CaCl2": 0.562972794043867,
+      "R2_MgSO4": 0.3319573419593242,
+      "MAE_NaHCO3": 0.3220513384543497,
+      "MAE_CaCl2": 0.2763398512529509,
+      "MAE_MgSO4": 0.34755571885599623,
+      "R2_mean3": 0.4911279335395077,
+      "R2_el7": 0.45044182784080566
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "RegNetY-3.2GF",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.607134840682308,
+      "R2_CaCl2": 0.4739566198831743,
+      "R2_MgSO4": 0.26334326227461136,
+      "MAE_NaHCO3": 0.30831334213075035,
+      "MAE_CaCl2": 0.29909888586142447,
+      "MAE_MgSO4": 0.3642439358427845,
+      "R2_mean3": 0.44814490761336456,
+      "R2_el7": 0.4158775499630987
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1",
+      "base_sess_regnety_032_s2",
+      "base_sess_regnety_032_s3",
+      "base_sess_regnety_032_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6098172525333846,
+      "R2_CaCl2": 0.4919157177353505,
+      "R2_MgSO4": 0.3023348934923773,
+      "MAE_NaHCO3": 0.3112797841469027,
+      "MAE_CaCl2": 0.29325447040057123,
+      "MAE_MgSO4": 0.3532763176433015,
+      "R2_mean3": 0.4680226212537041,
+      "R2_el7": 0.430851382851628
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "EfficientNet-B4",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6545165581477934,
+      "R2_CaCl2": 0.4907363644029955,
+      "R2_MgSO4": 0.13359403966179362,
+      "MAE_NaHCO3": 0.29070488638723746,
+      "MAE_CaCl2": 0.2859922811821457,
+      "MAE_MgSO4": 0.4012873317053576,
+      "R2_mean3": 0.4262823207375275,
+      "R2_el7": 0.3798662162549975
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1",
+      "base_sess_efficientnet_b4_s2",
+      "base_sess_efficientnet_b4_s3",
+      "base_sess_efficientnet_b4_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5759322265256843,
+      "R2_CaCl2": -1.5405659854362763,
+      "R2_MgSO4": -2.19817001129755,
+      "MAE_NaHCO3": 0.29178841559899515,
+      "MAE_CaCl2": 0.31761247761016786,
+      "MAE_MgSO4": 0.43086475009653996,
+      "R2_mean3": -1.0542679234027141,
+      "R2_el7": -0.9862446082136913
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "EfficientNetV2-S",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6736413171309801,
+      "R2_CaCl2": 0.6795671250327652,
+      "R2_MgSO4": 0.34140563318288186,
+      "MAE_NaHCO3": 0.271259513830237,
+      "MAE_CaCl2": 0.2265478540850818,
+      "MAE_MgSO4": 0.3387865411181563,
+      "R2_mean3": 0.5648713584488757,
+      "R2_el7": 0.5278122668490287
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2",
+      "base_sess_tf_efficientnetv2_s_s3",
+      "base_sess_tf_efficientnetv2_s_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6741215527043585,
+      "R2_CaCl2": 0.7067792730226419,
+      "R2_MgSO4": 0.34642239887799564,
+      "MAE_NaHCO3": 0.26855194304423474,
+      "MAE_CaCl2": 0.21721250550098975,
+      "MAE_MgSO4": 0.33822994937525575,
+      "R2_mean3": 0.5757744082016654,
+      "R2_el7": 0.5375850046949081
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ConvNeXt-T",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 3,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6315215557830499,
+      "R2_CaCl2": 0.6548468784764211,
+      "R2_MgSO4": 0.42881886896379023,
+      "MAE_NaHCO3": 0.29717203784691415,
+      "MAE_CaCl2": 0.24201712586319854,
+      "MAE_MgSO4": 0.3116525425759972,
+      "R2_mean3": 0.5717291010744204,
+      "R2_el7": 0.540927036986408
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2",
+      "base_sess_convnext_tiny_s3",
+      "base_sess_convnext_tiny_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6241456804305486,
+      "R2_CaCl2": 0.655843048379736,
+      "R2_MgSO4": 0.41982607135575584,
+      "MAE_NaHCO3": 0.29690990888348984,
+      "MAE_CaCl2": 0.24277594451224896,
+      "MAE_MgSO4": 0.31539576048115,
+      "R2_mean3": 0.5666049333886802,
+      "R2_el7": 0.5367716142353259
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ConvNeXt-S",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6790965287110982,
+      "R2_CaCl2": 0.616761503617832,
+      "R2_MgSO4": 0.39520491685936227,
+      "MAE_NaHCO3": 0.2870816252044449,
+      "MAE_CaCl2": 0.25615937559617225,
+      "MAE_MgSO4": 0.32651245173332244,
+      "R2_mean3": 0.5636876497294308,
+      "R2_el7": 0.5330913303833794
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1",
+      "base_sess_convnext_small_s2",
+      "base_sess_convnext_small_s3",
+      "base_sess_convnext_small_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6662013231034973,
+      "R2_CaCl2": 0.6040217889493187,
+      "R2_MgSO4": 0.3912137886030023,
+      "MAE_NaHCO3": 0.2918307453944375,
+      "MAE_CaCl2": 0.25729151226599806,
+      "MAE_MgSO4": 0.32754977568787447,
+      "R2_mean3": 0.5538123002186061,
+      "R2_el7": 0.5228103814882492
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ViT-S/16",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch16_224_s0",
+      "base_sess_lr3e5_vit_small_patch16_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6353085882543407,
+      "R2_CaCl2": 0.6847871049168834,
+      "R2_MgSO4": 0.2945616998186655,
+      "MAE_NaHCO3": 0.29437094189639457,
+      "MAE_CaCl2": 0.22989161509165348,
+      "MAE_MgSO4": 0.3589582070118519,
+      "R2_mean3": 0.5382191309966299,
+      "R2_el7": 0.4959017187708236
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_vit_small_patch16_224_s0",
+      "base_sess_vit_small_patch16_224_s1",
+      "base_sess_vit_small_patch16_224_s2",
+      "base_sess_vit_small_patch16_224_s3",
+      "base_sess_vit_small_patch16_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5172482148473689,
+      "R2_CaCl2": 0.5952748807952796,
+      "R2_MgSO4": 0.27341071511081666,
+      "MAE_NaHCO3": 0.33197214802368336,
+      "MAE_CaCl2": 0.25656196149483834,
+      "MAE_MgSO4": 0.3555234903946401,
+      "R2_mean3": 0.46197793691782163,
+      "R2_el7": 0.41862990918767384
+     }
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "DINOv2 ViT-S/14",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5716525541185333,
+      "R2_CaCl2": 0.5856640277910052,
+      "R2_MgSO4": 0.33226474202270284,
+      "MAE_NaHCO3": 0.3207021680584369,
+      "MAE_CaCl2": 0.2622336935163488,
+      "MAE_MgSO4": 0.34460683422541555,
+      "R2_mean3": 0.49652710797741373,
+      "R2_el7": 0.4627402221078979
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s3",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5726307559035948,
+      "R2_CaCl2": 0.5624999292822708,
+      "R2_MgSO4": 0.3469277763259584,
+      "MAE_NaHCO3": 0.31660978946648044,
+      "MAE_CaCl2": 0.27033400880000835,
+      "MAE_MgSO4": 0.3396808184309811,
+      "R2_mean3": 0.49401948717060795,
+      "R2_el7": 0.4604393430799211
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "Swin-T",
+    "kind": "baseline",
+    "old": {
+     "n_seeds": 2,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6209371994999361,
+      "R2_CaCl2": 0.6403141965619494,
+      "R2_MgSO4": 0.40168413043692985,
+      "MAE_NaHCO3": 0.3056248114849772,
+      "MAE_CaCl2": 0.24885018999469627,
+      "MAE_MgSO4": 0.3241386245100668,
+      "R2_mean3": 0.5543118421662718,
+      "R2_el7": 0.5236680987816372
+     }
+    },
+    "new": {
+     "n_seeds": 5,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1",
+      "base_sess_swin_tiny_patch4_window7_224_s2",
+      "base_sess_swin_tiny_patch4_window7_224_s3",
+      "base_sess_swin_tiny_patch4_window7_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6111706449864878,
+      "R2_CaCl2": 0.622249623885886,
+      "R2_MgSO4": 0.36568600759229614,
+      "MAE_NaHCO3": 0.305271099849867,
+      "MAE_CaCl2": 0.25361845961975865,
+      "MAE_MgSO4": 0.33168255704059446,
+      "R2_mean3": 0.5330354254882231,
+      "R2_el7": 0.49715647747179503
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   }
+  ]
+ },
+ "primary": {
+  "first_submission": {
+   "recipe": {
+    "strongest": "ConvNeXt-T",
+    "difference": {
+     "delta": -0.006477144900587928,
+     "ci95": [
+      -0.041649468708477036,
+      0.02257153074994437
+     ],
+     "n_nonfinite": 0,
+     "metric": "R2_mean3",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    },
+    "reported": {
+     "source": "global",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    }
+   },
+   "session": {
+    "strongest": "ConvNeXt-T",
+    "difference": {
+     "delta": 0.08818532818076774,
+     "ci95": [
+      0.016379732054575453,
+      0.16280862351758008
+     ],
+     "n_nonfinite": 0,
+     "metric": "R2_mean3",
+     "claim": "superior",
+     "claim_zh": "在该协议下精度优于基线。"
+    },
+    "reported": {
+     "source": "global",
+     "claim": "superior",
+     "claim_zh": "在该协议下精度优于基线。"
+    }
+   }
+  },
+  "revision": {
+   "recipe": {
+    "strongest": "Swin-T",
+    "difference": {
+     "delta": 0.030069834623896674,
+     "ci95": [
+      -0.00032539015737195363,
+      0.06443890085352748
+     ],
+     "n_nonfinite": 0,
+     "metric": "R2_mean3",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    },
+    "reported": {
+     "source": "global",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    }
+   },
+   "session": {
+    "strongest": "EfficientNetV2-S",
+    "difference": {
+     "delta": 0.024687020889252453,
+     "ci95": [
+      -0.015601677079620664,
+      0.06542941801249558
+     ],
+     "n_nonfinite": 0,
+     "metric": "R2_mean3",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    },
+    "reported": {
+     "source": "global",
+     "claim": "comparable",
+     "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+    }
+   }
+  }
+ },
+ "by_day": [
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-14",
+   "table": 1,
+   "detector": "BEC",
+   "n": 86,
+   "n_recipes": 18,
+   "true_NaHCO3": 0.25,
+   "pred_NaHCO3": 0.43484143323676533,
+   "pred_sd": 0.06910875898334387,
+   "bias_NaHCO3": 0.1848414332367653,
+   "MAE_NaHCO3": 0.18491693333137868,
+   "MAE_CaCl2": 0.24478419492411058,
+   "MAE_MgSO4": 0.30867648394994956,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-17",
+   "table": 2,
+   "detector": "BEC",
+   "n": 50,
+   "n_recipes": 10,
+   "true_NaHCO3": 0.5,
+   "pred_NaHCO3": 0.38043813174963,
+   "pred_sd": 0.0871937750006141,
+   "bias_NaHCO3": -0.11956186825037003,
+   "MAE_NaHCO3": 0.13160092455148698,
+   "MAE_CaCl2": 0.27687775874137877,
+   "MAE_MgSO4": 0.3206349238753319,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-20",
+   "table": 5,
+   "detector": "SEI",
+   "n": 23,
+   "n_recipes": 5,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.9750162601470946,
+   "pred_sd": 0.04429988130961365,
+   "bias_NaHCO3": -0.024983739852905272,
+   "MAE_NaHCO3": 0.03600861715233844,
+   "MAE_CaCl2": 0.20807042717933655,
+   "MAE_MgSO4": 0.5850396815849387,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-21",
+   "table": 5,
+   "detector": "SEI",
+   "n": 70,
+   "n_recipes": 14,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.5102595588139125,
+   "pred_sd": 0.327406672537167,
+   "bias_NaHCO3": -0.48974044118608745,
+   "MAE_NaHCO3": 0.5099324982506889,
+   "MAE_CaCl2": 0.22848148839814322,
+   "MAE_MgSO4": 0.3419051354272025,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-22",
+   "table": 4,
+   "detector": "SEI",
+   "n": 65,
+   "n_recipes": 13,
+   "true_NaHCO3": 1.0,
+   "pred_NaHCO3": 0.9180043695523189,
+   "pred_sd": 0.20812491578791134,
+   "bias_NaHCO3": -0.08199563044768113,
+   "MAE_NaHCO3": 0.17673940805288463,
+   "MAE_CaCl2": 0.13602150302666885,
+   "MAE_MgSO4": 0.22353232356218192,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-27",
+   "table": 3,
+   "detector": "BEC",
+   "n": 77,
+   "n_recipes": 16,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.673364989749797,
+   "pred_sd": 0.24377622040759675,
+   "bias_NaHCO3": -0.07663501025020301,
+   "MAE_NaHCO3": 0.20989836814341606,
+   "MAE_CaCl2": 0.132654518895335,
+   "MAE_MgSO4": 0.25385254029329724,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-28",
+   "table": 3,
+   "detector": "BEC",
+   "n": 8,
+   "n_recipes": 2,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.5717944197356701,
+   "pred_sd": 0.10695846766203085,
+   "bias_NaHCO3": -0.17820558026432992,
+   "MAE_NaHCO3": 0.19414207115769386,
+   "MAE_CaCl2": 0.2069941371679306,
+   "MAE_MgSO4": 0.20525928027927876,
+   "version": "第一次投稿",
+   "note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-14",
+   "table": 1,
+   "detector": "BEC",
+   "n": 86,
+   "n_recipes": 18,
+   "true_NaHCO3": 0.25,
+   "pred_NaHCO3": 0.45886562319920043,
+   "pred_sd": 0.07113855904548007,
+   "bias_NaHCO3": 0.20886562319920043,
+   "MAE_NaHCO3": 0.20886562319920043,
+   "MAE_CaCl2": 0.3209415063146473,
+   "MAE_MgSO4": 0.25983699099269025,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-17",
+   "table": 2,
+   "detector": "BEC",
+   "n": 50,
+   "n_recipes": 10,
+   "true_NaHCO3": 0.5,
+   "pred_NaHCO3": 0.3665544296304385,
+   "pred_sd": 0.0916737752307321,
+   "bias_NaHCO3": -0.1334455703695615,
+   "MAE_NaHCO3": 0.14099748442570367,
+   "MAE_CaCl2": 0.2091476809978485,
+   "MAE_MgSO4": 0.26664517243703206,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-20",
+   "table": 5,
+   "detector": "SEI",
+   "n": 23,
+   "n_recipes": 5,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.9542675994444585,
+   "pred_sd": 0.1292452710185544,
+   "bias_NaHCO3": -0.04573240055554155,
+   "MAE_NaHCO3": 0.09750405169915462,
+   "MAE_CaCl2": 0.2862770665382993,
+   "MAE_MgSO4": 0.7529779318450154,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-21",
+   "table": 5,
+   "detector": "SEI",
+   "n": 70,
+   "n_recipes": 14,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.399391823439371,
+   "pred_sd": 0.3804977550709021,
+   "bias_NaHCO3": -0.600608176560629,
+   "MAE_NaHCO3": 0.6098874163059961,
+   "MAE_CaCl2": 0.2613514272939591,
+   "MAE_MgSO4": 0.4049062374092284,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-22",
+   "table": 4,
+   "detector": "SEI",
+   "n": 65,
+   "n_recipes": 13,
+   "true_NaHCO3": 1.0,
+   "pred_NaHCO3": 1.0336042184096117,
+   "pred_sd": 0.26843401858481947,
+   "bias_NaHCO3": 0.03360421840961163,
+   "MAE_NaHCO3": 0.20167314822857196,
+   "MAE_CaCl2": 0.14108026027679443,
+   "MAE_MgSO4": 0.26319420421734835,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-27",
+   "table": 3,
+   "detector": "BEC",
+   "n": 77,
+   "n_recipes": 16,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.49065135032325596,
+   "pred_sd": 0.2782109347559501,
+   "bias_NaHCO3": -0.25934864967674404,
+   "MAE_NaHCO3": 0.35683090365552284,
+   "MAE_CaCl2": 0.2198663085570067,
+   "MAE_MgSO4": 0.23518890748808394,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "ConvNeXt-T",
+   "date": "2021-08-28",
+   "table": 3,
+   "detector": "BEC",
+   "n": 8,
+   "n_recipes": 2,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.4901725860933463,
+   "pred_sd": 0.1601450107327896,
+   "bias_NaHCO3": -0.2598274139066537,
+   "MAE_NaHCO3": 0.26205474759141606,
+   "MAE_CaCl2": 0.3359052489201228,
+   "MAE_MgSO4": 0.19487194841106734,
+   "version": "第一次投稿",
+   "note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-14",
+   "table": 1,
+   "detector": "BEC",
+   "n": 86,
+   "n_recipes": 18,
+   "true_NaHCO3": 0.25,
+   "pred_NaHCO3": 0.4211030458295068,
+   "pred_sd": 0.06879929722732911,
+   "bias_NaHCO3": 0.1711030458295068,
+   "MAE_NaHCO3": 0.17184767958729766,
+   "MAE_CaCl2": 0.29097527584364247,
+   "MAE_MgSO4": 0.27017593071904294,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-17",
+   "table": 2,
+   "detector": "BEC",
+   "n": 50,
+   "n_recipes": 10,
+   "true_NaHCO3": 0.5,
+   "pred_NaHCO3": 0.3433910987973213,
+   "pred_sd": 0.08803443066580144,
+   "bias_NaHCO3": -0.15660890120267867,
+   "MAE_NaHCO3": 0.1619862887263298,
+   "MAE_CaCl2": 0.22407779943943024,
+   "MAE_MgSO4": 0.36652028453350066,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-20",
+   "table": 5,
+   "detector": "SEI",
+   "n": 23,
+   "n_recipes": 5,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 2.0005916719851284,
+   "pred_sd": 0.02922569860987531,
+   "bias_NaHCO3": 0.0005916719851286515,
+   "MAE_NaHCO3": 0.025674349328745967,
+   "MAE_CaCl2": 0.23779675649560017,
+   "MAE_MgSO4": 0.6524978369474411,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-21",
+   "table": 5,
+   "detector": "SEI",
+   "n": 70,
+   "n_recipes": 14,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.4875572334868568,
+   "pred_sd": 0.387036311469194,
+   "bias_NaHCO3": -0.5124427665131432,
+   "MAE_NaHCO3": 0.5410424562011447,
+   "MAE_CaCl2": 0.2695707737548011,
+   "MAE_MgSO4": 0.47142223877566203,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-22",
+   "table": 4,
+   "detector": "SEI",
+   "n": 65,
+   "n_recipes": 13,
+   "true_NaHCO3": 1.0,
+   "pred_NaHCO3": 0.9292537423280569,
+   "pred_sd": 0.17589765351316505,
+   "bias_NaHCO3": -0.07074625767194308,
+   "MAE_NaHCO3": 0.15291915325018077,
+   "MAE_CaCl2": 0.12161116810945365,
+   "MAE_MgSO4": 0.26725216292417964,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-27",
+   "table": 3,
+   "detector": "BEC",
+   "n": 77,
+   "n_recipes": 16,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.620426874307843,
+   "pred_sd": 0.25342765390931477,
+   "bias_NaHCO3": -0.129573125692157,
+   "MAE_NaHCO3": 0.24530109232896335,
+   "MAE_CaCl2": 0.20179651813073593,
+   "MAE_MgSO4": 0.24066044622427457,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "Ours (single model)",
+   "date": "2021-08-28",
+   "table": 3,
+   "detector": "BEC",
+   "n": 8,
+   "n_recipes": 2,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.48227458707988263,
+   "pred_sd": 0.08441820490534524,
+   "bias_NaHCO3": -0.26772541292011737,
+   "MAE_NaHCO3": 0.2693800155073404,
+   "MAE_CaCl2": 0.24324010089039802,
+   "MAE_MgSO4": 0.27692976742982867,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-14",
+   "table": 1,
+   "detector": "BEC",
+   "n": 86,
+   "n_recipes": 18,
+   "true_NaHCO3": 0.25,
+   "pred_NaHCO3": 0.4471856552154519,
+   "pred_sd": 0.07823834849221548,
+   "bias_NaHCO3": 0.1971856552154519,
+   "MAE_NaHCO3": 0.1971856552154519,
+   "MAE_CaCl2": 0.24637435397436452,
+   "MAE_MgSO4": 0.287000262529351,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-17",
+   "table": 2,
+   "detector": "BEC",
+   "n": 50,
+   "n_recipes": 10,
+   "true_NaHCO3": 0.5,
+   "pred_NaHCO3": 0.37986255139112474,
+   "pred_sd": 0.11063519181578407,
+   "bias_NaHCO3": -0.12013744860887528,
+   "MAE_NaHCO3": 0.142714917242527,
+   "MAE_CaCl2": 0.20811042368412017,
+   "MAE_MgSO4": 0.33781993061304094,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-20",
+   "table": 5,
+   "detector": "SEI",
+   "n": 23,
+   "n_recipes": 5,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.8728668047034223,
+   "pred_sd": 0.19360966754347914,
+   "bias_NaHCO3": -0.1271331952965778,
+   "MAE_NaHCO3": 0.16206186543340267,
+   "MAE_CaCl2": 0.2115458063457323,
+   "MAE_MgSO4": 0.681120089603507,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-21",
+   "table": 5,
+   "detector": "SEI",
+   "n": 70,
+   "n_recipes": 14,
+   "true_NaHCO3": 2.0,
+   "pred_NaHCO3": 1.3564934313297272,
+   "pred_sd": 0.32659279041720735,
+   "bias_NaHCO3": -0.6435065686702728,
+   "MAE_NaHCO3": 0.6435587925570352,
+   "MAE_CaCl2": 0.28534618641648973,
+   "MAE_MgSO4": 0.3904529074685914,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-22",
+   "table": 4,
+   "detector": "SEI",
+   "n": 65,
+   "n_recipes": 13,
+   "true_NaHCO3": 1.0,
+   "pred_NaHCO3": 0.976994990660594,
+   "pred_sd": 0.22341199403433873,
+   "bias_NaHCO3": -0.02300500933940594,
+   "MAE_NaHCO3": 0.17104293007117052,
+   "MAE_CaCl2": 0.1353410346691425,
+   "MAE_MgSO4": 0.24930131348279808,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-27",
+   "table": 3,
+   "detector": "BEC",
+   "n": 77,
+   "n_recipes": 16,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.6733658841291031,
+   "pred_sd": 0.23779641324386058,
+   "bias_NaHCO3": -0.07663411587089687,
+   "MAE_NaHCO3": 0.2101620302958922,
+   "MAE_CaCl2": 0.19112804950057685,
+   "MAE_MgSO4": 0.3085181663562725,
+   "version": "本次",
+   "note": ""
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "date": "2021-08-28",
+   "table": 3,
+   "detector": "BEC",
+   "n": 8,
+   "n_recipes": 2,
+   "true_NaHCO3": 0.75,
+   "pred_NaHCO3": 0.5841440033167601,
+   "pred_sd": 0.13855848229223947,
+   "bias_NaHCO3": -0.16585599668323994,
+   "MAE_NaHCO3": 0.20133362896740437,
+   "MAE_CaCl2": 0.29700128734111786,
+   "MAE_MgSO4": 0.4572727419435978,
+   "version": "本次",
+   "note": ""
+  }
+ ],
+ "same_droplets": {
+  "n_old": 379,
+  "n_new": 379,
+  "rows": [
+   {
+    "label": "Ours (single model)",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9155455471169374,
+     "R2_CaCl2": 0.7859279364989833,
+     "R2_MgSO4": 0.6655051343097954,
+     "MAE_NaHCO3": 0.11646693267891464,
+     "MAE_CaCl2": 0.18661881951040205,
+     "MAE_MgSO4": 0.24058081784474816
+    },
+    "new": {
+     "R2_NaHCO3": 0.9241868786322434,
+     "R2_CaCl2": 0.7921959692904613,
+     "R2_MgSO4": 0.7057687248070185,
+     "MAE_NaHCO3": 0.10682418120725175,
+     "MAE_CaCl2": 0.18375462369113613,
+     "MAE_MgSO4": 0.22980918764753516
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Ours (single model)",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.7602271263520992,
+     "R2_CaCl2": 0.7269275379775046,
+     "R2_MgSO4": 0.49258862343596055,
+     "MAE_NaHCO3": 0.23274339843236674,
+     "MAE_CaCl2": 0.20154723341043518,
+     "MAE_MgSO4": 0.305238830728707
+    },
+    "new": {
+     "R2_NaHCO3": 0.7266603582198331,
+     "R2_CaCl2": 0.677448673461962,
+     "R2_MgSO4": 0.39727525559095844,
+     "MAE_NaHCO3": 0.2436007019633668,
+     "MAE_CaCl2": 0.22679689152259624,
+     "MAE_MgSO4": 0.3369019375234292
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No global bypass",
+    "protocol": "按配方划分",
+    "old": null,
+    "new": {
+     "R2_NaHCO3": 0.9101396938186094,
+     "R2_CaCl2": 0.7744590672320409,
+     "R2_MgSO4": 0.6867590163598974,
+     "MAE_NaHCO3": 0.12798826431850643,
+     "MAE_CaCl2": 0.1918426800319366,
+     "MAE_MgSO4": 0.23660010250126362
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass",
+    "protocol": "按天留出",
+    "old": null,
+    "new": {
+     "R2_NaHCO3": 0.7241277213721237,
+     "R2_CaCl2": 0.643124993270608,
+     "R2_MgSO4": 0.45562211676416337,
+     "MAE_NaHCO3": 0.26174161049128625,
+     "MAE_CaCl2": 0.2443875746446004,
+     "MAE_MgSO4": 0.3193635370716675
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass, concept gradient cut",
+    "protocol": "按配方划分",
+    "old": null,
+    "new": {
+     "R2_NaHCO3": 0.8703339159769006,
+     "R2_CaCl2": 0.7459889931907551,
+     "R2_MgSO4": 0.49191804761756736,
+     "MAE_NaHCO3": 0.14998698583169265,
+     "MAE_CaCl2": 0.19937449499715706,
+     "MAE_MgSO4": 0.32130002224508253
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No global bypass, concept gradient cut",
+    "protocol": "按天留出",
+    "old": null,
+    "new": {
+     "R2_NaHCO3": 0.7712284064212399,
+     "R2_CaCl2": 0.6960229683326711,
+     "R2_MgSO4": 0.26825917183220127,
+     "MAE_NaHCO3": 0.23266746713177824,
+     "MAE_CaCl2": 0.22588662175410867,
+     "MAE_MgSO4": 0.38682083823540386
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No crystal branch",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9115009152021448,
+     "R2_CaCl2": 0.7781073909535499,
+     "R2_MgSO4": 0.6447011367679115,
+     "MAE_NaHCO3": 0.11852921123502543,
+     "MAE_CaCl2": 0.19086947075190416,
+     "MAE_MgSO4": 0.24885911505633315
+    },
+    "new": {
+     "R2_NaHCO3": 0.9259170113891774,
+     "R2_CaCl2": 0.77902898708486,
+     "R2_MgSO4": 0.7099744079859943,
+     "MAE_NaHCO3": 0.10742475946901552,
+     "MAE_CaCl2": 0.18329107653916457,
+     "MAE_MgSO4": 0.23165446661393055
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No crystal branch",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.7288441616321797,
+     "R2_CaCl2": 0.7430764397979751,
+     "R2_MgSO4": 0.46013082705817493,
+     "MAE_NaHCO3": 0.24786691123860494,
+     "MAE_CaCl2": 0.19511258405557094,
+     "MAE_MgSO4": 0.318916836273492
+    },
+    "new": {
+     "R2_NaHCO3": 0.7337705822914549,
+     "R2_CaCl2": 0.6873572674029137,
+     "R2_MgSO4": 0.4020127447294217,
+     "MAE_NaHCO3": 0.24427065761758238,
+     "MAE_CaCl2": 0.21764375519731535,
+     "MAE_MgSO4": 0.34176329206822725
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No EDS-pretrained init",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9166931153744589,
+     "R2_CaCl2": 0.777921947688491,
+     "R2_MgSO4": 0.6017791641551482,
+     "MAE_NaHCO3": 0.11627290677688785,
+     "MAE_CaCl2": 0.18906000639224327,
+     "MAE_MgSO4": 0.25763339289155257
+    },
+    "new": {
+     "R2_NaHCO3": 0.9104835831794494,
+     "R2_CaCl2": 0.7902312141150323,
+     "R2_MgSO4": 0.5806879140439877,
+     "MAE_NaHCO3": 0.12017185545691085,
+     "MAE_CaCl2": 0.18419535435808262,
+     "MAE_MgSO4": 0.267536489766422
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No EDS-pretrained init",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6647783259283243,
+     "R2_CaCl2": 0.6618296673947418,
+     "R2_MgSO4": 0.2865510066199559,
+     "MAE_NaHCO3": 0.2928622381904194,
+     "MAE_CaCl2": 0.2288752060871745,
+     "MAE_MgSO4": 0.3654625564420444
+    },
+    "new": {
+     "R2_NaHCO3": 0.6545121073716514,
+     "R2_CaCl2": 0.6800222174598384,
+     "R2_MgSO4": 0.28375284791050204,
+     "MAE_NaHCO3": 0.2965937214088524,
+     "MAE_CaCl2": 0.22617816285491513,
+     "MAE_MgSO4": 0.3678318334050417
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "label": "Step losses off, no init",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9090632645272904,
+     "R2_CaCl2": 0.7670700518205904,
+     "R2_MgSO4": 0.5671623216531094,
+     "MAE_NaHCO3": 0.11902715981321159,
+     "MAE_CaCl2": 0.1957496318674549,
+     "MAE_MgSO4": 0.26160800527771416
+    },
+    "new": {
+     "R2_NaHCO3": 0.9218269983164161,
+     "R2_CaCl2": 0.8046902195190277,
+     "R2_MgSO4": 0.6414890789060449,
+     "MAE_NaHCO3": 0.10543176153037458,
+     "MAE_CaCl2": 0.17681984022823258,
+     "MAE_MgSO4": 0.23980307495164155
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Step losses off, no init",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6340643322850832,
+     "R2_CaCl2": 0.6781000591790262,
+     "R2_MgSO4": 0.25413589880627907,
+     "MAE_NaHCO3": 0.29887311511796716,
+     "MAE_CaCl2": 0.22778753903526536,
+     "MAE_MgSO4": 0.3662441028454058
+    },
+    "new": {
+     "R2_NaHCO3": 0.5948660000575811,
+     "R2_CaCl2": 0.7274342615334802,
+     "R2_MgSO4": 0.20145909325601422,
+     "MAE_NaHCO3": 0.3024591932510638,
+     "MAE_CaCl2": 0.2057588449568736,
+     "MAE_MgSO4": 0.38402068042241383
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "label": "Step losses off, init kept",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9227316781338027,
+     "R2_CaCl2": 0.7851566081834385,
+     "R2_MgSO4": 0.6109480044490637,
+     "MAE_NaHCO3": 0.10571319769114491,
+     "MAE_CaCl2": 0.1827607405426844,
+     "MAE_MgSO4": 0.24251705605992124
+    },
+    "new": {
+     "R2_NaHCO3": 0.9370000473977963,
+     "R2_CaCl2": 0.7982912261945644,
+     "R2_MgSO4": 0.6788589475827509,
+     "MAE_NaHCO3": 0.10080130808481336,
+     "MAE_CaCl2": 0.1736327480514949,
+     "MAE_MgSO4": 0.21939278618746297
+    },
+    "old_note": ""
+   },
+   {
+    "label": "Step losses off, init kept",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.7118172353795147,
+     "R2_CaCl2": 0.7052166455345089,
+     "R2_MgSO4": 0.47781304837620253,
+     "MAE_NaHCO3": 0.24034807031733382,
+     "MAE_CaCl2": 0.2084521499346932,
+     "MAE_MgSO4": 0.3135726042268773
+    },
+    "new": {
+     "R2_NaHCO3": 0.7065028588955669,
+     "R2_CaCl2": 0.6457270493171856,
+     "R2_MgSO4": 0.3407305598077291,
+     "MAE_NaHCO3": 0.2578405374587368,
+     "MAE_CaCl2": 0.23026380108025585,
+     "MAE_MgSO4": 0.3557146811076394
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "No SEM branch",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9114160595610549,
+     "R2_CaCl2": 0.7772914895005855,
+     "R2_MgSO4": 0.6628898461400149,
+     "MAE_NaHCO3": 0.12303730224241997,
+     "MAE_CaCl2": 0.18840329444712467,
+     "MAE_MgSO4": 0.23798153595957927
+    },
+    "new": {
+     "R2_NaHCO3": 0.933737788738755,
+     "R2_CaCl2": 0.7767706703594094,
+     "R2_MgSO4": 0.7200318593745777,
+     "MAE_NaHCO3": 0.10282805223892737,
+     "MAE_CaCl2": 0.18698555425058463,
+     "MAE_MgSO4": 0.22124526599256641
+    },
+    "old_note": ""
+   },
+   {
+    "label": "No SEM branch",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6791926222549134,
+     "R2_CaCl2": 0.7103906616025797,
+     "R2_MgSO4": 0.5288405299024639,
+     "MAE_NaHCO3": 0.25612279274742544,
+     "MAE_CaCl2": 0.20814225664763675,
+     "MAE_MgSO4": 0.28643218087804034
+    },
+    "new": {
+     "R2_NaHCO3": 0.6992425917824794,
+     "R2_CaCl2": 0.6281525870228694,
+     "R2_MgSO4": 0.38791513121700794,
+     "MAE_NaHCO3": 0.2643773050662605,
+     "MAE_CaCl2": 0.24572405753789917,
+     "MAE_MgSO4": 0.3331093021464537
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "label": "ResNet-50",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.8867335410720479,
+     "R2_CaCl2": 0.6849502562496442,
+     "R2_MgSO4": 0.5483512354510414,
+     "MAE_NaHCO3": 0.13982264870546737,
+     "MAE_CaCl2": 0.22011919957876414,
+     "MAE_MgSO4": 0.27175581476199806
+    },
+    "new": {
+     "R2_NaHCO3": 0.8918190095634794,
+     "R2_CaCl2": 0.7050990589527506,
+     "R2_MgSO4": 0.5630142850763836,
+     "MAE_NaHCO3": 0.13301438255171663,
+     "MAE_CaCl2": 0.21240121816582289,
+     "MAE_MgSO4": 0.2665168026585063
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ResNet-50",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6233593040544559,
+     "R2_CaCl2": 0.4539705547822585,
+     "R2_MgSO4": 0.32963788297934515,
+     "MAE_NaHCO3": 0.3051626699449938,
+     "MAE_CaCl2": 0.3068496239688591,
+     "MAE_MgSO4": 0.3514434414389056
+    },
+    "new": {
+     "R2_NaHCO3": 0.6116842106840513,
+     "R2_CaCl2": 0.4862922502842396,
+     "R2_MgSO4": 0.3588699956013436,
+     "MAE_NaHCO3": 0.30931689665311246,
+     "MAE_CaCl2": 0.2995844307235175,
+     "MAE_MgSO4": 0.33733017513808605
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ResNet-101",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.879224041851593,
+     "R2_CaCl2": 0.6962573747424793,
+     "R2_MgSO4": 0.5496121285471632,
+     "MAE_NaHCO3": 0.14194643168514406,
+     "MAE_CaCl2": 0.21710413867376724,
+     "MAE_MgSO4": 0.2709053536727959
+    },
+    "new": {
+     "R2_NaHCO3": 0.8927851031929531,
+     "R2_CaCl2": 0.7144022858767973,
+     "R2_MgSO4": 0.5467599364563601,
+     "MAE_NaHCO3": 0.13201659349306907,
+     "MAE_CaCl2": 0.2067050781445013,
+     "MAE_MgSO4": 0.2728969202192603
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ResNet-101",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.5999074076698656,
+     "R2_CaCl2": 0.6149497065327859,
+     "R2_MgSO4": 0.3029991885536504,
+     "MAE_NaHCO3": 0.31051950325752,
+     "MAE_CaCl2": 0.24829194099104185,
+     "MAE_MgSO4": 0.35646285203170025
+    },
+    "new": {
+     "R2_NaHCO3": 0.6297669939203716,
+     "R2_CaCl2": 0.5829363363461393,
+     "R2_MgSO4": 0.32111704520018874,
+     "MAE_NaHCO3": 0.30114870039171154,
+     "MAE_CaCl2": 0.2637824051927451,
+     "MAE_MgSO4": 0.35101368914021663
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "DenseNet-121",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9038314918311842,
+     "R2_CaCl2": 0.7704170725162456,
+     "R2_MgSO4": 0.6014194851753741,
+     "MAE_NaHCO3": 0.12656542424214126,
+     "MAE_CaCl2": 0.1911851266757794,
+     "MAE_MgSO4": 0.25405069882920045
+    },
+    "new": {
+     "R2_NaHCO3": 0.9101758932212507,
+     "R2_CaCl2": 0.779025060265124,
+     "R2_MgSO4": 0.6344151440487276,
+     "MAE_NaHCO3": 0.12000696808492917,
+     "MAE_CaCl2": 0.1857930652227125,
+     "MAE_MgSO4": 0.2443752385931468
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "DenseNet-121",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.623708281863442,
+     "R2_CaCl2": 0.5616330453361355,
+     "R2_MgSO4": 0.35683837749487296,
+     "MAE_NaHCO3": 0.3001474636879634,
+     "MAE_CaCl2": 0.27505413625674385,
+     "MAE_MgSO4": 0.3440182558150279
+    },
+    "new": {
+     "R2_NaHCO3": 0.5784536646153315,
+     "R2_CaCl2": 0.562972794043867,
+     "R2_MgSO4": 0.3319573419593242,
+     "MAE_NaHCO3": 0.3220513384543497,
+     "MAE_CaCl2": 0.2763398512529509,
+     "MAE_MgSO4": 0.34755571885599623
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "RegNetY-3.2GF",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9122440430257401,
+     "R2_CaCl2": 0.7012958298712887,
+     "R2_MgSO4": 0.602511179698255,
+     "MAE_NaHCO3": 0.10987720681107034,
+     "MAE_CaCl2": 0.21890319119762094,
+     "MAE_MgSO4": 0.24696114921423043
+    },
+    "new": {
+     "R2_NaHCO3": 0.916530952846592,
+     "R2_CaCl2": 0.7348054258307407,
+     "R2_MgSO4": 0.6597501654931028,
+     "MAE_NaHCO3": 0.11220041230360248,
+     "MAE_CaCl2": 0.2052003208596977,
+     "MAE_MgSO4": 0.23164831663341823
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "RegNetY-3.2GF",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.607134840682308,
+     "R2_CaCl2": 0.4739566198831743,
+     "R2_MgSO4": 0.26334326227461136,
+     "MAE_NaHCO3": 0.30831334213075035,
+     "MAE_CaCl2": 0.29909888586142447,
+     "MAE_MgSO4": 0.3642439358427845
+    },
+    "new": {
+     "R2_NaHCO3": 0.6098172525333846,
+     "R2_CaCl2": 0.4919157177353505,
+     "R2_MgSO4": 0.3023348934923773,
+     "MAE_NaHCO3": 0.3112797841469027,
+     "MAE_CaCl2": 0.29325447040057123,
+     "MAE_MgSO4": 0.3532763176433015
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "EfficientNet-B4",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.8785053173895311,
+     "R2_CaCl2": 0.685127640021768,
+     "R2_MgSO4": 0.5066233951545579,
+     "MAE_NaHCO3": 0.15350461169985585,
+     "MAE_CaCl2": 0.2224175264254514,
+     "MAE_MgSO4": 0.29155102940956124
+    },
+    "new": {
+     "R2_NaHCO3": 0.8918294746287063,
+     "R2_CaCl2": 0.697798046185922,
+     "R2_MgSO4": 0.526843712590834,
+     "MAE_NaHCO3": 0.14516654550085595,
+     "MAE_CaCl2": 0.2148120559771646,
+     "MAE_MgSO4": 0.28468441384448856
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "EfficientNet-B4",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6545165581477934,
+     "R2_CaCl2": 0.4907363644029955,
+     "R2_MgSO4": 0.13359403966179362,
+     "MAE_NaHCO3": 0.29070488638723746,
+     "MAE_CaCl2": 0.2859922811821457,
+     "MAE_MgSO4": 0.4012873317053576
+    },
+    "new": {
+     "R2_NaHCO3": 0.5759322265256843,
+     "R2_CaCl2": -1.5405659854362763,
+     "R2_MgSO4": -2.19817001129755,
+     "MAE_NaHCO3": 0.29178841559899515,
+     "MAE_CaCl2": 0.31761247761016786,
+     "MAE_MgSO4": 0.43086475009653996
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "EfficientNetV2-S",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9176568017288703,
+     "R2_CaCl2": 0.8023894038988791,
+     "R2_MgSO4": 0.630820086459887,
+     "MAE_NaHCO3": 0.12038282844301053,
+     "MAE_CaCl2": 0.17619751085811472,
+     "MAE_MgSO4": 0.247224000573368
+    },
+    "new": {
+     "R2_NaHCO3": 0.9196414680003608,
+     "R2_CaCl2": 0.8005052325867987,
+     "R2_MgSO4": 0.6308818877962458,
+     "MAE_NaHCO3": 0.11761772074296795,
+     "MAE_CaCl2": 0.17767063393441856,
+     "MAE_MgSO4": 0.24505900469335842
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "EfficientNetV2-S",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6736413171309801,
+     "R2_CaCl2": 0.6795671250327652,
+     "R2_MgSO4": 0.34140563318288186,
+     "MAE_NaHCO3": 0.271259513830237,
+     "MAE_CaCl2": 0.2265478540850818,
+     "MAE_MgSO4": 0.3387865411181563
+    },
+    "new": {
+     "R2_NaHCO3": 0.6741215527043585,
+     "R2_CaCl2": 0.7067792730226419,
+     "R2_MgSO4": 0.34642239887799564,
+     "MAE_NaHCO3": 0.26855194304423474,
+     "MAE_CaCl2": 0.21721250550098975,
+     "MAE_MgSO4": 0.33822994937525575
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ConvNeXt-T",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.923904566390065,
+     "R2_CaCl2": 0.7848555064472094,
+     "R2_MgSO4": 0.6899513924308334,
+     "MAE_NaHCO3": 0.10824254397614126,
+     "MAE_CaCl2": 0.18178822187970578,
+     "MAE_MgSO4": 0.22435122715242095
+    },
+    "new": {
+     "R2_NaHCO3": 0.9168739201261117,
+     "R2_CaCl2": 0.7777918792348941,
+     "R2_MgSO4": 0.6613287840825881,
+     "MAE_NaHCO3": 0.11030423805550096,
+     "MAE_CaCl2": 0.18478791603626865,
+     "MAE_MgSO4": 0.23008489361067244
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ConvNeXt-T",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6315215557830499,
+     "R2_CaCl2": 0.6548468784764211,
+     "R2_MgSO4": 0.42881886896379023,
+     "MAE_NaHCO3": 0.29717203784691415,
+     "MAE_CaCl2": 0.24201712586319854,
+     "MAE_MgSO4": 0.3116525425759972
+    },
+    "new": {
+     "R2_NaHCO3": 0.6241456804305486,
+     "R2_CaCl2": 0.655843048379736,
+     "R2_MgSO4": 0.41982607135575584,
+     "MAE_NaHCO3": 0.29690990888348984,
+     "MAE_CaCl2": 0.24277594451224896,
+     "MAE_MgSO4": 0.31539576048115
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ConvNeXt-S",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.8956127136565047,
+     "R2_CaCl2": 0.7532425770104166,
+     "R2_MgSO4": 0.6579628793769453,
+     "MAE_NaHCO3": 0.12100965531646106,
+     "MAE_CaCl2": 0.19954793143398217,
+     "MAE_MgSO4": 0.23115232769029645
+    },
+    "new": {
+     "R2_NaHCO3": 0.904866968268825,
+     "R2_CaCl2": 0.7653467087965298,
+     "R2_MgSO4": 0.6384222304788558,
+     "MAE_NaHCO3": 0.1159731254571346,
+     "MAE_CaCl2": 0.19506273260217227,
+     "MAE_MgSO4": 0.23882856576612568
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "ConvNeXt-S",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6790965287110982,
+     "R2_CaCl2": 0.616761503617832,
+     "R2_MgSO4": 0.39520491685936227,
+     "MAE_NaHCO3": 0.2870816252044449,
+     "MAE_CaCl2": 0.25615937559617225,
+     "MAE_MgSO4": 0.32651245173332244
+    },
+    "new": {
+     "R2_NaHCO3": 0.6662013231034973,
+     "R2_CaCl2": 0.6040217889493187,
+     "R2_MgSO4": 0.3912137886030023,
+     "MAE_NaHCO3": 0.2918307453944375,
+     "MAE_CaCl2": 0.25729151226599806,
+     "MAE_MgSO4": 0.32754977568787447
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "ViT-S/16",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.903757285481236,
+     "R2_CaCl2": 0.7365362794184455,
+     "R2_MgSO4": 0.591729727882876,
+     "MAE_NaHCO3": 0.12232889103962857,
+     "MAE_CaCl2": 0.21195033861024395,
+     "MAE_MgSO4": 0.2607592807176769
+    },
+    "new": {
+     "R2_NaHCO3": 0.9171381924077032,
+     "R2_CaCl2": 0.7223603566336477,
+     "R2_MgSO4": 0.5629156343949651,
+     "MAE_NaHCO3": 0.10728368634913402,
+     "MAE_CaCl2": 0.2145379280352026,
+     "MAE_MgSO4": 0.2563455270274019
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）"
+   },
+   {
+    "label": "ViT-S/16",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6353085882543407,
+     "R2_CaCl2": 0.6847871049168834,
+     "R2_MgSO4": 0.2945616998186655,
+     "MAE_NaHCO3": 0.29437094189639457,
+     "MAE_CaCl2": 0.22989161509165348,
+     "MAE_MgSO4": 0.3589582070118519
+    },
+    "new": {
+     "R2_NaHCO3": 0.5172482148473689,
+     "R2_CaCl2": 0.5952748807952796,
+     "R2_MgSO4": 0.27341071511081666,
+     "MAE_NaHCO3": 0.33197214802368336,
+     "MAE_CaCl2": 0.25656196149483834,
+     "MAE_MgSO4": 0.3555234903946401
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "DINOv2 ViT-S/14",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9259614558142194,
+     "R2_CaCl2": 0.7524158247061945,
+     "R2_MgSO4": 0.6509483261719102,
+     "MAE_NaHCO3": 0.10048188389710618,
+     "MAE_CaCl2": 0.20002692036179984,
+     "MAE_MgSO4": 0.23351668053377903
+    },
+    "new": {
+     "R2_NaHCO3": 0.9162742233056986,
+     "R2_CaCl2": 0.7488283065947264,
+     "R2_MgSO4": 0.6075020989175688,
+     "MAE_NaHCO3": 0.10677735176438707,
+     "MAE_CaCl2": 0.2012164530307448,
+     "MAE_MgSO4": 0.2458125188121066
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "DINOv2 ViT-S/14",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.5716525541185333,
+     "R2_CaCl2": 0.5856640277910052,
+     "R2_MgSO4": 0.33226474202270284,
+     "MAE_NaHCO3": 0.3207021680584369,
+     "MAE_CaCl2": 0.2622336935163488,
+     "MAE_MgSO4": 0.34460683422541555
+    },
+    "new": {
+     "R2_NaHCO3": 0.5726307559035948,
+     "R2_CaCl2": 0.5624999292822708,
+     "R2_MgSO4": 0.3469277763259584,
+     "MAE_NaHCO3": 0.31660978946648044,
+     "MAE_CaCl2": 0.27033400880000835,
+     "MAE_MgSO4": 0.3396808184309811
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "label": "Swin-T",
+    "protocol": "按配方划分",
+    "old": {
+     "R2_NaHCO3": 0.9221324986154288,
+     "R2_CaCl2": 0.7780677378252078,
+     "R2_MgSO4": 0.627663327828712,
+     "MAE_NaHCO3": 0.10579639897340205,
+     "MAE_CaCl2": 0.1879614897747258,
+     "MAE_MgSO4": 0.23815262609914192
+    },
+    "new": {
+     "R2_NaHCO3": 0.9225848017114116,
+     "R2_CaCl2": 0.777849242954343,
+     "R2_MgSO4": 0.6676869949037176,
+     "MAE_NaHCO3": 0.10349339623407197,
+     "MAE_CaCl2": 0.1884131274468666,
+     "MAE_MgSO4": 0.22693030959226212
+    },
+    "old_note": "旧基线：没有测试增强"
+   },
+   {
+    "label": "Swin-T",
+    "protocol": "按天留出",
+    "old": {
+     "R2_NaHCO3": 0.6209371994999361,
+     "R2_CaCl2": 0.6403141965619494,
+     "R2_MgSO4": 0.40168413043692985,
+     "MAE_NaHCO3": 0.3056248114849772,
+     "MAE_CaCl2": 0.24885018999469627,
+     "MAE_MgSO4": 0.3241386245100668
+    },
+    "new": {
+     "R2_NaHCO3": 0.6111706449864878,
+     "R2_CaCl2": 0.622249623885886,
+     "R2_MgSO4": 0.36568600759229614,
+     "MAE_NaHCO3": 0.305271099849867,
+     "MAE_CaCl2": 0.25361845961975865,
+     "MAE_MgSO4": 0.33168255704059446
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   }
+  ]
+ },
+ "day_subsets": {
+  "definition": "session fold k: recipe in train or val of recipe-split fold k = seen by the old pretraining; in its test part = never seen",
+  "pretraining_split": {
+   "path": "/autodl-fs/data/completed/coffee-ring-water-chemistry/data/splits/cv5_seed2026.json",
+   "sha256": "a73d37cf2bd2d20e8e77f7f60da76ff9017130336eaf294ee91f3283e4d61449"
+  },
+  "n": {
+   "seen": 304,
+   "never": 75
+  },
+  "per_fold": [
+   {
+    "fold": 0,
+    "test": 86,
+    "seen_train": 56,
+    "seen_val": 20,
+    "never": 10
+   },
+   {
+    "fold": 1,
+    "test": 73,
+    "seen_train": 58,
+    "seen_val": 0,
+    "never": 15
+   },
+   {
+    "fold": 2,
+    "test": 70,
+    "seen_train": 45,
+    "seen_val": 10,
+    "never": 15
+   },
+   {
+    "fold": 3,
+    "test": 65,
+    "seen_train": 45,
+    "seen_val": 5,
+    "never": 15
+   },
+   {
+    "fold": 4,
+    "test": 85,
+    "seen_train": 55,
+    "seen_val": 10,
+    "never": 20
+   }
+  ],
+  "rows": [
+   {
+    "subset": "seen",
+    "label": "Ours (single model)",
+    "kind": "ours",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_v10_s0",
+      "sess_v10_s1",
+      "sess_v10_s2",
+      "sess_v10_s3",
+      "sess_v10_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7849502858445532,
+      "R2_CaCl2": 0.7274848121799703,
+      "R2_MgSO4": 0.5244271344577325,
+      "MAE_NaHCO3": 0.2231783701302974,
+      "MAE_CaCl2": 0.20640926168937432,
+      "MAE_MgSO4": 0.290963354726371,
+      "R2_mean3": 0.6789540774940852,
+      "R2_el7": 0.6639423964466349,
+      "R2_CaMg": 0.6259559733188513,
+      "MAE_mean3": 0.24018366218201423
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "main_session_s0",
+      "main_session_s1",
+      "main_session_s2",
+      "main_session_s3",
+      "main_session_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.764787716550335,
+      "R2_CaCl2": 0.6797252426886362,
+      "R2_MgSO4": 0.3845939796647267,
+      "MAE_NaHCO3": 0.23221309660492762,
+      "MAE_CaCl2": 0.2327507749592003,
+      "MAE_MgSO4": 0.33624010026258855,
+      "R2_mean3": 0.6097023129678993,
+      "R2_el7": 0.5850415085476008,
+      "R2_CaMg": 0.5321596111766814,
+      "MAE_mean3": 0.26706799060890546
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "seen",
+    "label": "No global bypass",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_noglobal_s0",
+      "sess_noglobal_s1",
+      "sess_noglobal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7383226907640522,
+      "R2_CaCl2": 0.6417848730410721,
+      "R2_MgSO4": 0.44363510049737487,
+      "MAE_NaHCO3": 0.2580432858840938,
+      "MAE_CaCl2": 0.2539561218010229,
+      "MAE_MgSO4": 0.3210447786800694,
+      "R2_mean3": 0.6079142214341663,
+      "R2_el7": 0.5900208206273616,
+      "R2_CaMg": 0.5427099867692234,
+      "MAE_mean3": 0.27768139545506204
+     }
+    },
+    "old_note": "第一次投稿没有这一项"
+   },
+   {
+    "subset": "seen",
+    "label": "No global bypass, concept gradient cut",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_noglobal_detach_s0",
+      "sess_noglobal_detach_s1",
+      "sess_noglobal_detach_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7844956077931572,
+      "R2_CaCl2": 0.6875227975185133,
+      "R2_MgSO4": 0.25372339374255887,
+      "MAE_NaHCO3": 0.22873741666083794,
+      "MAE_CaCl2": 0.23690683861965675,
+      "MAE_MgSO4": 0.3842609115761884,
+      "R2_mean3": 0.5752472663514098,
+      "R2_el7": 0.5543497549732535,
+      "R2_CaMg": 0.470623095630536,
+      "MAE_mean3": 0.28330172228556105
+     }
+    },
+    "old_note": "第一次投稿没有这一项"
+   },
+   {
+    "subset": "seen",
+    "label": "No crystal branch",
+    "kind": "control",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess10_nocrystal_s0",
+      "sess10_nocrystal_s1",
+      "sess10_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7558189121525173,
+      "R2_CaCl2": 0.7404100511987693,
+      "R2_MgSO4": 0.4953363162987519,
+      "MAE_NaHCO3": 0.23914695449434875,
+      "MAE_CaCl2": 0.20324699106838617,
+      "MAE_MgSO4": 0.3054637685418129,
+      "R2_mean3": 0.6638550932166796,
+      "R2_el7": 0.643531686451634,
+      "R2_CaMg": 0.6178731837487607,
+      "MAE_mean3": 0.24928590470151593
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_nocrystal_s0",
+      "sess_nocrystal_s1",
+      "sess_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7652505898097072,
+      "R2_CaCl2": 0.6814554445675536,
+      "R2_MgSO4": 0.39467786804573274,
+      "MAE_NaHCO3": 0.23439913145021388,
+      "MAE_CaCl2": 0.22664760778609075,
+      "MAE_MgSO4": 0.3393082587505904,
+      "R2_mean3": 0.6137946341409979,
+      "R2_el7": 0.591381305350806,
+      "R2_CaMg": 0.5380666563066432,
+      "MAE_mean3": 0.266784999328965
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "seen",
+    "label": "No EDS-pretrained init",
+    "kind": "control",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess10_noinit_s0",
+      "sess10_noinit_s1",
+      "sess10_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6992498576968059,
+      "R2_CaCl2": 0.6590659509518809,
+      "R2_MgSO4": 0.2557921208323383,
+      "MAE_NaHCO3": 0.2824833211243937,
+      "MAE_CaCl2": 0.23638575533895115,
+      "MAE_MgSO4": 0.36910196200928147,
+      "R2_mean3": 0.5380359764936751,
+      "R2_el7": 0.501783234985567,
+      "R2_CaMg": 0.45742903589210965,
+      "MAE_mean3": 0.2959903461575421
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_noinit_s0",
+      "sess_noinit_s1",
+      "sess_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6857015318733953,
+      "R2_CaCl2": 0.6712089167267562,
+      "R2_MgSO4": 0.2451243573446814,
+      "MAE_NaHCO3": 0.2887243410212952,
+      "MAE_CaCl2": 0.23802407304838039,
+      "MAE_MgSO4": 0.37432788598367517,
+      "R2_mean3": 0.5340116019816109,
+      "R2_el7": 0.49393503728986615,
+      "R2_CaMg": 0.45816663703571875,
+      "MAE_mean3": 0.3003587666844503
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "Step losses off, no init",
+    "kind": "control",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess10_conconly_s0",
+      "sess10_conconly_s1",
+      "sess10_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6669490945731668,
+      "R2_CaCl2": 0.6660176953081879,
+      "R2_MgSO4": 0.18626885525871065,
+      "MAE_NaHCO3": 0.2907728147447894,
+      "MAE_CaCl2": 0.2365341725383411,
+      "MAE_MgSO4": 0.37952091262201987,
+      "R2_mean3": 0.506411881713355,
+      "R2_el7": 0.4712331862030812,
+      "R2_CaMg": 0.4261432752834493,
+      "MAE_mean3": 0.30227596663505013
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_conconly_s0",
+      "sess_conconly_s1",
+      "sess_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6210415121625308,
+      "R2_CaCl2": 0.7163641424359168,
+      "R2_MgSO4": 0.1543803587575063,
+      "MAE_NaHCO3": 0.29802439229464844,
+      "MAE_CaCl2": 0.2156909213385038,
+      "MAE_MgSO4": 0.3931532609521558,
+      "R2_mean3": 0.49726200445198465,
+      "R2_el7": 0.45030960270917997,
+      "R2_CaMg": 0.43537225059671164,
+      "MAE_mean3": 0.3022895248617694
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "Step losses off, init kept",
+    "kind": "control",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess10_conconly_init_s0",
+      "sess10_conconly_init_s1",
+      "sess10_conconly_init_s2",
+      "sess10_conconly_init_s3",
+      "sess10_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7503871012135331,
+      "R2_CaCl2": 0.6992882530953236,
+      "R2_MgSO4": 0.500330596425256,
+      "MAE_NaHCO3": 0.22746384004621129,
+      "MAE_CaCl2": 0.2163351662260921,
+      "MAE_MgSO4": 0.3041249124921466,
+      "R2_mean3": 0.6500019835780375,
+      "R2_el7": 0.6342278013596756,
+      "R2_CaMg": 0.5998094247602899,
+      "MAE_mean3": 0.24930797292148338
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_conconly_init_s0",
+      "sess_conconly_init_s1",
+      "sess_conconly_init_s2",
+      "sess_conconly_init_s3",
+      "sess_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7396241783533115,
+      "R2_CaCl2": 0.6338509752186282,
+      "R2_MgSO4": 0.311095389143542,
+      "MAE_NaHCO3": 0.2469772805802916,
+      "MAE_CaCl2": 0.24154424406588076,
+      "MAE_MgSO4": 0.35944448088932973,
+      "R2_mean3": 0.561523514238494,
+      "R2_el7": 0.5332522360378256,
+      "R2_CaMg": 0.47247318218108514,
+      "MAE_mean3": 0.2826553351785007
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "seen",
+    "label": "No SEM branch",
+    "kind": "control",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess10_nosem_s0",
+      "sess10_nosem_s1",
+      "sess10_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7104897415822503,
+      "R2_CaCl2": 0.7098688357071227,
+      "R2_MgSO4": 0.5412967634736661,
+      "MAE_NaHCO3": 0.24739103311705488,
+      "MAE_CaCl2": 0.2155043181489434,
+      "MAE_MgSO4": 0.27871979295946003,
+      "R2_mean3": 0.6538851135876796,
+      "R2_el7": 0.6398225512260612,
+      "R2_CaMg": 0.6255827995903943,
+      "MAE_mean3": 0.24720504807515276
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "sess_nosem_s0",
+      "sess_nosem_s1",
+      "sess_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7359186050201824,
+      "R2_CaCl2": 0.631350880102114,
+      "R2_MgSO4": 0.37096765216950756,
+      "MAE_NaHCO3": 0.2529555362763635,
+      "MAE_CaCl2": 0.25191853290195004,
+      "MAE_MgSO4": 0.3344621313572453,
+      "R2_mean3": 0.579412379097268,
+      "R2_el7": 0.5565048351294566,
+      "R2_CaMg": 0.5011592661358107,
+      "MAE_mean3": 0.27977873351185295
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "seen",
+    "label": "ResNet-50",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6478030655397304,
+      "R2_CaCl2": 0.4396970251477321,
+      "R2_MgSO4": 0.2962805026233284,
+      "MAE_NaHCO3": 0.3015101432408157,
+      "MAE_CaCl2": 0.32112149949790086,
+      "MAE_MgSO4": 0.35277285753634935,
+      "R2_mean3": 0.46126019777026367,
+      "R2_el7": 0.43650889664523923,
+      "R2_CaMg": 0.3679887638855302,
+      "MAE_mean3": 0.325134833425022
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2",
+      "base_sess_resnet50_s3",
+      "base_sess_resnet50_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6436112799852379,
+      "R2_CaCl2": 0.4658074996497472,
+      "R2_MgSO4": 0.3299150572086153,
+      "MAE_NaHCO3": 0.302430364332701,
+      "MAE_CaCl2": 0.31698447999201323,
+      "MAE_MgSO4": 0.3361968392604276,
+      "R2_mean3": 0.4797779456145335,
+      "R2_el7": 0.45311655566464254,
+      "R2_CaMg": 0.3978612784291813,
+      "MAE_mean3": 0.31853722786171396
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "ResNet-101",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6443812428946359,
+      "R2_CaCl2": 0.6226986756180736,
+      "R2_MgSO4": 0.26869185342531343,
+      "MAE_NaHCO3": 0.302103706096348,
+      "MAE_CaCl2": 0.25398487274191883,
+      "MAE_MgSO4": 0.35967951554707006,
+      "R2_mean3": 0.511923923979341,
+      "R2_el7": 0.4794735698685313,
+      "R2_CaMg": 0.4456952645216935,
+      "MAE_mean3": 0.30525603146177893
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1",
+      "base_sess_resnet101_s2",
+      "base_sess_resnet101_s3",
+      "base_sess_resnet101_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6655328938599434,
+      "R2_CaCl2": 0.5763556436931592,
+      "R2_MgSO4": 0.288385007753651,
+      "MAE_NaHCO3": 0.29314779011826764,
+      "MAE_CaCl2": 0.27501980746655086,
+      "MAE_MgSO4": 0.35272138488331906,
+      "R2_mean3": 0.5100911817689178,
+      "R2_el7": 0.47907448841446953,
+      "R2_CaMg": 0.432370325723405,
+      "MAE_mean3": 0.3069629941560459
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "DenseNet-121",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6655407709897527,
+      "R2_CaCl2": 0.5485955704346158,
+      "R2_MgSO4": 0.31848888115434687,
+      "MAE_NaHCO3": 0.29047995516540187,
+      "MAE_CaCl2": 0.2896245668005002,
+      "MAE_MgSO4": 0.35066682016967154,
+      "R2_mean3": 0.5108750741929051,
+      "R2_el7": 0.4818961656958837,
+      "R2_CaMg": 0.4335422257944813,
+      "MAE_mean3": 0.31025711404519124
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1",
+      "base_sess_densenet121_s2",
+      "base_sess_densenet121_s3",
+      "base_sess_densenet121_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6199804734099599,
+      "R2_CaCl2": 0.5494700810182497,
+      "R2_MgSO4": 0.29640824605777255,
+      "MAE_NaHCO3": 0.31281956066622546,
+      "MAE_CaCl2": 0.2917583845555783,
+      "MAE_MgSO4": 0.3502708155171651,
+      "R2_mean3": 0.4886196001619941,
+      "R2_el7": 0.45340850512449904,
+      "R2_CaMg": 0.4229391635380112,
+      "MAE_mean3": 0.31828292024632293
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "RegNetY-3.2GF",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.642116392227636,
+      "R2_CaCl2": 0.44685689949919893,
+      "R2_MgSO4": 0.21267803566712873,
+      "MAE_NaHCO3": 0.30247384464172156,
+      "MAE_CaCl2": 0.3213681864405149,
+      "MAE_MgSO4": 0.3737269620852251,
+      "R2_mean3": 0.43388377579798787,
+      "R2_el7": 0.4094162363077032,
+      "R2_CaMg": 0.32976746758316383,
+      "MAE_mean3": 0.33252299772248717
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1",
+      "base_sess_regnety_032_s2",
+      "base_sess_regnety_032_s3",
+      "base_sess_regnety_032_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6504530220660973,
+      "R2_CaCl2": 0.462554017772836,
+      "R2_MgSO4": 0.2413000026471081,
+      "MAE_NaHCO3": 0.3035278302568354,
+      "MAE_CaCl2": 0.31536759940025055,
+      "MAE_MgSO4": 0.3680059560035404,
+      "R2_mean3": 0.45143568082868046,
+      "R2_el7": 0.42005420148818357,
+      "R2_CaMg": 0.351927010209972,
+      "MAE_mean3": 0.3289671285535421
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "EfficientNet-B4",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6893730369270407,
+      "R2_CaCl2": 0.45925538348080236,
+      "R2_MgSO4": 0.08621595966710788,
+      "MAE_NaHCO3": 0.2821784987065353,
+      "MAE_CaCl2": 0.3060985888893667,
+      "MAE_MgSO4": 0.40532692708075047,
+      "R2_mean3": 0.41161479335831697,
+      "R2_el7": 0.37290015993830083,
+      "R2_CaMg": 0.2727356715739551,
+      "MAE_mean3": 0.33120133822555087
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1",
+      "base_sess_efficientnet_b4_s2",
+      "base_sess_efficientnet_b4_s3",
+      "base_sess_efficientnet_b4_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5875403112156885,
+      "R2_CaCl2": -1.925327258416339,
+      "R2_MgSO4": -2.8547774738001905,
+      "MAE_NaHCO3": 0.290803282021692,
+      "MAE_CaCl2": 0.34426949624168246,
+      "MAE_MgSO4": 0.44911490654278746,
+      "R2_mean3": -1.3975214736669472,
+      "R2_el7": -1.296157458010422,
+      "R2_CaMg": -2.390052366108265,
+      "MAE_mean3": 0.3613958949353872
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "EfficientNetV2-S",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7040388769465834,
+      "R2_CaCl2": 0.6674054166624437,
+      "R2_MgSO4": 0.29222503838067176,
+      "MAE_NaHCO3": 0.26054638660137064,
+      "MAE_CaCl2": 0.2386288809214245,
+      "MAE_MgSO4": 0.34601543433637466,
+      "R2_mean3": 0.5545564439965663,
+      "R2_el7": 0.5236149725852867,
+      "R2_CaMg": 0.4798152275215577,
+      "MAE_mean3": 0.2817302339530567
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2",
+      "base_sess_tf_efficientnetv2_s_s3",
+      "base_sess_tf_efficientnetv2_s_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.7079208126385191,
+      "R2_CaCl2": 0.6967769369148478,
+      "R2_MgSO4": 0.30112419278721825,
+      "MAE_NaHCO3": 0.2580677144229412,
+      "MAE_CaCl2": 0.22802950796720228,
+      "MAE_MgSO4": 0.3444468903012181,
+      "R2_mean3": 0.5686073141135284,
+      "R2_el7": 0.5367835238722944,
+      "R2_CaMg": 0.49895056485103295,
+      "MAE_mean3": 0.27684803756378723
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "ConvNeXt-T",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6693099046920595,
+      "R2_CaCl2": 0.6497345775154991,
+      "R2_MgSO4": 0.39349183547063693,
+      "MAE_NaHCO3": 0.2863568236005672,
+      "MAE_CaCl2": 0.2518315090095265,
+      "MAE_MgSO4": 0.3160149461769483,
+      "R2_mean3": 0.5708454392260651,
+      "R2_el7": 0.5454421395897596,
+      "R2_CaMg": 0.521613206493068,
+      "MAE_mean3": 0.2847344262623473
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2",
+      "base_sess_convnext_tiny_s3",
+      "base_sess_convnext_tiny_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.662711034350566,
+      "R2_CaCl2": 0.6490420005767609,
+      "R2_MgSO4": 0.3823344586846794,
+      "MAE_NaHCO3": 0.2850520300727926,
+      "MAE_CaCl2": 0.2539803307307394,
+      "MAE_MgSO4": 0.31993312628841714,
+      "R2_mean3": 0.564695831204002,
+      "R2_el7": 0.540855447523778,
+      "R2_CaMg": 0.5156882296307203,
+      "MAE_mean3": 0.2863218290306497
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "ConvNeXt-S",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.703536237107276,
+      "R2_CaCl2": 0.6102596267978131,
+      "R2_MgSO4": 0.3719176425709535,
+      "MAE_NaHCO3": 0.28269504307230053,
+      "MAE_CaCl2": 0.2696726769208908,
+      "MAE_MgSO4": 0.3284407773937442,
+      "R2_mean3": 0.5619045021586808,
+      "R2_el7": 0.5363648609229565,
+      "R2_CaMg": 0.49108863468438324,
+      "MAE_mean3": 0.29360283246231184
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1",
+      "base_sess_convnext_small_s2",
+      "base_sess_convnext_small_s3",
+      "base_sess_convnext_small_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6930137616717884,
+      "R2_CaCl2": 0.5912339896764174,
+      "R2_MgSO4": 0.3573056272985478,
+      "MAE_NaHCO3": 0.28715286729367157,
+      "MAE_CaCl2": 0.27145722908409015,
+      "MAE_MgSO4": 0.33150208284588234,
+      "R2_mean3": 0.5471844595489179,
+      "R2_el7": 0.5204859951704484,
+      "R2_CaMg": 0.4742698084874826,
+      "MAE_mean3": 0.2967040597412147
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "ViT-S/16",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch16_224_s0",
+      "base_sess_lr3e5_vit_small_patch16_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6662598588461937,
+      "R2_CaCl2": 0.6763772703245892,
+      "R2_MgSO4": 0.23548846159033715,
+      "MAE_NaHCO3": 0.2883757104067818,
+      "MAE_CaCl2": 0.24225105786401974,
+      "MAE_MgSO4": 0.3744388239360169,
+      "R2_mean3": 0.5260418635870401,
+      "R2_el7": 0.48868805024453127,
+      "R2_CaMg": 0.4559328659574632,
+      "MAE_mean3": 0.3016885307356062
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_vit_small_patch16_224_s0",
+      "base_sess_vit_small_patch16_224_s1",
+      "base_sess_vit_small_patch16_224_s2",
+      "base_sess_vit_small_patch16_224_s3",
+      "base_sess_vit_small_patch16_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5569048896086689,
+      "R2_CaCl2": 0.5796375973795598,
+      "R2_MgSO4": 0.21484562300833865,
+      "MAE_NaHCO3": 0.3291179829032013,
+      "MAE_CaCl2": 0.2730865470476841,
+      "MAE_MgSO4": 0.37090906504737703,
+      "R2_mean3": 0.45046270333218913,
+      "R2_el7": 0.41297310246465635,
+      "R2_CaMg": 0.3972416101939492,
+      "MAE_mean3": 0.32437119833275413
+     }
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "DINOv2 ViT-S/14",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6100976394853508,
+      "R2_CaCl2": 0.5729260460076606,
+      "R2_MgSO4": 0.2804260041055032,
+      "MAE_NaHCO3": 0.3146460020767623,
+      "MAE_CaCl2": 0.27693000293679926,
+      "MAE_MgSO4": 0.35663479495499484,
+      "R2_mean3": 0.48781656319950495,
+      "R2_el7": 0.45900527057897755,
+      "R2_CaMg": 0.4266760250565819,
+      "MAE_mean3": 0.31607026665618543
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s3",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6056022435530346,
+      "R2_CaCl2": 0.5425199268630834,
+      "R2_MgSO4": 0.3043280076305563,
+      "MAE_NaHCO3": 0.3120764366890255,
+      "MAE_CaCl2": 0.28933917440866164,
+      "MAE_MgSO4": 0.348374015867318,
+      "R2_mean3": 0.4841500593488915,
+      "R2_el7": 0.4569956035384684,
+      "R2_CaMg": 0.4234239672468199,
+      "MAE_mean3": 0.3165965423216684
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "seen",
+    "label": "Swin-T",
+    "kind": "baseline",
+    "old": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6537538021623108,
+      "R2_CaCl2": 0.6253837387269316,
+      "R2_MgSO4": 0.3574685448171767,
+      "MAE_NaHCO3": 0.30032445840831645,
+      "MAE_CaCl2": 0.262732731031352,
+      "MAE_MgSO4": 0.33216866595964684,
+      "R2_mean3": 0.5455353619021397,
+      "R2_el7": 0.5186482068118995,
+      "R2_CaMg": 0.4914261417720541,
+      "MAE_mean3": 0.2984086184664384
+     }
+    },
+    "new": {
+     "n": 304,
+     "n_recipes": 62,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1",
+      "base_sess_swin_tiny_patch4_window7_224_s2",
+      "base_sess_swin_tiny_patch4_window7_224_s3",
+      "base_sess_swin_tiny_patch4_window7_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6441178687601832,
+      "R2_CaCl2": 0.6115422662720637,
+      "R2_MgSO4": 0.33061476669643264,
+      "MAE_NaHCO3": 0.2994521254869668,
+      "MAE_CaCl2": 0.2670468805063712,
+      "MAE_MgSO4": 0.33789499982407223,
+      "R2_mean3": 0.5287583005762266,
+      "R2_el7": 0.4975088818580442,
+      "R2_CaMg": 0.47107851648424826,
+      "MAE_mean3": 0.3014646686058034
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "Ours (single model)",
+    "kind": "ours",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_v10_s0",
+      "sess_v10_s1",
+      "sess_v10_s2",
+      "sess_v10_s3",
+      "sess_v10_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6298408993549263,
+      "R2_CaCl2": 0.7165472632880929,
+      "R2_MgSO4": 0.3652619191092115,
+      "MAE_NaHCO3": 0.2715136464834213,
+      "MAE_CaCl2": 0.18183981211980185,
+      "MAE_MgSO4": 0.3631020934581756,
+      "R2_mean3": 0.5705500272507436,
+      "R2_el7": 0.5171864506461186,
+      "R2_CaMg": 0.5409045911986523,
+      "MAE_mean3": 0.27215185068713293
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "main_session_s0",
+      "main_session_s1",
+      "main_session_s2",
+      "main_session_s3",
+      "main_session_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5257226309461678,
+      "R2_CaCl2": 0.65583125144335,
+      "R2_MgSO4": 0.44393790546492085,
+      "MAE_NaHCO3": 0.2897584623495738,
+      "MAE_CaCl2": 0.2026638173262278,
+      "MAE_MgSO4": 0.33958458455403645,
+      "R2_mean3": 0.5418305959514795,
+      "R2_el7": 0.4894632347478424,
+      "R2_CaMg": 0.5498845784541354,
+      "MAE_mean3": 0.27733562140994594
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "never",
+    "label": "No global bypass",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_noglobal_s0",
+      "sess_noglobal_s1",
+      "sess_noglobal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.6490646098366644,
+      "R2_CaCl2": 0.641517670972612,
+      "R2_MgSO4": 0.4998577464284614,
+      "MAE_NaHCO3": 0.2767321528991063,
+      "MAE_CaCl2": 0.20560306350390115,
+      "MAE_MgSO4": 0.31254890441894534,
+      "R2_mean3": 0.5968133424125792,
+      "R2_el7": 0.5582225965175854,
+      "R2_CaMg": 0.5706877087005368,
+      "MAE_mean3": 0.2649613736073176
+     }
+    },
+    "old_note": "第一次投稿没有这一项"
+   },
+   {
+    "subset": "never",
+    "label": "No global bypass, concept gradient cut",
+    "kind": "control",
+    "old": null,
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_noglobal_detach_s0",
+      "sess_noglobal_detach_s1",
+      "sess_noglobal_detach_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.701113612887131,
+      "R2_CaCl2": 0.7371981211549096,
+      "R2_MgSO4": 0.32153997653561633,
+      "MAE_NaHCO3": 0.24859727170732285,
+      "MAE_CaCl2": 0.18121800939242041,
+      "MAE_MgSO4": 0.39719707429409024,
+      "R2_mean3": 0.5866172368592188,
+      "R2_el7": 0.5479234083995635,
+      "R2_CaMg": 0.5293690488452629,
+      "MAE_mean3": 0.2756707851312779
+     }
+    },
+    "old_note": "第一次投稿没有这一项"
+   },
+   {
+    "subset": "never",
+    "label": "No crystal branch",
+    "kind": "control",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess10_nocrystal_s0",
+      "sess10_nocrystal_s1",
+      "sess10_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5865694997922052,
+      "R2_CaCl2": 0.7517570856009893,
+      "R2_MgSO4": 0.31944583293322604,
+      "MAE_NaHCO3": 0.28321180257532336,
+      "MAE_CaCl2": 0.16214112096362643,
+      "MAE_MgSO4": 0.37344660414589775,
+      "R2_mean3": 0.5525908061088068,
+      "R2_el7": 0.4842267627199033,
+      "R2_CaMg": 0.5356014592671077,
+      "MAE_mean3": 0.27293317589494914
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_nocrystal_s0",
+      "sess_nocrystal_s1",
+      "sess_nocrystal_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5678065747367177,
+      "R2_CaCl2": 0.7132829206298696,
+      "R2_MgSO4": 0.4277471702868219,
+      "MAE_NaHCO3": 0.2842832436826494,
+      "MAE_CaCl2": 0.1811481393708123,
+      "MAE_MgSO4": 0.3517143604490492,
+      "R2_mean3": 0.5696122218844697,
+      "R2_el7": 0.5193836016759571,
+      "R2_CaMg": 0.5705150454583457,
+      "MAE_mean3": 0.272381914500837
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "never",
+    "label": "No EDS-pretrained init",
+    "kind": "control",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess10_noinit_s0",
+      "sess10_noinit_s1",
+      "sess10_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.48297933125051146,
+      "R2_CaCl2": 0.6689431882520119,
+      "R2_MgSO4": 0.40350084080336196,
+      "MAE_NaHCO3": 0.33493144869804387,
+      "MAE_CaCl2": 0.1984324464533064,
+      "MAE_MgSO4": 0.35071083254284324,
+      "R2_mean3": 0.5184744534352951,
+      "R2_el7": 0.4548526420780919,
+      "R2_CaMg": 0.536222014527687,
+      "MAE_mean3": 0.29469157589806444
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_noinit_s0",
+      "sess_noinit_s1",
+      "sess_noinit_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.48996123581659184,
+      "R2_CaCl2": 0.7225882810785235,
+      "R2_MgSO4": 0.4315288920126243,
+      "MAE_NaHCO3": 0.3284909432464176,
+      "MAE_CaCl2": 0.17816274020406933,
+      "MAE_MgSO4": 0.3415011669529809,
+      "R2_mean3": 0.5480261363025799,
+      "R2_el7": 0.4771996547962371,
+      "R2_CaMg": 0.5770585865455738,
+      "MAE_mean3": 0.2827182834678226
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "Step losses off, no init",
+    "kind": "control",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess10_conconly_s0",
+      "sess10_conconly_s1",
+      "sess10_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.46056667878093727,
+      "R2_CaCl2": 0.739515805321077,
+      "R2_MgSO4": 0.5163461926609906,
+      "MAE_NaHCO3": 0.3317063326305813,
+      "MAE_CaCl2": 0.19233451790279812,
+      "MAE_MgSO4": 0.31242876721753016,
+      "R2_mean3": 0.5721428922543349,
+      "R2_el7": 0.5029056480791875,
+      "R2_CaMg": 0.6279309989910339,
+      "MAE_mean3": 0.2788232059169699
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_conconly_s0",
+      "sess_conconly_s1",
+      "sess_conconly_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4566002997617972,
+      "R2_CaCl2": 0.784290980508222,
+      "R2_MgSO4": 0.3819366341250842,
+      "MAE_NaHCO3": 0.32043491979440053,
+      "MAE_CaCl2": 0.16550082868999905,
+      "MAE_MgSO4": 0.3470032873418596,
+      "R2_mean3": 0.5409426381317011,
+      "R2_el7": 0.4622057821430395,
+      "R2_CaMg": 0.5831138073166531,
+      "MAE_mean3": 0.2776463452754197
+     }
+    },
+    "old_note": "该旧模型不用预训练初始化，不受预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "Step losses off, init kept",
+    "kind": "control",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess10_conconly_init_s0",
+      "sess10_conconly_init_s1",
+      "sess10_conconly_init_s2",
+      "sess10_conconly_init_s3",
+      "sess10_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.508530446075015,
+      "R2_CaCl2": 0.731764081451774,
+      "R2_MgSO4": 0.386940005080943,
+      "MAE_NaHCO3": 0.292572150349617,
+      "MAE_CaCl2": 0.1764996572335561,
+      "MAE_MgSO4": 0.3518672480583191,
+      "R2_mean3": 0.542411510869244,
+      "R2_el7": 0.4835625164055548,
+      "R2_CaMg": 0.5593520432663585,
+      "MAE_mean3": 0.27364635188049735
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_conconly_init_s0",
+      "sess_conconly_init_s1",
+      "sess_conconly_init_s2",
+      "sess_conconly_init_s3",
+      "sess_conconly_init_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5318663141390778,
+      "R2_CaCl2": 0.7051014972538587,
+      "R2_MgSO4": 0.4535493966262286,
+      "MAE_NaHCO3": 0.30187293867270154,
+      "MAE_CaCl2": 0.18454040551185608,
+      "MAE_MgSO4": 0.34059655932585403,
+      "R2_mean3": 0.5635057360063885,
+      "R2_el7": 0.5099002279866779,
+      "R2_CaMg": 0.5793254469400437,
+      "MAE_mean3": 0.27566996783680386
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "never",
+    "label": "No SEM branch",
+    "kind": "control",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess10_nosem_s0",
+      "sess10_nosem_s1",
+      "sess10_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5141111934142234,
+      "R2_CaCl2": 0.7058156959353713,
+      "R2_MgSO4": 0.4776537788102215,
+      "MAE_NaHCO3": 0.2915155251158608,
+      "MAE_CaCl2": 0.17830136736234029,
+      "MAE_MgSO4": 0.31769305990801916,
+      "R2_mean3": 0.5658602227199386,
+      "R2_el7": 0.5130560565464499,
+      "R2_CaMg": 0.5917347373727964,
+      "MAE_mean3": 0.26250331746207345
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "sess_nosem_s0",
+      "sess_nosem_s1",
+      "sess_nosem_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5058987010809769,
+      "R2_CaCl2": 0.5999139624025879,
+      "R2_MgSO4": 0.45124954010753066,
+      "MAE_NaHCO3": 0.31067354122797647,
+      "MAE_CaCl2": 0.22061578406227958,
+      "MAE_MgSO4": 0.3276258344120449,
+      "R2_mean3": 0.5190207345303651,
+      "R2_el7": 0.4722829683424971,
+      "R2_CaMg": 0.5255817512550592,
+      "MAE_mean3": 0.2863050532341003
+     }
+    },
+    "old_note": "旧按天结果受预训练重叠影响（初始化来自按配方划分的预训练）"
+   },
+   {
+    "subset": "never",
+    "label": "ResNet-50",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4942436077198224,
+      "R2_CaCl2": 0.5221791209619514,
+      "R2_MgSO4": 0.4569878941052137,
+      "MAE_NaHCO3": 0.3199675781859292,
+      "MAE_CaCl2": 0.24900095515780976,
+      "MAE_MgSO4": 0.3460548748572667,
+      "R2_mean3": 0.4911368742623292,
+      "R2_el7": 0.4341682387069347,
+      "R2_CaMg": 0.4895835075335826,
+      "MAE_mean3": 0.3050078027336686
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_resnet50_s0",
+      "base_sess_resnet50_s1",
+      "base_sess_resnet50_s2",
+      "base_sess_resnet50_s3",
+      "base_sess_resnet50_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4431912345219183,
+      "R2_CaCl2": 0.5912582462936353,
+      "R2_MgSO4": 0.469114376792947,
+      "MAE_NaHCO3": 0.33723030765851336,
+      "MAE_CaCl2": 0.2290562310218811,
+      "MAE_MgSO4": 0.3419239632288615,
+      "R2_mean3": 0.5011879525361669,
+      "R2_el7": 0.44394554284837817,
+      "R2_CaMg": 0.5301863115432912,
+      "MAE_mean3": 0.302736833969752
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "ResNet-101",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.3654044977742615,
+      "R2_CaCl2": 0.5600552697106546,
+      "R2_MgSO4": 0.4339378883319953,
+      "MAE_NaHCO3": 0.3446315344174703,
+      "MAE_CaCl2": 0.22521659096082053,
+      "MAE_MgSO4": 0.3434246425827344,
+      "R2_mean3": 0.4531325519389705,
+      "R2_el7": 0.39609015939222053,
+      "R2_CaMg": 0.49699657902132494,
+      "MAE_mean3": 0.3044242559870084
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_resnet101_s0",
+      "base_sess_resnet101_s1",
+      "base_sess_resnet101_s2",
+      "base_sess_resnet101_s3",
+      "base_sess_resnet101_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4411090376184479,
+      "R2_CaCl2": 0.6100495525471825,
+      "R2_MgSO4": 0.4459734972920371,
+      "MAE_NaHCO3": 0.3335790567000707,
+      "MAE_CaCl2": 0.21823346797625223,
+      "MAE_MgSO4": 0.34409182906150815,
+      "R2_mean3": 0.49904402915255586,
+      "R2_el7": 0.4393698816331496,
+      "R2_CaMg": 0.5280115249196099,
+      "MAE_mean3": 0.29863478457927706
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "DenseNet-121",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4031327938627713,
+      "R2_CaCl2": 0.6255176621608682,
+      "R2_MgSO4": 0.5038889861601207,
+      "MAE_NaHCO3": 0.33933309823274616,
+      "MAE_CaCl2": 0.2159953244527181,
+      "MAE_MgSO4": 0.31706940829753877,
+      "R2_mean3": 0.51084648072792,
+      "R2_el7": 0.45033714658506074,
+      "R2_CaMg": 0.5647033241604944,
+      "MAE_mean3": 0.2907992769943344
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_densenet121_s0",
+      "base_sess_densenet121_s1",
+      "base_sess_densenet121_s2",
+      "base_sess_densenet121_s3",
+      "base_sess_densenet121_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.3594201687857933,
+      "R2_CaCl2": 0.6295823030613831,
+      "R2_MgSO4": 0.4679081718707909,
+      "MAE_NaHCO3": 0.3594708110888799,
+      "MAE_CaCl2": 0.21384339626630147,
+      "MAE_MgSO4": 0.33655052705605826,
+      "R2_mean3": 0.48563688123932247,
+      "R2_el7": 0.41855998965464014,
+      "R2_CaMg": 0.548745237466087,
+      "MAE_mean3": 0.30328824480374655
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "RegNetY-3.2GF",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4225694466076504,
+      "R2_CaCl2": 0.6168436574136641,
+      "R2_MgSO4": 0.4581874835807882,
+      "MAE_NaHCO3": 0.331982771952947,
+      "MAE_CaCl2": 0.20883398751417798,
+      "MAE_MgSO4": 0.32580606947342555,
+      "R2_mean3": 0.4992001958673676,
+      "R2_el7": 0.42907623386725935,
+      "R2_CaMg": 0.5375155704972261,
+      "MAE_mean3": 0.2888742763135168
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_regnety_032_s0",
+      "base_sess_regnety_032_s1",
+      "base_sess_regnety_032_s2",
+      "base_sess_regnety_032_s3",
+      "base_sess_regnety_032_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.39551600599581227,
+      "R2_CaCl2": 0.6483511624834795,
+      "R2_MgSO4": 0.5380132133958038,
+      "MAE_NaHCO3": 0.3427010372479756,
+      "MAE_CaCl2": 0.2036225875218709,
+      "MAE_MgSO4": 0.29357218348979947,
+      "R2_mean3": 0.5272934606250318,
+      "R2_el7": 0.4634411726493135,
+      "R2_CaMg": 0.5931821879396416,
+      "MAE_mean3": 0.27996526941988203
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "EfficientNet-B4",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.47067791720637353,
+      "R2_CaCl2": 0.65939350444377,
+      "R2_MgSO4": 0.31490305113790096,
+      "MAE_NaHCO3": 0.3252651777863502,
+      "MAE_CaCl2": 0.2044947139422099,
+      "MAE_MgSO4": 0.3849135051170985,
+      "R2_mean3": 0.4816581575960148,
+      "R2_el7": 0.3972089268238724,
+      "R2_CaMg": 0.48714827779083547,
+      "MAE_mean3": 0.30489113228188625
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_efficientnet_b4_s0",
+      "base_sess_efficientnet_b4_s1",
+      "base_sess_efficientnet_b4_s2",
+      "base_sess_efficientnet_b4_s3",
+      "base_sess_efficientnet_b4_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5142599680871381,
+      "R2_CaCl2": 0.6173300948491492,
+      "R2_MgSO4": 0.3589176227563393,
+      "MAE_NaHCO3": 0.2957814903656642,
+      "MAE_CaCl2": 0.20956269542376202,
+      "MAE_MgSO4": 0.3568907826344172,
+      "R2_mean3": 0.49683589523087557,
+      "R2_el7": 0.422857164651,
+      "R2_CaMg": 0.48812385880274434,
+      "MAE_mean3": 0.2874116561412811
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "EfficientNetV2-S",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5132832706124278,
+      "R2_CaCl2": 0.7414800590308133,
+      "R2_MgSO4": 0.5308246841599834,
+      "MAE_NaHCO3": 0.31468338953124153,
+      "MAE_CaCl2": 0.17757942530843948,
+      "MAE_MgSO4": 0.3094854272736443,
+      "R2_mean3": 0.5951960046010748,
+      "R2_el7": 0.5290809831272423,
+      "R2_CaMg": 0.6361523715953984,
+      "MAE_mean3": 0.2672494140377751
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_tf_efficientnetv2_s_s0",
+      "base_sess_tf_efficientnetv2_s_s1",
+      "base_sess_tf_efficientnetv2_s_s2",
+      "base_sess_tf_efficientnetv2_s_s3",
+      "base_sess_tf_efficientnetv2_s_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.49587212428733735,
+      "R2_CaCl2": 0.7569211549526941,
+      "R2_MgSO4": 0.5206519612704371,
+      "MAE_NaHCO3": 0.31104801638921104,
+      "MAE_CaCl2": 0.1733675888379415,
+      "MAE_MgSO4": 0.31303061548868816,
+      "R2_mean3": 0.5911484135034895,
+      "R2_el7": 0.5223893909335345,
+      "R2_CaMg": 0.6387865581115657,
+      "MAE_mean3": 0.26581540690528016
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "ConvNeXt-T",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.43222858208523957,
+      "R2_CaCl2": 0.6753556790214518,
+      "R2_MgSO4": 0.5643870646250887,
+      "MAE_NaHCO3": 0.3410097062587738,
+      "MAE_CaCl2": 0.20223615951008267,
+      "MAE_MgSO4": 0.29397026664680903,
+      "R2_mean3": 0.5573237752439266,
+      "R2_el7": 0.5006056119554493,
+      "R2_CaMg": 0.6198713718232702,
+      "MAE_mean3": 0.2790720441385552
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_convnext_tiny_s0",
+      "base_sess_convnext_tiny_s1",
+      "base_sess_convnext_tiny_s2",
+      "base_sess_convnext_tiny_s3",
+      "base_sess_convnext_tiny_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.42075513141938625,
+      "R2_CaCl2": 0.6861414433566224,
+      "R2_MgSO4": 0.5638317938979182,
+      "MAE_NaHCO3": 0.3449738443295161,
+      "MAE_CaCl2": 0.1973608323733012,
+      "MAE_MgSO4": 0.2970043044090271,
+      "R2_mean3": 0.5569094562246424,
+      "R2_el7": 0.49814063210960613,
+      "R2_CaMg": 0.6249866186272703,
+      "MAE_mean3": 0.2797796603706148
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "ConvNeXt-S",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5500832031962478,
+      "R2_CaCl2": 0.6443057487945945,
+      "R2_MgSO4": 0.4834211288131233,
+      "MAE_NaHCO3": 0.30486190478006997,
+      "MAE_CaCl2": 0.20138546089331308,
+      "MAE_MgSO4": 0.318696305056413,
+      "R2_mean3": 0.5592700269346552,
+      "R2_el7": 0.5038057127525093,
+      "R2_CaMg": 0.5638634388038589,
+      "MAE_mean3": 0.2749812235765987
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_convnext_small_s0",
+      "base_sess_convnext_small_s1",
+      "base_sess_convnext_small_s2",
+      "base_sess_convnext_small_s3",
+      "base_sess_convnext_small_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.5246892862996437,
+      "R2_CaCl2": 0.6675740977389972,
+      "R2_MgSO4": 0.5210322405605075,
+      "MAE_NaHCO3": 0.310791744629542,
+      "MAE_CaCl2": 0.1998731400966644,
+      "MAE_MgSO4": 0.3115297573407491,
+      "R2_mean3": 0.5710985415330494,
+      "R2_el7": 0.5197499490684181,
+      "R2_CaMg": 0.5943031691497523,
+      "MAE_mean3": 0.27406488068898516
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "ViT-S/16",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch16_224_s0",
+      "base_sess_lr3e5_vit_small_patch16_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4719824202961367,
+      "R2_CaCl2": 0.7251454393427119,
+      "R2_MgSO4": 0.5225133429719717,
+      "MAE_NaHCO3": 0.3186716135342916,
+      "MAE_CaCl2": 0.17979467372099558,
+      "MAE_MgSO4": 0.2962101064125697,
+      "R2_mean3": 0.5732137342036068,
+      "R2_el7": 0.508660388254387,
+      "R2_CaMg": 0.6238293911573418,
+      "MAE_mean3": 0.2648921312226189
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_vit_small_patch16_224_s0",
+      "base_sess_vit_small_patch16_224_s1",
+      "base_sess_vit_small_patch16_224_s2",
+      "base_sess_vit_small_patch16_224_s3",
+      "base_sess_vit_small_patch16_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.30796214548720735,
+      "R2_CaCl2": 0.6750721725832373,
+      "R2_MgSO4": 0.49926450201120165,
+      "MAE_NaHCO3": 0.34354103064537045,
+      "MAE_CaCl2": 0.18958230805397033,
+      "MAE_MgSO4": 0.293160627802213,
+      "R2_mean3": 0.4940996066938821,
+      "R2_el7": 0.4237417886413487,
+      "R2_CaMg": 0.5871683372972194,
+      "MAE_mean3": 0.2754279888338513
+     }
+    },
+    "old_note": "旧基线：没有测试增强；学习率 3e-5（本次 2e-4）；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "DINOv2 ViT-S/14",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.3688182521493386,
+      "R2_CaCl2": 0.6484470816168103,
+      "R2_MgSO4": 0.532054808470392,
+      "MAE_NaHCO3": 0.345249827504158,
+      "MAE_CaCl2": 0.20266465266545614,
+      "MAE_MgSO4": 0.2958535000681877,
+      "R2_mean3": 0.5164400474121802,
+      "R2_el7": 0.45992181251409453,
+      "R2_CaMg": 0.5902509450436011,
+      "MAE_mean3": 0.28125599341260066
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s1",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s2",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s3",
+      "base_sess_lr3e5_vit_small_patch14_dinov2_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.3985876127996786,
+      "R2_CaCl2": 0.6665454554178072,
+      "R2_MgSO4": 0.5105849415749784,
+      "MAE_NaHCO3": 0.33498497939109806,
+      "MAE_CaCl2": 0.19329973753293356,
+      "MAE_MgSO4": 0.3044443914890289,
+      "R2_mean3": 0.525239336597488,
+      "R2_el7": 0.4605765060937169,
+      "R2_CaMg": 0.5885651984963927,
+      "MAE_mean3": 0.27757636947102016
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   },
+   {
+    "subset": "never",
+    "label": "Swin-T",
+    "kind": "baseline",
+    "old": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.4477789589827732,
+      "R2_CaCl2": 0.7172056532174262,
+      "R2_MgSO4": 0.5719491896060795,
+      "MAE_NaHCO3": 0.3271089092890421,
+      "MAE_CaCl2": 0.1925796236594518,
+      "MAE_MgSO4": 0.29159018983443574,
+      "R2_mean3": 0.5789779339354264,
+      "R2_el7": 0.531464351925414,
+      "R2_CaMg": 0.644577421411753,
+      "MAE_mean3": 0.2704262409276432
+     }
+    },
+    "new": {
+     "n": 75,
+     "n_recipes": 15,
+     "runs": [
+      "base_sess_swin_tiny_patch4_window7_224_s0",
+      "base_sess_swin_tiny_patch4_window7_224_s1",
+      "base_sess_swin_tiny_patch4_window7_224_s2",
+      "base_sess_swin_tiny_patch4_window7_224_s3",
+      "base_sess_swin_tiny_patch4_window7_224_s4"
+     ],
+     "mean": {
+      "R2_NaHCO3": 0.43731116809713894,
+      "R2_CaCl2": 0.6742517001919079,
+      "R2_MgSO4": 0.4999339582466343,
+      "MAE_NaHCO3": 0.3288573426008224,
+      "MAE_CaCl2": 0.19918859362602234,
+      "MAE_MgSO4": 0.3065014556248983,
+      "R2_mean3": 0.5371656088452271,
+      "R2_el7": 0.47933541603067764,
+      "R2_CaMg": 0.5870928292192711,
+      "MAE_mean3": 0.278182463950581
+     }
+    },
+    "old_note": "旧基线：没有测试增强；ImageNet 初始化，不受旧预训练重叠影响"
+   }
+  ]
+ },
+ "droplet_iou": {
+  "按配方划分": {
+   "old": {
+    "runs": [
+     "e2e_v10",
+     "e2e_v10_s1",
+     "e2e_v10_s2",
+     "e2e_v10_s3",
+     "e2e_v10_s4"
+    ],
+    "per_seed": [
+     0.8406844968855381,
+     0.8355059036850928,
+     0.8416636835068465,
+     0.8385080871462822,
+     0.8411000452876092
+    ],
+    "mean": 0.8394924433022737
+   },
+   "new": {
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ],
+    "per_seed": [
+     0.9856396415710449,
+     0.9853704426765443,
+     0.9844366026878356,
+     0.9854385145187378,
+     0.9855748358726502
+    ],
+    "mean": 0.9852920074653625
+   }
+  },
+  "按天留出": {
+   "old": {
+    "runs": [
+     "sess_v10_s0",
+     "sess_v10_s1",
+     "sess_v10_s2",
+     "sess_v10_s3",
+     "sess_v10_s4"
+    ],
+    "per_seed": [
+     0.8643692330626825,
+     0.866670289718224,
+     0.8625653673277918,
+     0.8661318969197748,
+     0.8593925968412123
+    ],
+    "mean": 0.8638258767739371
+   },
+   "new": {
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ],
+    "per_seed": [
+     0.9783450880906198,
+     0.9680422251960533,
+     0.9757008124781787,
+     0.9620696286570114,
+     0.9732575034403235
+    ],
+    "mean": 0.9714830515724373
+   }
+  }
+ },
+ "reference_crystals": {
+  "old": {
+   "directory": "/autodl-fs/data/completed/coffee-ring-water-chemistry/data/derived/e2e_targets",
+   "total": 90669,
+   "median_per_droplet": 114.0,
+   "droplets_without_instance": 3,
+   "drop_equals_drop_hull": false,
+   "definition": "components of salt > 0.5 inside drop_hull, >= 3 px at 448"
+  },
+  "new": {
+   "directory": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/droplet_mask/e2e_targets_v2",
+   "total": 136067,
+   "median_per_droplet": 166.0,
+   "droplets_without_instance": 0,
+   "drop_equals_drop_hull": true,
+   "definition": "components of salt > 0.5 inside drop_hull, >= 3 px at 448"
+  },
+  "prep_targets_z4_total": 136067
+ },
+ "swap": {
+  "old": {
+   "source": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/analysis/infer_summary.json",
+   "model": "第一次投稿单个模型（e2e_v10）",
+   "metric": "按配方划分逐折平均的分盐 R2",
+   "conditions": {
+    "conc": {
+     "label": "预测元素图（原预测）",
+     "R2": {
+      "NaHCO3": 0.9015765190124512,
+      "CaCl2": 0.6788895726203918,
+      "MgSO4": 0.5867435336112976
+     },
+     "minus_original": {
+      "NaHCO3": 0.0,
+      "CaCl2": 0.0,
+      "MgSO4": 0.0
+     }
+    },
+    "conc_swap_maps": {
+     "label": "换成另一滴的预测图",
+     "R2": {
+      "NaHCO3": 0.8816050291061401,
+      "CaCl2": 0.5654681921005249,
+      "MgSO4": 0.49422794580459595
+     },
+     "minus_original": {
+      "NaHCO3": -0.019971489906311035,
+      "CaCl2": -0.11342138051986694,
+      "MgSO4": -0.09251558780670166
+     }
+    },
+    "conc_true_MgS": {
+     "label": "只把 Mg、S 换成真实 EDS 图",
+     "R2": {
+      "NaHCO3": 0.8636959195137024,
+      "CaCl2": 0.6263983845710754,
+      "MgSO4": 0.3125026822090149
+     },
+     "minus_original": {
+      "NaHCO3": -0.03788059949874878,
+      "CaCl2": -0.052491188049316406,
+      "MgSO4": -0.2742408514022827
+     }
+    },
+    "conc_true_maps": {
+     "label": "七张都换成真实 EDS 图",
+     "R2": {
+      "NaHCO3": 0.8235994577407837,
+      "CaCl2": 0.5791736245155334,
+      "MgSO4": 0.22771385312080383
+     },
+     "minus_original": {
+      "NaHCO3": -0.07797706127166748,
+      "CaCl2": -0.0997159481048584,
+      "MgSO4": -0.3590296804904938
+     }
+    }
+   }
+  },
+  "old_pairs": {
+   "n": 625,
+   "same_recipe": 445,
+   "same_NaHCO3": 585,
+   "same_table": 585,
+   "self_donor": 0,
+   "note": "原换图实验按旧代码批内 roll(1,0) 配对；同配方供体与受体浓度完全相同"
+  },
+  "new": {
+   "source": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/interventions.json",
+   "rows": [
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "R5",
+     "donor_table": "all",
+     "n_pairs": 3125,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.09026766160245278,
+        "ci95": [
+         0.07356607353503118,
+         0.1054890207350094
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.15427461942698845,
+        "ci95": [
+         0.14164800337784045,
+         0.16767012028420056
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.13348792244905483,
+        "ci95": [
+         0.11016049605142587,
+         0.15961677082356598
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.9179781344090214,
+        "ci95": [
+         0.8729442677187333,
+         0.9597942553914329
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.14544103008800904,
+        "ci95": [
+         0.11921083655302905,
+         0.17275220362168106
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.12691070144241257,
+        "ci95": [
+         0.10058163894076787,
+         0.15521795224731214
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.2524043591165427,
+        "ci95": [
+         0.2315683475241032,
+         0.2760419584151984
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.2717041148304711,
+        "ci95": [
+         0.23504314770838108,
+         0.3105656268929018
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7822473185501918,
+        "ci95": [
+         0.7245158541671363,
+         0.8445591759355378
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.3472754196169434,
+        "ci95": [
+         0.31131578566553997,
+         0.386711275342954
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.24930871654017447,
+        "ci95": [
+         0.20311939496541795,
+         0.295962257305127
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.38780195311026233,
+        "ci95": [
+         0.3420556149445712,
+         0.432980736181766
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.3742562960264788,
+        "ci95": [
+         0.305632557294363,
+         0.44393150278861987
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.5793276771476223,
+        "ci95": [
+         0.4980170205310976,
+         0.661259830557195
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.6469023689949256,
+        "ci95": [
+         0.5526570972963779,
+         0.7377471779025583
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "R5",
+     "donor_table": "same",
+     "n_pairs": 518,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.04313066574182016,
+        "ci95": [
+         0.026043973887283158,
+         0.061961705567069335
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.10907991638424881,
+        "ci95": [
+         0.0887087946397386,
+         0.12962757088951765
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": null,
+       "rho": null
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.11362047194817612,
+        "ci95": [
+         0.07059793264549243,
+         0.1568432167313744
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.23100954716843394,
+        "ci95": [
+         0.19702187616292005,
+         0.2678982036413708
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.26773812219586096,
+        "ci95": [
+         0.2183340332853927,
+         0.3148696208831305
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7583344831803989,
+        "ci95": [
+         0.6580590730376646,
+         0.8600002137013908
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.3531708623621612,
+        "ci95": [
+         0.30701030237214466,
+         0.40079316197386816
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.21857036813099934,
+        "ci95": [
+         0.15236533602271576,
+         0.2921573846038458
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.35270718065169737,
+        "ci95": [
+         0.290387234784257,
+         0.4180928679647456
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.3358863854870746,
+        "ci95": [
+         0.21939861342890787,
+         0.45005752126664345
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.5377675328050556,
+        "ci95": [
+         0.42243556657277376,
+         0.6567051757974658
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.6254933693906876,
+        "ci95": [
+         0.47211596809332346,
+         0.7659586992516335
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "R5",
+     "donor_table": "other",
+     "n_pairs": 2607,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.09952426868355171,
+        "ci95": [
+         0.0807752867193711,
+         0.11767472505321089
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.16306890202942106,
+        "ci95": [
+         0.14878614784017713,
+         0.17794416305360988
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.13348792244905483,
+        "ci95": [
+         0.11016049605142587,
+         0.15961677082356596
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.9179781344090214,
+        "ci95": [
+         0.8729442677187332,
+         0.9597942553914329
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.14544103008800904,
+        "ci95": [
+         0.11921083655302905,
+         0.17275220362168103
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.12948957037306463,
+        "ci95": [
+         0.10118297679671107,
+         0.16045706547936475
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.25650975315204433,
+        "ci95": [
+         0.2326582698938516,
+         0.28148941443214104
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.27261103098619094,
+        "ci95": [
+         0.2301277723497158,
+         0.31807385368982194
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.787715542705898,
+        "ci95": [
+         0.7234516031880167,
+         0.8503905958363525
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.3459983933502584,
+        "ci95": [
+         0.30324289089713397,
+         0.3939903991314771
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.25504526437411246,
+        "ci95": [
+         0.20406009651686477,
+         0.30576009570198626
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.394499977539917,
+        "ci95": [
+         0.34673753183841943,
+         0.4412900313834759
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.3817806086965106,
+        "ci95": [
+         0.3116978958996846,
+         0.4530940478183561
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.587477592439292,
+        "ci95": [
+         0.5051283100435743,
+         0.6716489604619738
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.6507449389371666,
+        "ci95": [
+         0.5551798017164936,
+         0.7431904920547273
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "ST4",
+     "donor_table": "all",
+     "n_pairs": 2500,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.0356053737689156,
+        "ci95": [
+         0.022362476748960997,
+         0.05032025237403122
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.10620098328836315,
+        "ci95": [
+         0.08914365349600434,
+         0.12408265146032352
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": null,
+       "rho": null
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.1135955027893575,
+        "ci95": [
+         0.07816305116270819,
+         0.14968033765759167
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.22459707264283232,
+        "ci95": [
+         0.1946043786263062,
+         0.25569806249390115
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.2610075890595818,
+        "ci95": [
+         0.21549701504752775,
+         0.30457574296418694
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7577510988017918,
+        "ci95": [
+         0.6761632474840493,
+         0.848327796480802
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.3444230173901193,
+        "ci95": [
+         0.2957369149969173,
+         0.3913315253583347
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.21718271798364025,
+        "ci95": [
+         0.15589750127499766,
+         0.28657049722108535
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.35787837740859507,
+        "ci95": [
+         0.3014224302990122,
+         0.4175050499299659
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.3508853748179888,
+        "ci95": [
+         0.2486750877948129,
+         0.4521421772610072
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.5585169134583817,
+        "ci95": [
+         0.4566094087937185,
+         0.6618722115482247
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.6290561646644782,
+        "ci95": [
+         0.49642359497115,
+         0.7437651609672203
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "SR",
+     "donor_table": "all",
+     "n_pairs": 2500,
+     "runs": [
+      "main_recipe_s0",
+      "main_recipe_s1",
+      "main_recipe_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.007387303936180967,
+        "ci95": [
+         0.0036188536410991993,
+         0.011058830946504745
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.04685066591548915,
+        "ci95": [
+         0.04296525075976981,
+         0.050685997173687714
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.0063329614681249926,
+        "ci95": [
+         -0.0017631793209268694,
+         0.013444901952620918
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.08164913441736113,
+        "ci95": [
+         0.07537472849783337,
+         0.08879146571229225
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.00908971595295343,
+        "ci95": [
+         -0.001003857018235263,
+         0.017750121538435287
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.11836025890691179,
+        "ci95": [
+         0.10852385548920156,
+         0.1295493446219803
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M_unaligned",
+     "set": "R5",
+     "donor_table": "all",
+     "n_pairs": 3125,
+     "runs": [
+      "main_recipe_s0"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.09150290858869196,
+        "ci95": [
+         0.06994058120646321,
+         0.11383551345707917
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.15545528092443364,
+        "ci95": [
+         0.13706870636047275,
+         0.17488486849890755
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.1618672952516434,
+        "ci95": [
+         0.13703235692657395,
+         0.19206786559544556
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.9333016578901282,
+        "ci95": [
+         0.8953974325729189,
+         0.9714169738551977
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.17343513094958954,
+        "ci95": [
+         0.146376861146399,
+         0.20727809133668063
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.1416071189347439,
+        "ci95": [
+         0.10862231988437025,
+         0.17343316181005286
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.27529897663400626,
+        "ci95": [
+         0.25108547362026823,
+         0.3022483248320909
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.31882435132344467,
+        "ci95": [
+         0.2831612144213672,
+         0.35498637446465553
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7864375637465735,
+        "ci95": [
+         0.7302756050069875,
+         0.8483817105396881
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.4054032589752854,
+        "ci95": [
+         0.3706813986848168,
+         0.43837152508425453
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.2106104869759433,
+        "ci95": [
+         0.16558631435273966,
+         0.256240729791603
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.3435863416622494,
+        "ci95": [
+         0.30253537404064806,
+         0.3876875121329996
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.34693068864246585,
+        "ci95": [
+         0.2830111141699876,
+         0.4112174445220314
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.6033130642393633,
+        "ci95": [
+         0.5182987058839756,
+         0.6845123344944697
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.5750425595041014,
+        "ci95": [
+         0.5032018856044999,
+         0.650346616956099
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M_unaligned",
+     "set": "R5",
+     "donor_table": "same",
+     "n_pairs": 518,
+     "runs": [
+      "main_recipe_s0"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.02447453371009098,
+        "ci95": [
+         0.00915971674480989,
+         0.04240639749598677
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.08861779673322324,
+        "ci95": [
+         0.0724026582033573,
+         0.10476947491028167
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": null,
+       "rho": null
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.12396836894268226,
+        "ci95": [
+         0.07198242506477617,
+         0.17395453130664493
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.26868430711862634,
+        "ci95": [
+         0.22851896084001674,
+         0.31681050250616377
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.30563572069388084,
+        "ci95": [
+         0.2512180926905383,
+         0.3583752491793079
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7656552446068955,
+        "ci95": [
+         0.6640242479345666,
+         0.8658480962368963
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.39918190706157974,
+        "ci95": [
+         0.345983318630712,
+         0.45367299996517885
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.17008853610630909,
+        "ci95": [
+         0.11079696569164482,
+         0.2393382554538897
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.29714778923317453,
+        "ci95": [
+         0.24681288753554323,
+         0.3580651408726748
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.30273508850009523,
+        "ci95": [
+         0.20068801039284948,
+         0.39612929819062503
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.5597496925071211,
+        "ci95": [
+         0.429138080159608,
+         0.6852903281495817
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.5408401157741481,
+        "ci95": [
+         0.4336250438473727,
+         0.6423899366977891
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M_unaligned",
+     "set": "R5",
+     "donor_table": "other",
+     "n_pairs": 2607,
+     "runs": [
+      "main_recipe_s0"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.10501455641023064,
+        "ci95": [
+         0.08017375417303148,
+         0.13092098031717195
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.16880133950591217,
+        "ci95": [
+         0.14746185697259612,
+         0.19153313984530487
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.1618672952516434,
+        "ci95": [
+         0.13703235692657392,
+         0.19206786559544556
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.9333016578901282,
+        "ci95": [
+         0.8953974325729189,
+         0.9714169738551977
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.17343513094958954,
+        "ci95": [
+         0.14637686114639903,
+         0.20727809133668068
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.145018983062938,
+        "ci95": [
+         0.11012197618243176,
+         0.1792534029241423
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.27641909383972496,
+        "ci95": [
+         0.25037364507543564,
+         0.3044109445395942
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.3218402374563111,
+        "ci95": [
+         0.2808952892343867,
+         0.36393275523075064
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.7911899227944992,
+        "ci95": [
+         0.7252381579555128,
+         0.8513651801474523
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.40678000083666976,
+        "ci95": [
+         0.36826096586031454,
+         0.4436390063503639
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.21847285156705287,
+        "ci95": [
+         0.16994804648323586,
+         0.2677543171275895
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.3526313382446153,
+        "ci95": [
+         0.30794657246407614,
+         0.3984671926752823
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.35559741497661734,
+        "ci95": [
+         0.28970915266394737,
+         0.41828014136727165
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.6118558110236575,
+        "ci95": [
+         0.524954993985686,
+         0.696973621668851
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.5811784550704677,
+        "ci95": [
+         0.5034969105353054,
+         0.6608288102826321
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_session",
+     "condition": "X_M",
+     "set": "R5",
+     "donor_table": "all",
+     "n_pairs": 1895,
+     "runs": [
+      "main_session_s0",
+      "main_session_s1",
+      "main_session_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.0242137505108376,
+        "ci95": [
+         0.006910702431807144,
+         0.039748242874001735
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.11794250001745592,
+        "ci95": [
+         0.10098321852709186,
+         0.1344137958734454
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.11868395790426017,
+        "ci95": [
+         0.09769431773595584,
+         0.1422450001336409
+        ],
+        "n_nonfinite": 2
+       },
+       "tau_full": {
+        "value": 1.1188492966474781,
+        "ci95": [
+         1.0896290282496484,
+         1.14288878028106
+        ],
+        "n_nonfinite": 2
+       },
+       "rho": {
+        "value": 0.106280976208962,
+        "ci95": [
+         0.08793717619165942,
+         0.12837448057856826
+        ],
+        "n_nonfinite": 2
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": 0.09423697792770258,
+        "ci95": [
+         0.06480712328707101,
+         0.12243333256157496
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.2011004265739523,
+        "ci95": [
+         0.18170026423056218,
+         0.22269799041704882
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.23113449522793936,
+        "ci95": [
+         0.18602740227832862,
+         0.2825289927260625
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.6927924831263524,
+        "ci95": [
+         0.5907949314884476,
+         0.7898669533299084
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.33368579207314886,
+        "ci95": [
+         0.2835963878775449,
+         0.3888856119667647
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.15453059981447304,
+        "ci95": [
+         0.09886622117869133,
+         0.20556304280991708
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.361747341241444,
+        "ci95": [
+         0.3095310584006453,
+         0.41479255666862636
+        ],
+        "n_nonfinite": 0
+       },
+       "tau": {
+        "value": 0.36532693386844367,
+        "ci95": [
+         0.2569687069936535,
+         0.4621314031847455
+        ],
+        "n_nonfinite": 0
+       },
+       "tau_full": {
+        "value": 0.5688038062448396,
+        "ci95": [
+         0.4470316092579648,
+         0.6877944070913088
+        ],
+        "n_nonfinite": 0
+       },
+       "rho": {
+        "value": 0.6429532057609171,
+        "ci95": [
+         0.49412284916177523,
+         0.80475387233828
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    },
+    {
+     "group": "main_session",
+     "condition": "X_M",
+     "set": "SR",
+     "donor_table": "all",
+     "n_pairs": 1506,
+     "runs": [
+      "main_session_s0",
+      "main_session_s1",
+      "main_session_s2"
+     ],
+     "salts": {
+      "NaHCO3": {
+       "dMAE": {
+        "value": 0.012990740764061927,
+        "ci95": [
+         0.007811669992923782,
+         0.017850975277459394
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.04468217128548232,
+        "ci95": [
+         0.04038164060707032,
+         0.04950583335061404
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "CaCl2": {
+       "dMAE": {
+        "value": -0.0014555284292702894,
+        "ci95": [
+         -0.009702614450908892,
+         0.007523485759004359
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.07862536394082266,
+        "ci95": [
+         0.07258639542652602,
+         0.08481748667702414
+        ],
+        "n_nonfinite": 0
+       }
+      },
+      "MgSO4": {
+       "dMAE": {
+        "value": 0.007662956453993488,
+        "ci95": [
+         -0.004447424381300062,
+         0.02057331926863967
+        ],
+        "n_nonfinite": 0
+       },
+       "abs_change": {
+        "value": 0.12718772088884847,
+        "ci95": [
+         0.11336593778029781,
+         0.14262430117798974
+        ],
+        "n_nonfinite": 0
+       }
+      }
+     }
+    }
+   ],
+   "nahco3": [
+    {
+     "group": "main_recipe",
+     "condition": "X_M",
+     "set": "R5",
+     "n_pairs": 2607,
+     "tau": {
+      "value": 0.13348792244905483,
+      "ci95": [
+       0.11016049605142587,
+       0.15961677082356596
+      ],
+      "n_nonfinite": 0
+     },
+     "rho": {
+      "value": 0.14544103008800904,
+      "ci95": [
+       0.11921083655302905,
+       0.17275220362168103
+      ],
+      "n_nonfinite": 0
+     }
+    },
+    {
+     "group": "main_recipe",
+     "condition": "X_M_unaligned",
+     "set": "R5",
+     "n_pairs": 2607,
+     "tau": {
+      "value": 0.1618672952516434,
+      "ci95": [
+       0.13703235692657392,
+       0.19206786559544556
+      ],
+      "n_nonfinite": 0
+     },
+     "rho": {
+      "value": 0.17343513094958954,
+      "ci95": [
+       0.14637686114639903,
+       0.20727809133668068
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   ]
+  }
+ },
+ "missing": [],
+ "provisional": []
+}

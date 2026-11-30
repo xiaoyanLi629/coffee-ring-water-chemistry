@@ -1,0 +1,67 @@
+{
+ "ZoomRecSmall": {
+  "value": 0.14505374077976818,
+  "tex": "15\\%",
+  "definition": "seed recall of hot spots of 3-4 px; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomRecMid": {
+  "value": 0.6072061544454183,
+  "tex": "61\\%",
+  "definition": "seed recall of hot spots of 10-19 px; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomRecLarge": {
+  "value": 0.9336237517592655,
+  "tex": "93\\%",
+  "definition": "seed recall of hot spots of 20-49 px (>= 50 px: 99.6 %); all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomRecallBig": {
+  "value": 0.7995858483500022,
+  "tex": "80\\%",
+  "definition": "seed recall of hot spots of at least 10 px; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomRecallAll": {
+  "value": 0.40460949385229333,
+  "tex": "40\\%",
+  "definition": "seed recall of all hot spots, pooled (the step table gives the droplet average, SeedR); all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomNspots": {
+  "value": 136067,
+  "tex": "136{,}067",
+  "definition": "number of reference hot spots (z=4, >= 3 px) in the 625 droplets"
+ },
+ "ZoomHitPx": {
+  "value": 16.0,
+  "tex": "16",
+  "definition": "median area (px, 448 grid) of the hot spots hit by a seed; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomMissPx": {
+  "value": 4.0,
+  "tex": "4",
+  "definition": "median area of the hot spots without a seed; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomMissSmall": {
+  "value": 0.6408378902151507,
+  "tex": "64\\%",
+  "definition": "share of the missed hot spots with at most 5 px; all 625 test droplets, main_recipe_s0-4, reference hot spots at z=4 with >= 3 px (448 grid), pooled over instances and seeds"
+ },
+ "ZoomNex": {
+  "value": 15,
+  "tex": "15",
+  "definition": "example droplets from which panels a, b, c, e of fig_zoom are picked (good, typical, poor round droplet of each fold)"
+ },
+ "ZoomGypS": {
+  "value": 2.8427417278289795,
+  "tex": "2.8",
+  "definition": "droplet T1_S5_1_rep, window of panel a: mean exported EDS S grey level on predicted-gypsum pixels over its mean on the in-droplet pixels of the window (single image)"
+ },
+ "ZoomHalCl": {
+  "value": 2.4608287811279297,
+  "tex": "2.5",
+  "definition": "droplet T4_S12_1_rep, window of panel b: same ratio for EDS Cl on predicted-halite pixels (single image)"
+ },
+ "ZoomAttRim": {
+  "value": 0.9944174885749817,
+  "tex": "99\\%",
+  "definition": "droplet T3_S14_5_rep: share of attention on grown regions with at least one pixel at r > 0.8"
+ }
+}

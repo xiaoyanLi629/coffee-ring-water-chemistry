@@ -1,0 +1,19 @@
+{
+ "macros": {
+  "NRound": {
+   "value": 135,
+   "tex": "135",
+   "source": {
+    "definition": "droplets of the 625 with circularity >= 0.85 and aspect >= 0.92 of the training droplet mask (definition of scripts/droplet_shape.py, revision masks)",
+    "section": "shape",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/droplet_mask/e2e_targets_v2"
+    ]
+   }
+  }
+ },
+ "data": {},
+ "warnings": [],
+ "signature": "28cf5b192359fbc932bdad1e7a215093f5418180d56a678b1cceedb4042ff657",
+ "created": "2026-11-30T00:18:48+08:00"
+}

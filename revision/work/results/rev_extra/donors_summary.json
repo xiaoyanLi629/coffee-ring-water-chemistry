@@ -1,0 +1,250 @@
+{
+ "part": "test",
+ "seed": [
+  20261129,
+  "c = 0 recipe / 1 session",
+  "fold"
+ ],
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "script_sha256": "1537f979dcc2760caa7d9b9e58511ba53f72bd63b04afb374b7da7e86530d9cc",
+ "metadata": "/autodl-fs/data/completed/CoffeeRing_Crystallization_Dataset/metadata/samples.csv",
+ "metadata_sha256": "9f5e7a29d16a38f5ce999dd1382ceab1a9d4c595acddef4ebf8342a0f70c765c",
+ "splits": {
+  "recipe": {
+   "split": "data/splits/cv5_seed2026.json",
+   "split_sha256": "a73d37cf2bd2d20e8e77f7f60da76ff9017130336eaf294ee91f3283e4d61449",
+   "file": "donors_recipe.csv",
+   "sha256": "5df17e0f4628a1dab5e8cc417e63be434dcb0d0c4f9b34edbc0704fc3b7e1a30",
+   "n_pairs": 11250,
+   "ids_filter": false,
+   "folds": [
+    {
+     "fold": 0,
+     "pairs": {
+      "R10": 1250,
+      "ST4": 500,
+      "SR": 500
+     },
+     "n_recipients": 125,
+     "n_recipes": 25,
+     "tables": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 1,
+     "pairs": {
+      "R10": 1250,
+      "ST4": 500,
+      "SR": 500
+     },
+     "n_recipients": 125,
+     "n_recipes": 25,
+     "tables": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 2,
+     "pairs": {
+      "R10": 1250,
+      "ST4": 500,
+      "SR": 500
+     },
+     "n_recipients": 125,
+     "n_recipes": 25,
+     "tables": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 3,
+     "pairs": {
+      "R10": 1250,
+      "ST4": 500,
+      "SR": 500
+     },
+     "n_recipients": 125,
+     "n_recipes": 25,
+     "tables": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 4,
+     "pairs": {
+      "R10": 1250,
+      "ST4": 500,
+      "SR": 500
+     },
+     "n_recipients": 125,
+     "n_recipes": 25,
+     "tables": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    }
+   ],
+   "share": {
+    "R10_same_table": 0.16384,
+    "R10_same_NaHCO3": 0.16384,
+    "R10_same_day": 0.08432,
+    "R10_same_detector": 0.48368,
+    "ST4_same_table": 1.0,
+    "ST4_same_NaHCO3": 1.0,
+    "ST4_same_day": 0.4436,
+    "ST4_same_detector": 0.864,
+    "SR_same_table": 1.0,
+    "SR_same_NaHCO3": 1.0,
+    "SR_same_day": 0.9872,
+    "SR_same_detector": 1.0
+   }
+  },
+  "session": {
+   "split": "data/splits/session5.json",
+   "split_sha256": "b6120b35799db3dc961ab812ea6f2d7322aade785d8f0880e47bf0bfa9efbf76",
+   "file": "donors_session.csv",
+   "sha256": "9b1dd1d72c451c676612d62bb2c6743ed2bcdbcd54522e66c5e2e7854c48ca0f",
+   "n_pairs": 5296,
+   "ids_filter": false,
+   "folds": [
+    {
+     "fold": 0,
+     "pairs": {
+      "R10": 860,
+      "ST4": 0,
+      "SR": 340
+     },
+     "n_recipients": 86,
+     "n_recipes": 18,
+     "tables": [
+      "T1"
+     ],
+     "sr_recipients_skipped": 1,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 1,
+     "pairs": {
+      "R10": 730,
+      "ST4": 0,
+      "SR": 286
+     },
+     "n_recipients": 73,
+     "n_recipes": 15,
+     "tables": [
+      "T2",
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 2,
+     "pairs": {
+      "R10": 700,
+      "ST4": 0,
+      "SR": 280
+     },
+     "n_recipients": 70,
+     "n_recipes": 14,
+     "tables": [
+      "T5"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 3,
+     "pairs": {
+      "R10": 650,
+      "ST4": 0,
+      "SR": 260
+     },
+     "n_recipients": 65,
+     "n_recipes": 13,
+     "tables": [
+      "T4"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    },
+    {
+     "fold": 4,
+     "pairs": {
+      "R10": 850,
+      "ST4": 0,
+      "SR": 340
+     },
+     "n_recipients": 85,
+     "n_recipes": 17,
+     "tables": [
+      "T3"
+     ],
+     "sr_recipients_skipped": 0,
+     "st4_recipients_with_fewer_than_4": 0,
+     "r10_recipients_with_fewer_than_10": 0
+    }
+   ],
+   "share": {
+    "R10_same_table": 0.9100263852242744,
+    "R10_same_NaHCO3": 0.9100263852242744,
+    "R10_same_day": 0.8712401055408971,
+    "R10_same_detector": 0.9100263852242744,
+    "ST4_same_table": null,
+    "ST4_same_NaHCO3": null,
+    "ST4_same_day": null,
+    "ST4_same_detector": null,
+    "SR_same_table": 1.0,
+    "SR_same_NaHCO3": 1.0,
+    "SR_same_day": 0.9920318725099602,
+    "SR_same_detector": 1.0
+   }
+  }
+ },
+ "original_swap_pairs_sha256": "59faec7f37f8f719615176072f0c12490c62f8ee1ab98b3afd98d7e69dc4a852"
+}

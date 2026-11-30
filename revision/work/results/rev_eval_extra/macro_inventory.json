@@ -1,0 +1,2761 @@
+[
+ {
+  "macro": "pend",
+  "file": "numbers.tex",
+  "old": "\\textcolor{red}{[#1]}",
+  "status": "format",
+  "note": "layout macro, not a number; written unchanged into numbers_rev.tex and already defined in main.tex"
+ },
+ {
+  "macro": "RensAll",
+  "file": "numbers.tex",
+  "old": "0.748",
+  "status": "new",
+  "new": "0.780",
+  "source": "7-element mean R2, 7-run ensemble (mean prediction), fold mean",
+  "section": "recipe"
+ },
+ {
+  "macro": "RensNa",
+  "file": "numbers.tex",
+  "old": "0.93",
+  "status": "new",
+  "new": "0.94",
+  "source": "R2 of NaHCO3, 7-run ensemble (mean prediction), fold mean",
+  "section": "recipe"
+ },
+ {
+  "macro": "RensCa",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.74",
+  "source": "R2 of CaCl2, 7-run ensemble (mean prediction), fold mean",
+  "section": "recipe"
+ },
+ {
+  "macro": "RensMg",
+  "file": "numbers.tex",
+  "old": "0.62",
+  "status": "new",
+  "new": "0.69",
+  "source": "R2 of MgSO4, 7-run ensemble (mean prediction), fold mean",
+  "section": "recipe"
+ },
+ {
+  "macro": "RensO",
+  "file": "numbers.tex",
+  "old": "0.69",
+  "status": "new",
+  "new": "0.74",
+  "source": "R2 of the element O, 7-run ensemble (mean prediction), fold mean",
+  "section": "recipe"
+ },
+ {
+  "macro": "RfoldA",
+  "file": "numbers.tex",
+  "old": "0.741",
+  "status": "new",
+  "new": "0.786",
+  "source": "7-element mean R2 of the 7-run ensemble on fold 0",
+  "section": "recipe"
+ },
+ {
+  "macro": "RfoldB",
+  "file": "numbers.tex",
+  "old": "0.722",
+  "status": "new",
+  "new": "0.739",
+  "source": "7-element mean R2 of the 7-run ensemble on fold 1",
+  "section": "recipe"
+ },
+ {
+  "macro": "RfoldC",
+  "file": "numbers.tex",
+  "old": "0.690",
+  "status": "new",
+  "new": "0.754",
+  "source": "7-element mean R2 of the 7-run ensemble on fold 2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RfoldD",
+  "file": "numbers.tex",
+  "old": "0.830",
+  "status": "new",
+  "new": "0.855",
+  "source": "7-element mean R2 of the 7-run ensemble on fold 3",
+  "section": "recipe"
+ },
+ {
+  "macro": "RfoldE",
+  "file": "numbers.tex",
+  "old": "0.755",
+  "status": "new",
+  "new": "0.767",
+  "source": "7-element mean R2 of the 7-run ensemble on fold 4",
+  "section": "recipe"
+ },
+ {
+  "macro": "RensRecipe",
+  "file": "numbers.tex",
+  "old": "0.79",
+  "status": "new",
+  "new": "0.82",
+  "source": "7-element mean R2 at recipe level (predictions of the replicate droplets of a recipe averaged), 7-run ensemble",
+  "section": "recipe"
+ },
+ {
+  "macro": "RrecipeOne",
+  "file": "numbers.tex",
+  "old": "0.747",
+  "status": "new",
+  "new": "0.779",
+  "source": "7-element mean recipe-level R2 with 1 random droplets per recipe (20 repetitions, seed 0), 7-run ensemble",
+  "section": "recipe"
+ },
+ {
+  "macro": "RrecipeTwo",
+  "file": "numbers.tex",
+  "old": "0.776",
+  "status": "new",
+  "new": "0.802",
+  "source": "7-element mean recipe-level R2 with 2 random droplets per recipe (20 repetitions, seed 0), 7-run ensemble",
+  "section": "recipe"
+ },
+ {
+  "macro": "RrecipeThree",
+  "file": "numbers.tex",
+  "old": "0.782",
+  "status": "new",
+  "new": "0.810",
+  "source": "7-element mean recipe-level R2 with 3 random droplets per recipe (20 repetitions, seed 0), 7-run ensemble",
+  "section": "recipe"
+ },
+ {
+  "macro": "RrecipeFive",
+  "file": "numbers.tex",
+  "old": "0.789",
+  "status": "new",
+  "new": "0.816",
+  "source": "7-element mean recipe-level R2 with 5 random droplets per recipe (20 repetitions, seed 0), 7-run ensemble",
+  "section": "recipe"
+ },
+ {
+  "macro": "HardAcc",
+  "file": "numbers.tex",
+  "old": "80\\%",
+  "status": "new",
+  "new": "81\\%",
+  "source": "hardness-class accuracy of the 7-run ensemble (USGS classes, definition A7)",
+  "section": "recipe"
+ },
+ {
+  "macro": "HardWithinOne",
+  "file": "numbers.tex",
+  "old": "100\\%",
+  "status": "new",
+  "new": "100\\%",
+  "source": "7-run ensemble: share of droplets within one hardness class",
+  "section": "recipe"
+ },
+ {
+  "macro": "HardMAE",
+  "file": "numbers.tex",
+  "old": "37",
+  "status": "new",
+  "new": "35",
+  "source": "7-run ensemble: MAE of the hardness value, mg/L as CaCO3",
+  "section": "recipe"
+ },
+ {
+  "macro": "BiasMgTop",
+  "file": "numbers.tex",
+  "old": "0.53",
+  "status": "new",
+  "new": "0.48",
+  "source": "7-run ensemble, MgSO4: mean under-estimation (true minus predicted) at 2 mM",
+  "section": "levels"
+ },
+ {
+  "macro": "BiasCaTop",
+  "file": "numbers.tex",
+  "old": "0.27",
+  "status": "new",
+  "new": "0.26",
+  "source": "7-run ensemble, CaCl2: mean under-estimation (true minus predicted) at 2 mM",
+  "section": "levels"
+ },
+ {
+  "macro": "BiasMgLow",
+  "file": "numbers.tex",
+  "old": "0.23",
+  "status": "new",
+  "new": "0.22",
+  "source": "7-run ensemble, MgSO4: mean over-estimation (predicted minus true) at 0.25 mM",
+  "section": "levels"
+ },
+ {
+  "macro": "NsingleSeeds",
+  "file": "numbers.tex",
+  "old": "5",
+  "status": "new",
+  "new": "5",
+  "source": "number of seed runs of the main model",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleLo",
+  "file": "numbers.tex",
+  "old": "0.703",
+  "status": "new",
+  "new": "0.742",
+  "source": "lowest seed run (7-element mean R2, fold mean)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleHi",
+  "file": "numbers.tex",
+  "old": "0.734",
+  "status": "new",
+  "new": "0.768",
+  "source": "highest seed run (7-element mean R2, fold mean)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleMean",
+  "file": "numbers.tex",
+  "old": "0.720",
+  "status": "new",
+  "new": "0.756",
+  "source": "7-element mean R2, mean over folds, then over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleNa",
+  "file": "numbers.tex",
+  "old": "0.90",
+  "status": "new",
+  "new": "0.91",
+  "source": "R2 of NaHCO3, single model (fold mean, mean over seeds)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleCa",
+  "file": "numbers.tex",
+  "old": "0.71",
+  "status": "new",
+  "new": "0.73",
+  "source": "R2 of CaCl2, single model (fold mean, mean over seeds)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleMg",
+  "file": "numbers.tex",
+  "old": "0.58",
+  "status": "new",
+  "new": "0.65",
+  "source": "R2 of MgSO4, single model (fold mean, mean over seeds)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsinglePooled",
+  "file": "numbers.tex",
+  "old": "0.727",
+  "status": "new",
+  "new": "0.763",
+  "source": "7-element mean R2 pooled over all out-of-fold droplets, mean over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsinglePooledNa",
+  "file": "numbers.tex",
+  "old": "0.90",
+  "status": "new",
+  "new": "0.91",
+  "source": "R2 of NaHCO3, single model pooled over all out-of-fold droplets",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsinglePooledCa",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.75",
+  "source": "R2 of CaCl2, single model pooled over all out-of-fold droplets",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsinglePooledMg",
+  "file": "numbers.tex",
+  "old": "0.58",
+  "status": "new",
+  "new": "0.65",
+  "source": "R2 of MgSO4, single model pooled over all out-of-fold droplets",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvLo",
+  "file": "numbers.tex",
+  "old": "0.726",
+  "status": "new",
+  "new": "0.765",
+  "source": "train+val single models, 4 seeds: lowest 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvHi",
+  "file": "numbers.tex",
+  "old": "0.740",
+  "status": "new",
+  "new": "0.776",
+  "source": "train+val single models: highest 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvMean",
+  "file": "numbers.tex",
+  "old": "0.735",
+  "status": "new",
+  "new": "0.768",
+  "source": "train+val single models: mean 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "Rreader",
+  "file": "numbers.tex",
+  "old": "0.833",
+  "status": "new",
+  "new": "0.837",
+  "source": "7-element mean R2, fold mean: EDS reader (reads true EDS maps), with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RreaderNa",
+  "file": "numbers.tex",
+  "old": "0.87",
+  "status": "new",
+  "new": "0.88",
+  "source": "R2 of NaHCO3: EDS reader (reads true EDS maps), with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RreaderCa",
+  "file": "numbers.tex",
+  "old": "0.78",
+  "status": "new",
+  "new": "0.78",
+  "source": "R2 of CaCl2: EDS reader (reads true EDS maps), with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RreaderMg",
+  "file": "numbers.tex",
+  "old": "0.85",
+  "status": "new",
+  "new": "0.85",
+  "source": "R2 of MgSO4: EDS reader (reads true EDS maps), with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RseqSingle",
+  "file": "numbers.tex",
+  "old": "0.676",
+  "status": "new",
+  "new": "0.686",
+  "source": "7-element mean R2, fold mean: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RseqSingleNa",
+  "file": "numbers.tex",
+  "old": "0.88",
+  "status": "new",
+  "new": "0.89",
+  "source": "R2 of NaHCO3: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RseqSingleCa",
+  "file": "numbers.tex",
+  "old": "0.67",
+  "status": "new",
+  "new": "0.69",
+  "source": "R2 of CaCl2: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RseqSingleMg",
+  "file": "numbers.tex",
+  "old": "0.50",
+  "status": "new",
+  "new": "0.51",
+  "source": "R2 of MgSO4: staged pipeline, mean over 3 seeds, with 8-fold augmentation",
+  "section": "reference"
+ },
+ {
+  "macro": "RseqEns",
+  "file": "numbers.tex",
+  "old": "0.689",
+  "status": "new",
+  "new": "0.696",
+  "source": "staged pipeline, mean prediction of its 3 seeds with 8-fold augmentation: 7-element mean R2",
+  "section": "reference"
+ },
+ {
+  "macro": "DSeq",
+  "file": "numbers.tex",
+  "old": "$+0.044$ [0.023, 0.068]",
+  "status": "new",
+  "new": "$+0.069$ [0.047, 0.104]",
+  "source": "7-element mean R2: ours single model minus the staged pipeline (8-fold augmentation), recipe bootstrap",
+  "section": "reference"
+ },
+ {
+  "macro": "RbResNet",
+  "file": "numbers.tex",
+  "old": "0.614",
+  "status": "new",
+  "new": "0.638",
+  "source": "ResNet-50: 7-element mean R2, fold mean, mean over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbResNetNa",
+  "file": "numbers.tex",
+  "old": "0.86",
+  "status": "new",
+  "new": "0.87",
+  "source": "R2 of NaHCO3, ResNet-50 single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbResNetCa",
+  "file": "numbers.tex",
+  "old": "0.59",
+  "status": "new",
+  "new": "0.63",
+  "source": "R2 of CaCl2, ResNet-50 single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbResNetMg",
+  "file": "numbers.tex",
+  "old": "0.45",
+  "status": "new",
+  "new": "0.47",
+  "source": "R2 of MgSO4, ResNet-50 single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "DResNet",
+  "file": "numbers.tex",
+  "old": "$+0.106$ [0.070, 0.162]",
+  "status": "new",
+  "new": "$+0.117$ [0.080, 0.175]",
+  "source": "7-element mean R2: ours single minus ResNet-50, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbConvNeXt",
+  "file": "numbers.tex",
+  "old": "0.725",
+  "status": "new",
+  "new": "0.715",
+  "source": "ConvNeXt-T: 7-element mean R2, fold mean, mean over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbConvNeXtNa",
+  "file": "numbers.tex",
+  "old": "0.91",
+  "status": "new",
+  "new": "0.91",
+  "source": "R2 of NaHCO3, ConvNeXt-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbConvNeXtCa",
+  "file": "numbers.tex",
+  "old": "0.69",
+  "status": "new",
+  "new": "0.70",
+  "source": "R2 of CaCl2, ConvNeXt-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbConvNeXtMg",
+  "file": "numbers.tex",
+  "old": "0.61",
+  "status": "new",
+  "new": "0.58",
+  "source": "R2 of MgSO4, ConvNeXt-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "DConvNeXt",
+  "file": "numbers.tex",
+  "old": "$-0.005$ [$-$0.043, 0.026]",
+  "status": "new",
+  "new": "$+0.041$ [0.004, 0.077]",
+  "source": "7-element mean R2: ours single minus ConvNeXt-T, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbEffNet",
+  "file": "numbers.tex",
+  "old": "0.718",
+  "status": "new",
+  "new": "0.718",
+  "source": "EfficientNetV2-S: 7-element mean R2, fold mean, mean over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbEffNetNa",
+  "file": "numbers.tex",
+  "old": "0.89",
+  "status": "new",
+  "new": "0.90",
+  "source": "R2 of NaHCO3, EfficientNetV2-S single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbEffNetCa",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.72",
+  "source": "R2 of CaCl2, EfficientNetV2-S single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbEffNetMg",
+  "file": "numbers.tex",
+  "old": "0.58",
+  "status": "new",
+  "new": "0.58",
+  "source": "R2 of MgSO4, EfficientNetV2-S single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "DEffNet",
+  "file": "numbers.tex",
+  "old": "$+0.002$ [$-$0.030, 0.025]",
+  "status": "new",
+  "new": "$+0.038$ [0.011, 0.067]",
+  "source": "7-element mean R2: ours single minus EfficientNetV2-S, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbViT",
+  "file": "numbers.tex",
+  "old": "0.668",
+  "status": "new",
+  "new": "0.665",
+  "source": "ViT-S/16: 7-element mean R2, fold mean, mean over seeds (learning rate 2e-4 in the revision, 3e-5 in the first submission)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbViTNa",
+  "file": "numbers.tex",
+  "old": "0.88",
+  "status": "new",
+  "new": "0.90",
+  "source": "R2 of NaHCO3, ViT-S/16 single models (learning rate 2e-4 in the revision, 3e-5 in the first submission)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbViTCa",
+  "file": "numbers.tex",
+  "old": "0.65",
+  "status": "new",
+  "new": "0.65",
+  "source": "R2 of CaCl2, ViT-S/16 single models (learning rate 2e-4 in the revision, 3e-5 in the first submission)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbViTMg",
+  "file": "numbers.tex",
+  "old": "0.52",
+  "status": "new",
+  "new": "0.50",
+  "source": "R2 of MgSO4, ViT-S/16 single models (learning rate 2e-4 in the revision, 3e-5 in the first submission)",
+  "section": "recipe"
+ },
+ {
+  "macro": "DViT",
+  "file": "numbers.tex",
+  "old": "$+0.052$ [0.009, 0.088]",
+  "status": "new",
+  "new": "$+0.090$ [0.049, 0.136]",
+  "source": "7-element mean R2: ours single minus ViT-S/16, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbSwin",
+  "file": "numbers.tex",
+  "old": "0.710",
+  "status": "new",
+  "new": "0.722",
+  "source": "Swin-T: 7-element mean R2, fold mean, mean over seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbSwinNa",
+  "file": "numbers.tex",
+  "old": "0.91",
+  "status": "new",
+  "new": "0.91",
+  "source": "R2 of NaHCO3, Swin-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbSwinCa",
+  "file": "numbers.tex",
+  "old": "0.69",
+  "status": "new",
+  "new": "0.70",
+  "source": "R2 of CaCl2, Swin-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbSwinMg",
+  "file": "numbers.tex",
+  "old": "0.57",
+  "status": "new",
+  "new": "0.60",
+  "source": "R2 of MgSO4, Swin-T single models",
+  "section": "recipe"
+ },
+ {
+  "macro": "DSwin",
+  "file": "numbers.tex",
+  "old": "$+0.010$ [$-$0.027, 0.039]",
+  "status": "new",
+  "new": "$+0.034$ [0.002, 0.069]",
+  "source": "7-element mean R2: ours single minus Swin-T, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "SessN",
+  "file": "numbers.tex",
+  "old": "379",
+  "status": "new",
+  "new": "379",
+  "source": "held-out droplets of the session split (all five folds)",
+  "section": "session"
+ },
+ {
+  "macro": "SessFull",
+  "file": "numbers.tex",
+  "old": "0.639",
+  "status": "new",
+  "new": "0.571",
+  "source": "full model: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessFullNa",
+  "file": "numbers.tex",
+  "old": "0.76",
+  "status": "new",
+  "new": "0.73",
+  "source": "R2 of NaHCO3, full model, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessFullCa",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.68",
+  "source": "R2 of CaCl2, full model, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessFullMg",
+  "file": "numbers.tex",
+  "old": "0.49",
+  "status": "new",
+  "new": "0.40",
+  "source": "R2 of MgSO4, full model, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConc",
+  "file": "numbers.tex",
+  "old": "0.481",
+  "status": "new",
+  "new": "0.455",
+  "source": "concentration loss only (no step losses, no init): 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessConcNa",
+  "file": "numbers.tex",
+  "old": "0.63",
+  "status": "new",
+  "new": "0.59",
+  "source": "R2 of NaHCO3, concentration loss only (no step losses, no init), days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConcCa",
+  "file": "numbers.tex",
+  "old": "0.68",
+  "status": "new",
+  "new": "0.73",
+  "source": "R2 of CaCl2, concentration loss only (no step losses, no init), days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConcMg",
+  "file": "numbers.tex",
+  "old": "0.25",
+  "status": "new",
+  "new": "0.20",
+  "source": "R2 of MgSO4, concentration loss only (no step losses, no init), days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoCry",
+  "file": "numbers.tex",
+  "old": "0.616",
+  "status": "new",
+  "new": "0.581",
+  "source": "no crystal branch: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoCryNa",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.73",
+  "source": "R2 of NaHCO3, no crystal branch, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoCryCa",
+  "file": "numbers.tex",
+  "old": "0.74",
+  "status": "new",
+  "new": "0.69",
+  "source": "R2 of CaCl2, no crystal branch, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoCryMg",
+  "file": "numbers.tex",
+  "old": "0.46",
+  "status": "new",
+  "new": "0.40",
+  "source": "R2 of MgSO4, no crystal branch, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConvNeXt",
+  "file": "numbers.tex",
+  "old": "0.541",
+  "status": "new",
+  "new": "0.537",
+  "source": "ConvNeXt-T: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessConvNeXtNa",
+  "file": "numbers.tex",
+  "old": "0.63",
+  "status": "new",
+  "new": "0.62",
+  "source": "R2 of NaHCO3, ConvNeXt-T, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConvNeXtCa",
+  "file": "numbers.tex",
+  "old": "0.65",
+  "status": "new",
+  "new": "0.66",
+  "source": "R2 of CaCl2, ConvNeXt-T, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConvNeXtMg",
+  "file": "numbers.tex",
+  "old": "0.43",
+  "status": "new",
+  "new": "0.42",
+  "source": "R2 of MgSO4, ConvNeXt-T, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessEffNet",
+  "file": "numbers.tex",
+  "old": "0.528",
+  "status": "new",
+  "new": "0.538",
+  "source": "EfficientNetV2-S: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessEffNetNa",
+  "file": "numbers.tex",
+  "old": "0.67",
+  "status": "new",
+  "new": "0.67",
+  "source": "R2 of NaHCO3, EfficientNetV2-S, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessEffNetCa",
+  "file": "numbers.tex",
+  "old": "0.68",
+  "status": "new",
+  "new": "0.71",
+  "source": "R2 of CaCl2, EfficientNetV2-S, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessEffNetMg",
+  "file": "numbers.tex",
+  "old": "0.34",
+  "status": "new",
+  "new": "0.35",
+  "source": "R2 of MgSO4, EfficientNetV2-S, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessResNet",
+  "file": "numbers.tex",
+  "old": "0.439",
+  "status": "new",
+  "new": "0.454",
+  "source": "ResNet-50: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+  "section": "session"
+ },
+ {
+  "macro": "SessResNetNa",
+  "file": "numbers.tex",
+  "old": "0.62",
+  "status": "new",
+  "new": "0.61",
+  "source": "R2 of NaHCO3, ResNet-50, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessResNetCa",
+  "file": "numbers.tex",
+  "old": "0.45",
+  "status": "new",
+  "new": "0.49",
+  "source": "R2 of CaCl2, ResNet-50, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessResNetMg",
+  "file": "numbers.tex",
+  "old": "0.33",
+  "status": "new",
+  "new": "0.36",
+  "source": "R2 of MgSO4, ResNet-50, days held out (pooled)",
+  "section": "session"
+ },
+ {
+  "macro": "SessDConvNeXt",
+  "file": "numbers.tex",
+  "old": "$+0.098$ [0.018, 0.177]",
+  "status": "new",
+  "new": "$+0.034$ [$-$0.013, 0.081]",
+  "source": "7-element mean R2, days held out: full model minus ConvNeXt-T, recipe bootstrap",
+  "section": "session"
+ },
+ {
+  "macro": "SessDEffNet",
+  "file": "numbers.tex",
+  "old": "$+0.111$ [0.051, 0.179]",
+  "status": "new",
+  "new": "$+0.034$ [$-$0.008, 0.076]",
+  "source": "7-element mean R2, days held out: full model minus EfficientNetV2-S, recipe bootstrap",
+  "section": "session"
+ },
+ {
+  "macro": "SessDResNet",
+  "file": "numbers.tex",
+  "old": "$+0.200$ [0.126, 0.277]",
+  "status": "new",
+  "new": "$+0.117$ [0.068, 0.170]",
+  "source": "7-element mean R2, days held out: full model minus ResNet-50, recipe bootstrap",
+  "section": "session"
+ },
+ {
+  "macro": "SessDConc",
+  "file": "numbers.tex",
+  "old": "$+0.158$ [0.094, 0.224]",
+  "status": "new",
+  "new": "$+0.116$ [0.064, 0.174]",
+  "source": "7-element mean R2, days held out: full model minus No step losses, no init (abl_conconly), recipe bootstrap",
+  "section": "session"
+ },
+ {
+  "macro": "SessDNoCry",
+  "file": "numbers.tex",
+  "old": "$+0.023$ [0.006, 0.042]",
+  "status": "new",
+  "new": "$-0.010$ [$-$0.030, 0.013]",
+  "source": "7-element mean R2, days held out: full model minus No crystal branch (abl_nocrystal), recipe bootstrap",
+  "section": "session"
+ },
+ {
+  "macro": "SessGainBest",
+  "file": "numbers.tex",
+  "old": "0.10",
+  "status": "new",
+  "new": "0.03",
+  "source": "gain in 7-element mean R2, days held out, over the baseline with the highest 7-element mean R2 (EfficientNetV2-S); rounded to two decimals",
+  "section": "session"
+ },
+ {
+  "macro": "SessGainConc",
+  "file": "numbers.tex",
+  "old": "0.16",
+  "status": "new",
+  "new": "0.12",
+  "source": "gain in 7-element mean R2, days held out, over the concentration-loss-only model; rounded to two decimals",
+  "section": "session"
+ },
+ {
+  "macro": "SessGainInit",
+  "file": "numbers.tex",
+  "old": "0.14",
+  "status": "new",
+  "new": "0.08",
+  "source": "gain in 7-element mean R2, days held out, of the EDS-pretrained initialisation (full minus no init); rounded to two decimals",
+  "section": "session"
+ },
+ {
+  "macro": "SessGainSteps",
+  "file": "numbers.tex",
+  "old": "0.03",
+  "status": "new",
+  "new": "0.04",
+  "source": "gain in 7-element mean R2, days held out, of the step losses with the initialisation kept; rounded to two decimals",
+  "section": "session"
+ },
+ {
+  "macro": "SpearAugSixteen",
+  "file": "numbers.tex",
+  "old": "0.61",
+  "status": "new",
+  "new": "0.62",
+  "source": "Spearman correlation of predicted and true NaHCO3 within 2021-08-16, 7-run ensemble, recipe split",
+  "section": "acquisition"
+ },
+ {
+  "macro": "SpearAugNineteen",
+  "file": "numbers.tex",
+  "old": "0.84",
+  "status": "new",
+  "new": "0.84",
+  "source": "Spearman correlation of predicted and true NaHCO3 within 2021-08-19, 7-run ensemble, recipe split",
+  "section": "acquisition"
+ },
+ {
+  "macro": "SpearAugTwentythree",
+  "file": "numbers.tex",
+  "old": "0.34",
+  "status": "new",
+  "new": "0.25",
+  "source": "Spearman correlation of predicted and true NaHCO3 within 2021-08-23, 7-run ensemble, recipe split",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeSEIna",
+  "file": "numbers.tex",
+  "old": "0.87",
+  "status": "new",
+  "new": "0.89",
+  "source": "R2 of NaHCO3 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeSEIca",
+  "file": "numbers.tex",
+  "old": "0.82",
+  "status": "new",
+  "new": "0.83",
+  "source": "R2 of CaCl2 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeSEImg",
+  "file": "numbers.tex",
+  "old": "0.52",
+  "status": "new",
+  "new": "0.66",
+  "source": "R2 of MgSO4 on the 310 droplets imaged in SEI mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeBECna",
+  "file": "numbers.tex",
+  "old": "0.70",
+  "status": "new",
+  "new": "0.67",
+  "source": "R2 of NaHCO3 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeBECca",
+  "file": "numbers.tex",
+  "old": "0.68",
+  "status": "new",
+  "new": "0.69",
+  "source": "R2 of CaCl2 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ModeBECmg",
+  "file": "numbers.tex",
+  "old": "0.68",
+  "status": "new",
+  "new": "0.70",
+  "source": "R2 of MgSO4 on the 315 droplets imaged in BEC mode, 7-run ensemble, pooled",
+  "section": "acquisition"
+ },
+ {
+  "macro": "DropIoU",
+  "file": "numbers.tex",
+  "old": "0.84",
+  "status": "new",
+  "new": "0.99",
+  "source": "droplet IoU of the main model against the training mask; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "MapRwhole",
+  "file": "numbers.tex",
+  "old": "0.873",
+  "status": "new",
+  "new": "0.879",
+  "source": "per-image Pearson r of the predicted maps, sigma 4, whole image (own 896 reference pooled to 224); metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "MapRin",
+  "file": "numbers.tex",
+  "old": "0.69",
+  "status": "new",
+  "new": "0.76",
+  "source": "per-image Pearson r inside the reference droplet, sigma 4, mean over elements; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "MapRraw",
+  "file": "numbers.tex",
+  "old": "0.440",
+  "status": "new",
+  "new": "0.451",
+  "source": "per-image Pearson r without smoothing, whole image; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "MapRstand",
+  "file": "numbers.tex",
+  "old": "0.876",
+  "status": "new",
+  "new": "0.882",
+  "source": "per-image Pearson r, sigma 4, mean over elements, against the common 448-px reference pooled to 224 (protocol 3.3); map-only pretraining model (896), whole image",
+  "section": "fidelity"
+ },
+ {
+  "macro": "SeedP",
+  "file": "numbers.tex",
+  "old": "0.77",
+  "status": "new",
+  "new": "0.87",
+  "source": "seed precision of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "SeedR",
+  "file": "numbers.tex",
+  "old": "0.42",
+  "status": "new",
+  "new": "0.41",
+  "source": "seed recall of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "CellP",
+  "file": "numbers.tex",
+  "old": "0.46",
+  "status": "new",
+  "new": "0.60",
+  "source": "seed precision with Cellpose seeds; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "CellR",
+  "file": "numbers.tex",
+  "old": "0.43",
+  "status": "new",
+  "new": "0.38",
+  "source": "seed recall with Cellpose seeds; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AreaR",
+  "file": "numbers.tex",
+  "old": "0.54",
+  "status": "new",
+  "new": "0.58",
+  "source": "correlation of grown area with reference instance area; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "IoUgrown",
+  "file": "numbers.tex",
+  "old": "0.29",
+  "status": "new",
+  "new": "0.26",
+  "source": "IoU of grown regions with the matched reference instance; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "IoUdisk",
+  "file": "numbers.tex",
+  "old": "0.29",
+  "status": "new",
+  "new": "0.31",
+  "source": "IoU of a disk of the same area as each grown region (same model; the first submission took the fixed-disk ablation here, now IoUfixed); metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "CompRgrown",
+  "file": "numbers.tex",
+  "old": "0.44",
+  "status": "new",
+  "new": "0.51",
+  "source": "composition correlation of the grown regions; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "CompRdisk",
+  "file": "numbers.tex",
+  "old": "0.43",
+  "status": "new",
+  "new": "0.49",
+  "source": "composition correlation read from a disk of radius 2.5 (same model; the first submission took the fixed-disk ablation here, now CompRfixed); metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "PhaseBacc",
+  "file": "numbers.tex",
+  "old": "0.71",
+  "status": "new",
+  "new": "0.80",
+  "source": "phase balanced accuracy of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "PhaseProto",
+  "file": "numbers.tex",
+  "old": "0.65",
+  "status": "new",
+  "new": "0.74",
+  "source": "balanced accuracy of the nearest-prototype rule on the same regions; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblFull",
+  "file": "numbers.tex",
+  "old": "0.720",
+  "status": "new",
+  "new": "0.756",
+  "source": "7-element mean R2 of the full model (ablation reference)",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblFullMg",
+  "file": "numbers.tex",
+  "old": "0.577",
+  "status": "new",
+  "new": "0.645",
+  "source": "R2 of MgSO4 of the full model",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConc",
+  "file": "numbers.tex",
+  "old": "0.664",
+  "status": "new",
+  "new": "0.713",
+  "source": "ablation 'No step losses, no init (abl_conconly)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConcMg",
+  "file": "numbers.tex",
+  "old": "0.487",
+  "status": "new",
+  "new": "0.556",
+  "source": "ablation 'No step losses, no init (abl_conconly)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConcIoU",
+  "file": "numbers.tex",
+  "old": "0.27",
+  "status": "new",
+  "new": "0.29",
+  "source": "droplet IoU of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcMapR",
+  "file": "numbers.tex",
+  "old": "$-$0.04",
+  "status": "new",
+  "new": "$-$0.01",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcSeedP",
+  "file": "numbers.tex",
+  "old": "0.32",
+  "status": "new",
+  "new": "0.50",
+  "source": "seed precision of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcArea",
+  "file": "numbers.tex",
+  "old": "$-$0.00",
+  "status": "new",
+  "new": "$-$0.02",
+  "source": "area correlation of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcPhase",
+  "file": "numbers.tex",
+  "old": "0.34",
+  "status": "new",
+  "new": "0.32",
+  "source": "phase balanced accuracy of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcD",
+  "file": "numbers.tex",
+  "old": "$-0.056$ [$-$0.102, $-$0.029]",
+  "status": "new",
+  "new": "$-0.043$ [$-$0.079, $-$0.016]",
+  "source": "7-element mean R2: 'No step losses, no init (abl_conconly)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMap",
+  "file": "numbers.tex",
+  "old": "0.662",
+  "status": "new",
+  "new": "0.673",
+  "source": "ablation 'No map loss, no init (abl_nomap)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMapMg",
+  "file": "numbers.tex",
+  "old": "0.475",
+  "status": "new",
+  "new": "0.502",
+  "source": "ablation 'No map loss, no init (abl_nomap)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMapIoU",
+  "file": "numbers.tex",
+  "old": "0.82",
+  "status": "new",
+  "new": "0.98",
+  "source": "droplet IoU of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoMapSeedP",
+  "file": "numbers.tex",
+  "old": "0.74",
+  "status": "new",
+  "new": "0.84",
+  "source": "seed precision of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoMapArea",
+  "file": "numbers.tex",
+  "old": "0.49",
+  "status": "new",
+  "new": "0.54",
+  "source": "area correlation of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoMapPhase",
+  "file": "numbers.tex",
+  "old": "0.67",
+  "status": "new",
+  "new": "0.78",
+  "source": "phase balanced accuracy of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoMapD",
+  "file": "numbers.tex",
+  "old": "$-0.058$ [$-$0.104, $-$0.032]",
+  "status": "new",
+  "new": "$-0.082$ [$-$0.125, $-$0.062]",
+  "source": "7-element mean R2: 'No map loss, no init (abl_nomap)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoCry",
+  "file": "numbers.tex",
+  "old": "0.710",
+  "status": "new",
+  "new": "0.753",
+  "source": "ablation 'No crystal branch (abl_nocrystal)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoCryMg",
+  "file": "numbers.tex",
+  "old": "0.558",
+  "status": "new",
+  "new": "0.648",
+  "source": "ablation 'No crystal branch (abl_nocrystal)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoCryMapR",
+  "file": "numbers.tex",
+  "old": "0.877",
+  "status": "new",
+  "new": "0.882",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No crystal branch (abl_nocrystal)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoCrySeedP",
+  "file": "numbers.tex",
+  "old": "0.83",
+  "status": "new",
+  "new": "0.90",
+  "source": "seed precision of the ablation 'No crystal branch (abl_nocrystal)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoCryD",
+  "file": "numbers.tex",
+  "old": "$-0.010$ [$-$0.030, 0.001]",
+  "status": "new",
+  "new": "$-0.002$ [$-$0.016, 0.008]",
+  "source": "7-element mean R2: 'No crystal branch (abl_nocrystal)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblDisk",
+  "file": "numbers.tex",
+  "old": "0.721",
+  "status": "new",
+  "new": "0.750",
+  "source": "ablation 'Fixed disks (abl_fixeddisk)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblDiskMg",
+  "file": "numbers.tex",
+  "old": "0.593",
+  "status": "new",
+  "new": "0.650",
+  "source": "ablation 'Fixed disks (abl_fixeddisk)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblDiskMapR",
+  "file": "numbers.tex",
+  "old": "0.877",
+  "status": "new",
+  "new": "0.880",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblDiskSeedP",
+  "file": "numbers.tex",
+  "old": "0.83",
+  "status": "new",
+  "new": "0.90",
+  "source": "seed precision of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblDiskArea",
+  "file": "numbers.tex",
+  "old": "$-$0.03",
+  "status": "new",
+  "new": "$-$0.06",
+  "source": "area correlation of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblDiskPhase",
+  "file": "numbers.tex",
+  "old": "0.66",
+  "status": "new",
+  "new": "0.76",
+  "source": "phase balanced accuracy of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblDiskD",
+  "file": "numbers.tex",
+  "old": "$+0.002$ [$-$0.011, 0.015]",
+  "status": "new",
+  "new": "$-0.005$ [$-$0.024, 0.004]",
+  "source": "7-element mean R2: 'Fixed disks (abl_fixeddisk)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblCell",
+  "file": "numbers.tex",
+  "old": "0.712",
+  "status": "new",
+  "new": "0.749",
+  "source": "ablation 'Cellpose seeds (abl_cellpose)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblCellMg",
+  "file": "numbers.tex",
+  "old": "0.577",
+  "status": "new",
+  "new": "0.641",
+  "source": "ablation 'Cellpose seeds (abl_cellpose)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblCellMapR",
+  "file": "numbers.tex",
+  "old": "0.869",
+  "status": "new",
+  "new": "0.875",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblCellSeedP",
+  "file": "numbers.tex",
+  "old": "0.46",
+  "status": "new",
+  "new": "0.60",
+  "source": "seed precision of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblCellArea",
+  "file": "numbers.tex",
+  "old": "0.54",
+  "status": "new",
+  "new": "0.64",
+  "source": "area correlation of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblCellD",
+  "file": "numbers.tex",
+  "old": "$-0.007$ [$-$0.023, 0.004]",
+  "status": "new",
+  "new": "$-0.007$ [$-$0.024, 0.002]",
+  "source": "7-element mean R2: 'Cellpose seeds (abl_cellpose)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoRad",
+  "file": "numbers.tex",
+  "old": "0.715",
+  "status": "new",
+  "new": "0.744",
+  "source": "ablation 'No radial prior (abl_noradial)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoRadMg",
+  "file": "numbers.tex",
+  "old": "0.570",
+  "status": "new",
+  "new": "0.634",
+  "source": "ablation 'No radial prior (abl_noradial)': R2 of MgSO4",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoRadMapR",
+  "file": "numbers.tex",
+  "old": "0.873",
+  "status": "new",
+  "new": "0.879",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoRadArea",
+  "file": "numbers.tex",
+  "old": "0.55",
+  "status": "new",
+  "new": "0.58",
+  "source": "area correlation of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoRadPhase",
+  "file": "numbers.tex",
+  "old": "0.72",
+  "status": "new",
+  "new": "0.79",
+  "source": "phase balanced accuracy of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoRadD",
+  "file": "numbers.tex",
+  "old": "$-0.005$ [$-$0.016, 0.003]",
+  "status": "new",
+  "new": "$-0.012$ [$-$0.025, $-$0.004]",
+  "source": "7-element mean R2: 'No radial prior (abl_noradial)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMapR",
+  "file": "numbers.tex",
+  "old": "$-$0.46",
+  "status": "new",
+  "new": "$-$0.47",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoMapInitMapR",
+  "file": "numbers.tex",
+  "old": "0.73",
+  "status": "new",
+  "new": "0.79",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No map loss (abl_nomap_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblDropConc",
+  "file": "numbers.tex",
+  "old": "0.056",
+  "status": "new",
+  "new": "0.043",
+  "source": "full model minus the concentration-loss-only model without initialisation, 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "IntNa",
+  "file": "numbers.tex",
+  "old": "0.90",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntCa",
+  "file": "numbers.tex",
+  "old": "0.68",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntMg",
+  "file": "numbers.tex",
+  "old": "0.59",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntSwapNa",
+  "file": "numbers.tex",
+  "old": "0.88",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntSwapCa",
+  "file": "numbers.tex",
+  "old": "0.57",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntSwapMg",
+  "file": "numbers.tex",
+  "old": "0.49",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntTrueNa",
+  "file": "numbers.tex",
+  "old": "0.82",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntTrueCa",
+  "file": "numbers.tex",
+  "old": "0.58",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntTrueMg",
+  "file": "numbers.tex",
+  "old": "0.23",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "IntTrueMgSMg",
+  "file": "numbers.tex",
+  "old": "0.31",
+  "status": "deleted",
+  "note": "The attribution of the first-submission map-swap experiment is withdrawn (D10, protocol 1.6); the text must not quote it. New results: node interventions and X-M in interventions.json (add them with --extra_macros); old and new side by side in old_new.md."
+ },
+ {
+  "macro": "RadCa",
+  "file": "numbers.tex",
+  "old": "0.97",
+  "status": "new",
+  "new": "0.98",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Ca maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadS",
+  "file": "numbers.tex",
+  "old": "0.98",
+  "status": "new",
+  "new": "0.98",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS S maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadCl",
+  "file": "numbers.tex",
+  "old": "0.91",
+  "status": "new",
+  "new": "0.92",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Cl maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadO",
+  "file": "numbers.tex",
+  "old": "0.88",
+  "status": "new",
+  "new": "0.90",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS O maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadNa",
+  "file": "numbers.tex",
+  "old": "0.84",
+  "status": "new",
+  "new": "0.87",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Na maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadMg",
+  "file": "numbers.tex",
+  "old": "0.78",
+  "status": "new",
+  "new": "0.78",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS Mg maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "RadC",
+  "file": "numbers.tex",
+  "old": "0.64",
+  "status": "new",
+  "new": "0.59",
+  "source": "median over droplets of the Pearson r of the radial profiles (10 bins, predicted droplet) of predicted and EDS C maps (EDS smoothed sigma 2 at 448); 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "PhaseGypCa",
+  "file": "numbers.tex",
+  "old": "0.62",
+  "status": "new",
+  "new": "0.69",
+  "source": "Spearman correlation of the predicted gypsum area share (sum of area x probability over the soft droplet area, the head input) with the CaCl2 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "PhaseHalNa",
+  "file": "numbers.tex",
+  "old": "0.54",
+  "status": "new",
+  "new": "0.48",
+  "source": "Spearman correlation of the predicted halite area share (sum of area x probability over the soft droplet area, the head input) with the NaHCO3 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "PhaseGypNa",
+  "file": "numbers.tex",
+  "old": "$-$0.57",
+  "status": "new",
+  "new": "$-$0.50",
+  "source": "Spearman correlation of the predicted gypsum area share (sum of area x probability over the soft droplet area, the head input) with the NaHCO3 level; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "AttGyp",
+  "file": "numbers.tex",
+  "old": "68\\%",
+  "status": "new",
+  "new": "65\\%",
+  "source": "attention mass on gypsum (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "AttHal",
+  "file": "numbers.tex",
+  "old": "25\\%",
+  "status": "new",
+  "new": "24\\%",
+  "source": "attention mass on halite (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "AttOther",
+  "file": "numbers.tex",
+  "old": "8\\%",
+  "status": "new",
+  "new": "11\\%",
+  "source": "attention mass on other (sum of attention x phase probability), mean over droplets with crystals; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity"
+ },
+ {
+  "macro": "ParamsM",
+  "file": "numbers.tex",
+  "old": "49.0",
+  "status": "new",
+  "new": "49.0",
+  "source": "parameters of one main model (millions)",
+  "section": "cost"
+ },
+ {
+  "macro": "ParamsUnet",
+  "file": "numbers.tex",
+  "old": "24.4",
+  "status": "new",
+  "new": "24.4",
+  "source": "parameters of its U-Net (millions)",
+  "section": "cost"
+ },
+ {
+  "macro": "ParamsSem",
+  "file": "numbers.tex",
+  "old": "23.5",
+  "status": "new",
+  "new": "23.5",
+  "source": "parameters of the SEM-branch backbone (millions)",
+  "section": "cost"
+ },
+ {
+  "macro": "InferMs",
+  "file": "numbers.tex",
+  "old": "16",
+  "status": "new",
+  "new": "16",
+  "source": "median ms per image, one model, one forward pass at 896, batch 1, NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "section": "cost"
+ },
+ {
+  "macro": "InferEnsS",
+  "file": "numbers.tex",
+  "old": "0.11",
+  "status": "new",
+  "new": "0.12",
+  "source": "median s per image, 7-run ensemble run one member after another, without augmentation",
+  "section": "cost"
+ },
+ {
+  "macro": "TrainMin",
+  "file": "numbers.tex",
+  "old": "25",
+  "status": "new",
+  "new": "78",
+  "source": "median minutes per fold of the main model from train.log; median 4.0 jobs shared the card",
+  "section": "cost"
+ },
+ {
+  "macro": "EpochSec",
+  "file": "numbers.tex",
+  "old": "24",
+  "status": "new",
+  "new": "80",
+  "source": "median seconds per epoch of the main model; median 4.0 jobs shared the card",
+  "section": "cost"
+ },
+ {
+  "macro": "AblNoInit",
+  "file": "numbers_auto.tex",
+  "old": "0.674",
+  "status": "new",
+  "new": "0.686",
+  "source": "ablation 'No EDS init (abl_noinit)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoInitD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.045 [$-$0.091, $-$0.016]",
+  "status": "new",
+  "new": "$-$0.069 [$-$0.108, $-$0.050]",
+  "source": "7-element mean R2: 'No EDS init (abl_noinit)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConcInit",
+  "file": "numbers_auto.tex",
+  "old": "0.709",
+  "status": "new",
+  "new": "0.737",
+  "source": "ablation 'No step losses (abl_conconly_init)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConcInitD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.011 [$-$0.030, 0.018]",
+  "status": "new",
+  "new": "$-$0.019 [$-$0.045, 0.010]",
+  "source": "7-element mean R2: 'No step losses (abl_conconly_init)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMapInit",
+  "file": "numbers_auto.tex",
+  "old": "0.709",
+  "status": "new",
+  "new": "0.749",
+  "source": "ablation 'No map loss (abl_nomap_init)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoMapInitD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.011 [$-$0.026, $-$0.000]",
+  "status": "new",
+  "new": "$-$0.006 [$-$0.023, 0.010]",
+  "source": "7-element mean R2: 'No map loss (abl_nomap_init)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoSem",
+  "file": "numbers_auto.tex",
+  "old": "0.715",
+  "status": "new",
+  "new": "0.753",
+  "source": "ablation 'No SEM branch (abl_nosem)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoSemD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.005 [$-$0.018, 0.013]",
+  "status": "new",
+  "new": "$-$0.002 [$-$0.020, 0.013]",
+  "source": "7-element mean R2: 'No SEM branch (abl_nosem)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoStats",
+  "file": "numbers_auto.tex",
+  "old": "0.714",
+  "status": "new",
+  "new": "0.748",
+  "source": "ablation 'No ring statistics (abl_nostats)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoStatsD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.006 [$-$0.024, 0.003]",
+  "status": "new",
+  "new": "$-$0.007 [$-$0.038, 0.005]",
+  "source": "7-element mean R2: 'No ring statistics (abl_nostats)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoConcept",
+  "file": "numbers_auto.tex",
+  "old": "0.713",
+  "status": "new",
+  "new": "0.751",
+  "source": "ablation 'No concept CNN (abl_noconcept)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblNoConceptD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.007 [$-$0.027, 0.020]",
+  "status": "new",
+  "new": "$-$0.005 [$-$0.028, 0.020]",
+  "source": "7-element mean R2: 'No concept CNN (abl_noconcept)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblMeanPool",
+  "file": "numbers_auto.tex",
+  "old": "0.717",
+  "status": "new",
+  "new": "0.750",
+  "source": "ablation 'Mean pooling (abl_meanpool)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblMeanPoolD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.003 [$-$0.013, 0.006]",
+  "status": "new",
+  "new": "$-$0.006 [$-$0.019, 0.004]",
+  "source": "7-element mean R2: 'Mean pooling (abl_meanpool)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblIters",
+  "file": "numbers_auto.tex",
+  "old": "0.720",
+  "status": "new",
+  "new": "0.752",
+  "source": "ablation 'One growth round (abl_iters1)': 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblItersD",
+  "file": "numbers_auto.tex",
+  "old": "$-$0.000 [$-$0.011, 0.007]",
+  "status": "new",
+  "new": "$-$0.004 [$-$0.017, 0.006]",
+  "source": "7-element mean R2: 'One growth round (abl_iters1)' minus the full model, recipe bootstrap",
+  "section": "recipe"
+ },
+ {
+  "macro": "AblConcInitIoU",
+  "file": "numbers_auto.tex",
+  "old": "0.30",
+  "status": "new",
+  "new": "0.33",
+  "source": "droplet IoU of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcInitPhase",
+  "file": "numbers_auto.tex",
+  "old": "0.47",
+  "status": "new",
+  "new": "0.51",
+  "source": "phase balanced accuracy of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcInitSeedP",
+  "file": "numbers_auto.tex",
+  "old": "0.38",
+  "status": "new",
+  "new": "0.58",
+  "source": "seed precision of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcInitArea",
+  "file": "numbers_auto.tex",
+  "old": "0.08",
+  "status": "new",
+  "new": "0.04",
+  "source": "area correlation of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblConcInitMapR",
+  "file": "numbers_auto.tex",
+  "old": "0.82",
+  "status": "new",
+  "new": "0.79",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoInitMapR",
+  "file": "numbers_auto.tex",
+  "old": "0.82",
+  "status": "new",
+  "new": "0.84",
+  "source": "map correlation (sigma 4, whole image) of the ablation 'No EDS init (abl_noinit)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "AblNoInitMapRin",
+  "file": "numbers_auto.tex",
+  "old": "0.54",
+  "status": "new",
+  "new": "0.66",
+  "source": "map correlation inside the droplet of the ablation 'No EDS init (abl_noinit)'; metrics.json of the test folds, mean over folds, then over seeds",
+  "section": "steps"
+ },
+ {
+  "macro": "RbDino",
+  "file": "numbers_auto.tex",
+  "old": "0.705",
+  "status": "new",
+  "new": "0.694",
+  "source": "DINOv2 ViT-S/14: 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbConvNeXtS",
+  "file": "numbers_auto.tex",
+  "old": "0.701",
+  "status": "new",
+  "new": "0.699",
+  "source": "ConvNeXt-S: 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RbViTlr",
+  "file": "numbers_auto.tex",
+  "old": "0.668",
+  "status": "new",
+  "new": "0.665",
+  "source": "ViT-S/16: 7-element mean R2 (learning rate 2e-4; the macro name is historical)",
+  "section": "recipe"
+ },
+ {
+  "macro": "RsingleEns",
+  "file": "numbers_auto.tex",
+  "old": "0.733",
+  "status": "new",
+  "new": "0.768",
+  "source": "7-element mean R2 of the mean prediction of the 5 single-model seeds",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvEffNet",
+  "file": "numbers_auto.tex",
+  "old": "0.738",
+  "status": "new",
+  "new": "0.739",
+  "source": "EfficientNetV2-S train+val single runs (5 seeds): 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvEnsEffNet",
+  "file": "numbers_auto.tex",
+  "old": "0.748",
+  "status": "new",
+  "new": "0.747",
+  "source": "EfficientNetV2-S: mean prediction of its 5 train+val runs, 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvConvNeXt",
+  "file": "numbers_auto.tex",
+  "old": "0.733",
+  "status": "new",
+  "new": "0.731",
+  "source": "ConvNeXt-T train+val single runs (5 seeds): 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "RtvEnsConvNeXt",
+  "file": "numbers_auto.tex",
+  "old": "0.740",
+  "status": "new",
+  "new": "0.737",
+  "source": "ConvNeXt-T: mean prediction of its 5 train+val runs, 7-element mean R2",
+  "section": "recipe"
+ },
+ {
+  "macro": "BaseParams",
+  "file": "numbers_auto.tex",
+  "old": "20--28",
+  "status": "new",
+  "new": "7--49",
+  "source": "range of the parameters (millions) of the 11 SEM-only baselines",
+  "section": "cost"
+ },
+ {
+  "macro": "BaseMs",
+  "file": "numbers_auto.tex",
+  "old": "3--9",
+  "status": "new",
+  "new": "3--10",
+  "source": "range of the median ms per image (one forward pass) of the 11 baselines",
+  "section": "cost"
+ },
+ {
+  "macro": "SessBaseLo",
+  "file": "numbers_auto.tex",
+  "old": "0.380",
+  "status": "new",
+  "new": "$-$0.986",
+  "source": "lowest 7-element mean R2 of the baselines, days held out",
+  "section": "session"
+ },
+ {
+  "macro": "SessBaseHi",
+  "file": "numbers_auto.tex",
+  "old": "0.533",
+  "status": "new",
+  "new": "0.537",
+  "source": "second-highest 7-element mean R2 of the baselines, days held out (ConvNeXt-T; the highest is SessBest)",
+  "section": "session"
+ },
+ {
+  "macro": "SessDRange",
+  "file": "numbers_auto.tex",
+  "old": "0.10 to 0.26",
+  "status": "new",
+  "new": "0.03 to 1.56",
+  "source": "range over the baselines of (full model minus baseline), 7-element mean R2, days held out",
+  "section": "session"
+ },
+ {
+  "macro": "SessDWorst",
+  "file": "numbers_auto.tex",
+  "old": "+0.259 [0.189, 0.345]",
+  "status": "new",
+  "new": "+1.557 [0.225, 4.130]",
+  "source": "full model minus the baseline with the largest difference (EfficientNet-B4)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNsig",
+  "file": "numbers_auto.tex",
+  "old": "11",
+  "status": "new",
+  "new": "8",
+  "source": "baselines whose interval of (full model minus baseline) lies above 0",
+  "section": "session"
+ },
+ {
+  "macro": "SessConcInit",
+  "file": "numbers_auto.tex",
+  "old": "0.609",
+  "status": "new",
+  "new": "0.532",
+  "source": "No step losses (abl_conconly_init), days held out: 7-element mean R2, pooled",
+  "section": "session"
+ },
+ {
+  "macro": "SessDConcInit",
+  "file": "numbers_auto.tex",
+  "old": "+0.030 [0.003, 0.055]",
+  "status": "new",
+  "new": "+0.040 [0.013, 0.070]",
+  "source": "7-element mean R2, days held out: full model minus No step losses (abl_conconly_init)",
+  "section": "session"
+ },
+ {
+  "macro": "SessConcInitSeeds",
+  "file": "numbers_auto.tex",
+  "old": "5",
+  "status": "new",
+  "new": "5",
+  "source": "seed runs of No step losses (abl_conconly_init) on the session split",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoInit",
+  "file": "numbers_auto.tex",
+  "old": "0.497",
+  "status": "new",
+  "new": "0.494",
+  "source": "No EDS init (abl_noinit), days held out: 7-element mean R2, pooled",
+  "section": "session"
+ },
+ {
+  "macro": "SessDNoInit",
+  "file": "numbers_auto.tex",
+  "old": "+0.142 [0.080, 0.206]",
+  "status": "new",
+  "new": "+0.077 [0.028, 0.131]",
+  "source": "7-element mean R2, days held out: full model minus No EDS init (abl_noinit)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoInitSeeds",
+  "file": "numbers_auto.tex",
+  "old": "3",
+  "status": "new",
+  "new": "3",
+  "source": "seed runs of No EDS init (abl_noinit) on the session split",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoSem",
+  "file": "numbers_auto.tex",
+  "old": "0.619",
+  "status": "new",
+  "new": "0.545",
+  "source": "No SEM branch (abl_nosem), days held out: 7-element mean R2, pooled",
+  "section": "session"
+ },
+ {
+  "macro": "SessDNoSem",
+  "file": "numbers_auto.tex",
+  "old": "+0.020 [$-$0.009, 0.049]",
+  "status": "new",
+  "new": "+0.026 [0.006, 0.051]",
+  "source": "7-element mean R2, days held out: full model minus No SEM branch (abl_nosem)",
+  "section": "session"
+ },
+ {
+  "macro": "SessNoSemSeeds",
+  "file": "numbers_auto.tex",
+  "old": "3",
+  "status": "new",
+  "new": "3",
+  "source": "seed runs of No SEM branch (abl_nosem) on the session split",
+  "section": "session"
+ },
+ {
+  "macro": "ConfNa",
+  "file": "numbers_auto.tex",
+  "old": "0.25",
+  "status": "new",
+  "new": "0.22",
+  "source": "half width (mM) of the 90% cross-fold split-conformal interval of NaHCO3, single droplets, 7-run ensemble (protocol 3.2)",
+  "section": "levels"
+ },
+ {
+  "macro": "ConfCa",
+  "file": "numbers_auto.tex",
+  "old": "0.45",
+  "status": "new",
+  "new": "0.42",
+  "source": "half width (mM) of the 90% cross-fold split-conformal interval of CaCl2, single droplets, 7-run ensemble (protocol 3.2)",
+  "section": "levels"
+ },
+ {
+  "macro": "ConfMg",
+  "file": "numbers_auto.tex",
+  "old": "0.60",
+  "status": "new",
+  "new": "0.53",
+  "source": "half width (mM) of the 90% cross-fold split-conformal interval of MgSO4, single droplets, 7-run ensemble (protocol 3.2)",
+  "section": "levels"
+ },
+ {
+  "macro": "ConfCov",
+  "file": "numbers_auto.tex",
+  "old": "0.89--0.90",
+  "status": "new",
+  "new": "0.89--0.90",
+  "source": "range over the salts of the empirical coverage of the 90% intervals, 7-run ensemble",
+  "section": "levels"
+ },
+ {
+  "macro": "NRound",
+  "file": "numbers_auto.tex",
+  "old": "120",
+  "status": "new",
+  "new": "135",
+  "source": "droplets of the 625 with circularity >= 0.85 and aspect >= 0.92 of the training droplet mask (definition of scripts/droplet_shape.py, revision masks)",
+  "section": "shape"
+ },
+ {
+  "macro": "RbDinoHighLR",
+  "file": "numbers_auto.tex",
+  "old": "0.354",
+  "status": "deleted",
+  "note": "DINOv2 ViT-S/14 at learning rate 2e-4 was not run on the revision data; the first-submission number is not reused."
+ },
+ {
+  "macro": "AugFullMAE",
+  "file": "numbers_aug22.tex",
+  "old": "0.22",
+  "status": "new",
+  "new": "0.27",
+  "source": "MAE of MgSO4 on the fold holding out 22 August, ours (single model), mean over seeds",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugFullMAEother",
+  "file": "numbers_aug22.tex",
+  "old": "0.33",
+  "status": "new",
+  "new": "0.36",
+  "source": "mean MAE of MgSO4 on the four other session folds, ours (single model)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugFullSpear",
+  "file": "numbers_aug22.tex",
+  "old": "0.86",
+  "status": "new",
+  "new": "0.59",
+  "source": "Spearman correlation for MgSO4 on the 22 August fold, ours (single model)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugFullRsq",
+  "file": "numbers_aug22.tex",
+  "old": "$-$1.2",
+  "status": "new",
+  "new": "$-$1.9",
+  "source": "R2 of MgSO4 on the 22 August fold, ours (single model)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugSd",
+  "file": "numbers_aug22.tex",
+  "old": "0.19",
+  "status": "new",
+  "new": "0.19",
+  "source": "SD of the true MgSO4 on the 22 August fold (mM)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugSdOther",
+  "file": "numbers_aug22.tex",
+  "old": "0.52--0.60",
+  "status": "new",
+  "new": "0.52--0.60",
+  "source": "range of the SD of the true MgSO4 on the other session folds (mM)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugConvNeXtMAE",
+  "file": "numbers_aug22.tex",
+  "old": "0.26",
+  "status": "new",
+  "new": "0.26",
+  "source": "MAE of MgSO4 on the fold holding out 22 August, ConvNeXt-T, mean over seeds",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugConvNeXtMAEother",
+  "file": "numbers_aug22.tex",
+  "old": "0.33",
+  "status": "new",
+  "new": "0.33",
+  "source": "mean MAE of MgSO4 on the four other session folds, ConvNeXt-T",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugConvNeXtSpear",
+  "file": "numbers_aug22.tex",
+  "old": "0.74",
+  "status": "new",
+  "new": "0.74",
+  "source": "Spearman correlation for MgSO4 on the 22 August fold, ConvNeXt-T",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugConvNeXtRsq",
+  "file": "numbers_aug22.tex",
+  "old": "$-$1.8",
+  "status": "new",
+  "new": "$-$1.7",
+  "source": "R2 of MgSO4 on the 22 August fold, ConvNeXt-T",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugResidHeld",
+  "file": "numbers_aug22.tex",
+  "old": "+0.26",
+  "status": "new",
+  "new": "+0.21",
+  "source": "mean over the 0.5 and 0.75 mM levels of the mean MgSO4 residual on 22 August with the day held out (seed-mean prediction)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugResidCV",
+  "file": "numbers_aug22.tex",
+  "old": "+0.11",
+  "status": "new",
+  "new": "+0.09",
+  "source": "the same for the droplets of 22 August under the recipe split (seed-mean prediction of all main_recipe seeds)",
+  "section": "acquisition"
+ },
+ {
+  "macro": "AugResidOther",
+  "file": "numbers_aug22.tex",
+  "old": "$-$0.10",
+  "status": "new",
+  "new": "$-$0.02",
+  "source": "droplet mean of the residual of the other held-out days at 0.5 and 0.75 mM (129 droplets), session split",
+  "section": "acquisition"
+ },
+ {
+  "macro": "ZoomGypS",
+  "file": "main.tex (inline)",
+  "old": "5.6",
+  "status": "deleted",
+  "note": "Quantity of hand-picked example droplets of the first-submission figure; not recomputed."
+ },
+ {
+  "macro": "ZoomHalCl",
+  "file": "main.tex (inline)",
+  "old": "4.3",
+  "status": "deleted",
+  "note": "Quantity of hand-picked example droplets of the first-submission figure; not recomputed."
+ },
+ {
+  "macro": "ZoomNex",
+  "file": "main.tex (inline)",
+  "old": "18",
+  "status": "deleted",
+  "note": "Quantity of hand-picked example droplets of the first-submission figure; not recomputed."
+ },
+ {
+  "macro": "ZoomRecallBig",
+  "file": "main.tex (inline)",
+  "old": "84\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomRecallAll",
+  "file": "main.tex (inline)",
+  "old": "40\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomHitPx",
+  "file": "main.tex (inline)",
+  "old": "20",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomMissPx",
+  "file": "main.tex (inline)",
+  "old": "4",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomMissSmall",
+  "file": "main.tex (inline)",
+  "old": "70\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomAttRim",
+  "file": "main.tex (inline)",
+  "old": "99\\%",
+  "status": "deleted",
+  "note": "Quantity of hand-picked example droplets of the first-submission figure; not recomputed."
+ },
+ {
+  "macro": "ZoomSeds",
+  "file": "main.tex (inline)",
+  "old": "2.5",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ },
+ {
+  "macro": "ZoomSpred",
+  "file": "main.tex (inline)",
+  "old": "1.6",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ },
+ {
+  "macro": "ZoomMgPred",
+  "file": "main.tex (inline)",
+  "old": "a factor of 2.9",
+  "status": "new",
+  "new": "a factor of 3.0",
+  "source": "single model: mean predicted MgSO4 at the 2 mM level over that at the 0.25 mM level, computed per seed, then the mean over seeds (pooled over the folds)",
+  "section": "recipe",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomMgTop",
+  "file": "main.tex (inline)",
+  "old": "74\\%",
+  "status": "new",
+  "new": "75\\%",
+  "source": "single model: mean predicted MgSO4 at the 2 mM level as a share of 2 mM, mean over seeds",
+  "section": "recipe",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomAttCaLo",
+  "file": "main.tex (inline)",
+  "old": "0.45",
+  "status": "new",
+  "new": "0.30",
+  "source": "mean attention mass on gypsum at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomAttCaHi",
+  "file": "main.tex (inline)",
+  "old": "0.87",
+  "status": "new",
+  "new": "0.92",
+  "source": "mean attention mass on gypsum at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomAttMgLo",
+  "file": "main.tex (inline)",
+  "old": "0.67",
+  "status": "new",
+  "new": "0.65",
+  "source": "mean attention mass on gypsum at MgSO4 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomAttMgHi",
+  "file": "main.tex (inline)",
+  "old": "0.67",
+  "status": "new",
+  "new": "0.62",
+  "source": "mean attention mass on gypsum at MgSO4 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomNaBEC",
+  "file": "main.tex (inline)",
+  "old": "0.084",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ },
+ {
+  "macro": "ZoomNaSEI",
+  "file": "main.tex (inline)",
+  "old": "0.062",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ },
+ {
+  "macro": "ZoomRecSmall",
+  "file": "main.tex (inline)",
+  "old": "9\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomRecMid",
+  "file": "main.tex (inline)",
+  "old": "66\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomRecLarge",
+  "file": "main.tex (inline)",
+  "old": "92\\%",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomNspots",
+  "file": "main.tex (inline)",
+  "old": "1{,}589",
+  "status": "deleted",
+  "note": "Seed recall by hot-spot size: not produced by this script; the source on all 625 droplets is protocol 4.1 (eval_crystal_strata.py), to be added with --extra_macros if the revised text quotes it."
+ },
+ {
+  "macro": "ZoomRgyp",
+  "file": "main.tex (inline)",
+  "old": "0.95",
+  "status": "new",
+  "new": "0.95",
+  "source": "median over droplets of the area-weighted radial position of predicted gypsum; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomRgypIQR",
+  "file": "main.tex (inline)",
+  "old": "0.91--0.99",
+  "status": "new",
+  "new": "0.91--0.97",
+  "source": "interquartile range of that position, gypsum; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomRhal",
+  "file": "main.tex (inline)",
+  "old": "0.74",
+  "status": "new",
+  "new": "0.73",
+  "source": "median over droplets of the area-weighted radial position of predicted halite; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomRhalIQR",
+  "file": "main.tex (inline)",
+  "old": "0.64--0.84",
+  "status": "new",
+  "new": "0.63--0.82",
+  "source": "interquartile range of that position, halite; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypCaLo",
+  "file": "main.tex (inline)",
+  "old": "0.6\\%",
+  "status": "new",
+  "new": "0.4\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypCaHi",
+  "file": "main.tex (inline)",
+  "old": "3.8\\%",
+  "status": "new",
+  "new": "4.7\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypMgLo",
+  "file": "main.tex (inline)",
+  "old": "1.8\\%",
+  "status": "new",
+  "new": "2.7\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at MgSO4 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypMgHi",
+  "file": "main.tex (inline)",
+  "old": "2.5\\%",
+  "status": "new",
+  "new": "2.6\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at MgSO4 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomHalNaLo",
+  "file": "main.tex (inline)",
+  "old": "0.8\\%",
+  "status": "new",
+  "new": "1.3\\%",
+  "source": "mean predicted halite area (% of the soft droplet area) at NaHCO3 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomHalNaHi",
+  "file": "main.tex (inline)",
+  "old": "2.4\\%",
+  "status": "new",
+  "new": "3.1\\%",
+  "source": "mean predicted halite area (% of the soft droplet area) at NaHCO3 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypNaLo",
+  "file": "main.tex (inline)",
+  "old": "3.6\\%",
+  "status": "new",
+  "new": "4.5\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at NaHCO3 = 0.25 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomGypNaHi",
+  "file": "main.tex (inline)",
+  "old": "0.6\\%",
+  "status": "new",
+  "new": "0.7\\%",
+  "source": "mean predicted gypsum area (% of the soft droplet area) at NaHCO3 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomSeedCaLo",
+  "file": "main.tex (inline)",
+  "old": "89",
+  "status": "new",
+  "new": "131",
+  "source": "mean seeds per droplet at CaCl2 = 0.5 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomSeedCaHi",
+  "file": "main.tex (inline)",
+  "old": "178",
+  "status": "new",
+  "new": "259",
+  "source": "mean seeds per droplet at CaCl2 = 2.0 mM; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomSeedMgLo",
+  "file": "main.tex (inline)",
+  "old": "132",
+  "status": "new",
+  "new": "174",
+  "source": "smallest of the seed-averaged mean seed counts over the five MgSO4 levels; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomSeedMgHi",
+  "file": "main.tex (inline)",
+  "old": "140",
+  "status": "new",
+  "new": "222",
+  "source": "largest of the seed-averaged mean seed counts over the five MgSO4 levels; 625 test droplets, identity forward pass, per seed, then mean over seeds",
+  "section": "identity",
+  "note": "the inline definition must be removed from main.tex; numbers_rev.tex defines the macro"
+ },
+ {
+  "macro": "ZoomCaRimLo",
+  "file": "main.tex (inline)",
+  "old": "0.040",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ },
+ {
+  "macro": "ZoomCaRimHi",
+  "file": "main.tex (inline)",
+  "old": "0.054",
+  "status": "deleted",
+  "note": "Compares EDS grey levels across droplets; not generated any more (protocol 4.5)."
+ }
+]

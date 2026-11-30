@@ -1,0 +1,800 @@
+{
+ "data": {
+  "root": "/autodl-fs/data/completed/coffee-ring-water-chemistry/data",
+  "summary": {
+   "n_files": 5000,
+   "n_groups": 10,
+   "n_files_in_groups": 20,
+   "groups_across_droplets": 8,
+   "groups_within_one_droplet": 2,
+   "groups_of_sem_files": 1,
+   "groups_spanning_recipe_test_folds": 7,
+   "groups_crossing_train_and_test_recipe": 7,
+   "groups_spanning_session_test_folds": 0,
+   "groups_crossing_train_and_test_session": 0
+  },
+  "groups": [
+   {
+    "md5": "7ccb9923727b72d94437296325946ad4",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "C.jpeg"
+    ],
+    "bytes": 248443,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "C.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "C.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 93,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "d946d9a66de8917f373d9ace0743d206",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Ca.jpeg"
+    ],
+    "bytes": 314436,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Ca.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Ca.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 167,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "44f038538f13a870b831d81f4afe455d",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Cl.jpeg"
+    ],
+    "bytes": 268037,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Cl.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Cl.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 120,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "67dea317b869473c294c3382acc9dbfd",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Mg.jpeg"
+    ],
+    "bytes": 472969,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Mg.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Mg.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 93,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "ab6962dbe9e334105dc37502c2712fe4",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Na.jpeg"
+    ],
+    "bytes": 441096,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Na.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Na.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 241,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "81c057502bfd5292ae639dd8a7430d0c",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "O.jpeg"
+    ],
+    "bytes": 420820,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "O.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "O.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 194,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "f5da5203586a5256cd3dd528d9fd78d5",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "S.jpeg"
+    ],
+    "bytes": 325971,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "S.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "S.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 166,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "3f52908907cbafd0f9529fba1e9d9398",
+    "n_files": 2,
+    "n_droplets": 1,
+    "file_names": [
+     "C.jpeg",
+     "Ca.jpeg"
+    ],
+    "bytes": 249755,
+    "members": [
+     {
+      "droplet": "T2_S16_2_rep",
+      "file": "C.jpeg"
+     },
+     {
+      "droplet": "T2_S16_2_rep",
+      "file": "Ca.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [
+     1
+    ],
+    "session_droplets_never_tested": 0,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 91,
+    "release_quality_flags": [
+     "eds_element_duplicated: C.jpeg identical to Ca.jpeg"
+    ]
+   },
+   {
+    "md5": "02e9c5e0bee7b0e108ab97ccfbcf1ad7",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "sem.jpg"
+    ],
+    "bytes": 1203365,
+    "members": [
+     {
+      "droplet": "T4_S20_3_rep",
+      "file": "sem.jpg"
+     },
+     {
+      "droplet": "T4_S20_4_rep",
+      "file": "sem.jpg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 255,
+    "release_quality_flags": [
+     "sem_duplicated: sem.jpg and sem.txt byte-identical between replicates 3 and 4"
+    ]
+   },
+   {
+    "md5": "02eb099ebf69355383aaa8b6f7433d33",
+    "n_files": 2,
+    "n_droplets": 1,
+    "file_names": [
+     "Mg.jpeg",
+     "O.jpeg"
+    ],
+    "bytes": 472189,
+    "members": [
+     {
+      "droplet": "T5_S22_2_rep",
+      "file": "Mg.jpeg"
+     },
+     {
+      "droplet": "T5_S22_2_rep",
+      "file": "O.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [
+     1
+    ],
+    "session_droplets_never_tested": 0,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 196,
+    "release_quality_flags": [
+     "eds_element_duplicated: Mg.jpeg identical to O.jpeg"
+    ]
+   }
+  ]
+ },
+ "raw_release": {
+  "root": "/root/autodl-fs/completed/CoffeeRing_Crystallization_Dataset/release/raw",
+  "summary": {
+   "n_files": 5000,
+   "n_groups": 10,
+   "n_files_in_groups": 20,
+   "groups_across_droplets": 8,
+   "groups_within_one_droplet": 2,
+   "groups_of_sem_files": 1,
+   "groups_spanning_recipe_test_folds": 7,
+   "groups_crossing_train_and_test_recipe": 7,
+   "groups_spanning_session_test_folds": 0,
+   "groups_crossing_train_and_test_session": 0
+  },
+  "groups": [
+   {
+    "md5": "7ccb9923727b72d94437296325946ad4",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "C.jpeg"
+    ],
+    "bytes": 248443,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "C.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "C.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 93,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "d946d9a66de8917f373d9ace0743d206",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Ca.jpeg"
+    ],
+    "bytes": 314436,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Ca.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Ca.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 167,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "44f038538f13a870b831d81f4afe455d",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Cl.jpeg"
+    ],
+    "bytes": 268037,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Cl.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Cl.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 120,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "67dea317b869473c294c3382acc9dbfd",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Mg.jpeg"
+    ],
+    "bytes": 472969,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Mg.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Mg.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 93,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "ab6962dbe9e334105dc37502c2712fe4",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "Na.jpeg"
+    ],
+    "bytes": 441096,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "Na.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "Na.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 241,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "81c057502bfd5292ae639dd8a7430d0c",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "O.jpeg"
+    ],
+    "bytes": 420820,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "O.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "O.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 194,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "f5da5203586a5256cd3dd528d9fd78d5",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "S.jpeg"
+    ],
+    "bytes": 325971,
+    "members": [
+     {
+      "droplet": "T1_S3_5_rep",
+      "file": "S.jpeg"
+     },
+     {
+      "droplet": "T1_S4_1_rep",
+      "file": "S.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     1,
+     4
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": true,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [
+     1,
+     4
+    ],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 166,
+    "release_quality_flags": [
+     "eds_set_duplicated: all 7 EDS maps byte-identical between these two droplets; true maps of one droplet missing"
+    ]
+   },
+   {
+    "md5": "3f52908907cbafd0f9529fba1e9d9398",
+    "n_files": 2,
+    "n_droplets": 1,
+    "file_names": [
+     "C.jpeg",
+     "Ca.jpeg"
+    ],
+    "bytes": 249755,
+    "members": [
+     {
+      "droplet": "T2_S16_2_rep",
+      "file": "C.jpeg"
+     },
+     {
+      "droplet": "T2_S16_2_rep",
+      "file": "Ca.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [
+     1
+    ],
+    "session_droplets_never_tested": 0,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 91,
+    "release_quality_flags": [
+     "eds_element_duplicated: C.jpeg identical to Ca.jpeg"
+    ]
+   },
+   {
+    "md5": "77bed436fc3ecd529f48e7b6f40d3202",
+    "n_files": 2,
+    "n_droplets": 2,
+    "file_names": [
+     "sem.jpg"
+    ],
+    "bytes": 538515,
+    "members": [
+     {
+      "droplet": "T4_S20_3_rep",
+      "file": "sem.jpg"
+     },
+     {
+      "droplet": "T4_S20_4_rep",
+      "file": "sem.jpg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [],
+    "session_droplets_never_tested": 2,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 255,
+    "release_quality_flags": [
+     "sem_duplicated: sem.jpg and sem.txt byte-identical between replicates 3 and 4"
+    ]
+   },
+   {
+    "md5": "02eb099ebf69355383aaa8b6f7433d33",
+    "n_files": 2,
+    "n_droplets": 1,
+    "file_names": [
+     "Mg.jpeg",
+     "O.jpeg"
+    ],
+    "bytes": 472189,
+    "members": [
+     {
+      "droplet": "T5_S22_2_rep",
+      "file": "Mg.jpeg"
+     },
+     {
+      "droplet": "T5_S22_2_rep",
+      "file": "O.jpeg"
+     }
+    ],
+    "recipe_test_folds": [
+     3
+    ],
+    "recipe_droplets_never_tested": 0,
+    "recipe_spans_test_folds": false,
+    "recipe_folds_with_members_in_train_or_val_and_in_test": [],
+    "session_test_folds": [
+     1
+    ],
+    "session_droplets_never_tested": 0,
+    "session_spans_test_folds": false,
+    "session_folds_with_members_in_train_or_val_and_in_test": [],
+    "grey_min": 0,
+    "grey_max": 196,
+    "release_quality_flags": [
+     "eds_element_duplicated: Mg.jpeg identical to O.jpeg"
+    ]
+   }
+  ],
+  "against_MD5SUMS": {
+   "file": "/root/autodl-fs/completed/CoffeeRing_Crystallization_Dataset/release/MD5SUMS",
+   "compared": 5000,
+   "mismatched": [],
+   "not_listed": []
+  }
+ },
+ "data_against_raw": {
+  "sem.jpg": 0,
+  "C.jpeg": 625,
+  "Ca.jpeg": 625,
+  "Cl.jpeg": 625,
+  "Mg.jpeg": 625,
+  "Na.jpeg": 625,
+  "O.jpeg": 625,
+  "S.jpeg": 625
+ }
+}

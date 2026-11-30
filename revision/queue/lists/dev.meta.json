@@ -1,0 +1,40 @@
+{
+ "stage": "dev",
+ "generated": "2026-11-26 12:05:44",
+ "argv": [
+  "--stage",
+  "dev"
+ ],
+ "jobs": 785,
+ "counts": {
+  "dev.base": 450,
+  "dev.e2e": 300,
+  "prep.crystal": 20,
+  "prep.pretrain": 15
+ },
+ "groups": 157,
+ "pretrainings_found": [],
+ "protocol_sha256": "ecd89b4ff8951babef41afdf025a7cfe94708585ee6ded82000cb3e6cec59469",
+ "protocol_sha256_recorded": [
+  "6ad6f07a608d1bea9f04fc16881dab5dfb1e112cf47669c413eb3f540fe79a03",
+  "becfba2bd9d294d8c92e6d66e8d81043b31d29cd788478727f4cdd1e34d6b851",
+  "ea8f27739ae6b59930f9f00fb9856e6909b401ad3c959abafcae0ccc27a0cbe9",
+  "4475bd47f5e83bd62a2592f94d46fd3cbf86126961e912a90413656db9d8179c",
+  "52bf3ff8d958c7d95e649a315b76b243b32f6831c10ea10cab2e18655ed5d291",
+  "ecd89b4ff8951babef41afdf025a7cfe94708585ee6ded82000cb3e6cec59469"
+ ],
+ "config": null,
+ "names": null,
+ "sha256": {
+  "scripts/rev/jobs.py": "5c4334d32830f9d6c71b22a0e3bc641b4a5466e567ffd7dee87bc4aa1ef7ad1b",
+  "scripts/queues/paper_runs.txt": "613d83b1535d2ec69ea7adb133d5e4c76ccfa74b0cdef003fdea968ab53ac89a",
+  "scripts/rev/prep_pretrain.py": "2b2e2b5d808f4e5e95d9a362d3753ff9dbaab50b815d3e80238e8ac379b7b68e",
+  "scripts/rev/prep_crystal_seeds.py": "8884c20c3b93118716b05b276ddb5722c03aadef565dbd311d7b611b8dc2e10c",
+  "src/e2e/train.py": "ba38fd133cc273566f293b273636294c5421aa2a72f93fb22a58321a30d71117",
+  "src/e2e/model.py": "db25d8d0c7062b0d9fb780d488ae05515b0c7255f5e561fdb16cb53bf86728ee",
+  "src/e2e/data.py": "4493ed413a2d95661d59c838d830e815487f3475847f456d22300baa0bab3d11",
+  "src/baselines/cv5_sem_regress.py": "ed4f2d1b86f214dd655bafacc60b4bbc4b4e8c94cdf9307de0c31bc5dc8bfd68",
+  "src/common/photo_aug.py": "411b9ddb14ed0248b7b3488fef9c980de625eb64af314ad06e04af76e45412d4",
+  "src/flow/train_step2.py": "8a3f3ca4b5b702d5112f8820d87face4b131e6223e75a5c83795aaf7f0d66668"
+ }
+}

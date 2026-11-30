@@ -1,0 +1,5 @@
+{
+ "best_val": 0.6734504699707031,
+ "backbone": "convnext_tiny.fb_in22k_ft_in1k",
+ "seed": 4
+}

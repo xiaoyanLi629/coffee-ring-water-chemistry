@@ -1,0 +1,5 @@
+{
+ "best_val": 0.6618648171424866,
+ "backbone": "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k",
+ "seed": 3
+}

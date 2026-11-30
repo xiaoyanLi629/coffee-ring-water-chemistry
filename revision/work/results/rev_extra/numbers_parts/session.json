@@ -1,0 +1,5283 @@
+{
+ "macros": {
+  "SessN": {
+   "value": 379,
+   "tex": "379",
+   "source": {
+    "definition": "held-out droplets of the session split (all five folds)",
+    "section": "session"
+   }
+  },
+  "SessFull": {
+   "value": 0.5711807562501534,
+   "tex": "0.571",
+   "source": {
+    "definition": "full model: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessFullNa": {
+   "value": 0.7266603582198331,
+   "tex": "0.73",
+   "source": {
+    "definition": "R2 of NaHCO3, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "MAESessFullNa": {
+   "value": 0.2436007019633668,
+   "tex": "0.24",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessFullCa": {
+   "value": 0.677448673461962,
+   "tex": "0.68",
+   "source": {
+    "definition": "R2 of CaCl2, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "MAESessFullCa": {
+   "value": 0.22679689152259624,
+   "tex": "0.23",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessFullMg": {
+   "value": 0.39727525559095844,
+   "tex": "0.40",
+   "source": {
+    "definition": "R2 of MgSO4, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "MAESessFullMg": {
+   "value": 0.3369019375234292,
+   "tex": "0.34",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, full model, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessFullThree": {
+   "value": 0.6004614290909178,
+   "tex": "0.600",
+   "source": {
+    "definition": "full model, days held out: 3-salt mean R2, pooled",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessConc": {
+   "value": 0.45540209395445636,
+   "tex": "0.455",
+   "source": {
+    "definition": "concentration loss only (no step losses, no init): 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "SessConcNa": {
+   "value": 0.5948660000575811,
+   "tex": "0.59",
+   "source": {
+    "definition": "R2 of NaHCO3, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "MAESessConcNa": {
+   "value": 0.3024591932510638,
+   "tex": "0.30",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "SessConcCa": {
+   "value": 0.7274342615334802,
+   "tex": "0.73",
+   "source": {
+    "definition": "R2 of CaCl2, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "MAESessConcCa": {
+   "value": 0.2057588449568736,
+   "tex": "0.21",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "SessConcMg": {
+   "value": 0.20145909325601422,
+   "tex": "0.20",
+   "source": {
+    "definition": "R2 of MgSO4, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "MAESessConcMg": {
+   "value": 0.38402068042241383,
+   "tex": "0.38",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, concentration loss only (no step losses, no init), days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ]
+   }
+  },
+  "SessNoCry": {
+   "value": 0.5807500679978822,
+   "tex": "0.581",
+   "source": {
+    "definition": "no crystal branch: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "SessNoCryNa": {
+   "value": 0.7337705822914549,
+   "tex": "0.73",
+   "source": {
+    "definition": "R2 of NaHCO3, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "MAESessNoCryNa": {
+   "value": 0.24427065761758238,
+   "tex": "0.24",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "SessNoCryCa": {
+   "value": 0.6873572674029137,
+   "tex": "0.69",
+   "source": {
+    "definition": "R2 of CaCl2, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "MAESessNoCryCa": {
+   "value": 0.21764375519731535,
+   "tex": "0.22",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "SessNoCryMg": {
+   "value": 0.4020127447294217,
+   "tex": "0.40",
+   "source": {
+    "definition": "R2 of MgSO4, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "MAESessNoCryMg": {
+   "value": 0.34176329206822725,
+   "tex": "0.34",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, no crystal branch, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ]
+   }
+  },
+  "SessConvNeXt": {
+   "value": 0.5367716142353259,
+   "tex": "0.537",
+   "source": {
+    "definition": "ConvNeXt-T: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "SessConvNeXtNa": {
+   "value": 0.6241456804305486,
+   "tex": "0.62",
+   "source": {
+    "definition": "R2 of NaHCO3, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "MAESessConvNeXtNa": {
+   "value": 0.29690990888348984,
+   "tex": "0.30",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "SessConvNeXtCa": {
+   "value": 0.655843048379736,
+   "tex": "0.66",
+   "source": {
+    "definition": "R2 of CaCl2, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "MAESessConvNeXtCa": {
+   "value": 0.24277594451224896,
+   "tex": "0.24",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "SessConvNeXtMg": {
+   "value": 0.41982607135575584,
+   "tex": "0.42",
+   "source": {
+    "definition": "R2 of MgSO4, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "MAESessConvNeXtMg": {
+   "value": 0.31539576048115,
+   "tex": "0.32",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, ConvNeXt-T, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ]
+   }
+  },
+  "SessEffNet": {
+   "value": 0.5375850046949081,
+   "tex": "0.538",
+   "source": {
+    "definition": "EfficientNetV2-S: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "SessEffNetNa": {
+   "value": 0.6741215527043585,
+   "tex": "0.67",
+   "source": {
+    "definition": "R2 of NaHCO3, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "MAESessEffNetNa": {
+   "value": 0.26855194304423474,
+   "tex": "0.27",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "SessEffNetCa": {
+   "value": 0.7067792730226419,
+   "tex": "0.71",
+   "source": {
+    "definition": "R2 of CaCl2, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "MAESessEffNetCa": {
+   "value": 0.21721250550098975,
+   "tex": "0.22",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "SessEffNetMg": {
+   "value": 0.34642239887799564,
+   "tex": "0.35",
+   "source": {
+    "definition": "R2 of MgSO4, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "MAESessEffNetMg": {
+   "value": 0.33822994937525575,
+   "tex": "0.34",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, EfficientNetV2-S, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "SessResNet": {
+   "value": 0.45375628583208644,
+   "tex": "0.454",
+   "source": {
+    "definition": "ResNet-50: 7-element mean R2, pooled over the held-out droplets, mean over seeds",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "SessResNetNa": {
+   "value": 0.6116842106840513,
+   "tex": "0.61",
+   "source": {
+    "definition": "R2 of NaHCO3, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "MAESessResNetNa": {
+   "value": 0.30931689665311246,
+   "tex": "0.31",
+   "source": {
+    "definition": "MAE of NaHCO3 in mM, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "SessResNetCa": {
+   "value": 0.4862922502842396,
+   "tex": "0.49",
+   "source": {
+    "definition": "R2 of CaCl2, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "MAESessResNetCa": {
+   "value": 0.2995844307235175,
+   "tex": "0.30",
+   "source": {
+    "definition": "MAE of CaCl2 in mM, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "SessResNetMg": {
+   "value": 0.3588699956013436,
+   "tex": "0.36",
+   "source": {
+    "definition": "R2 of MgSO4, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "MAESessResNetMg": {
+   "value": 0.33733017513808605,
+   "tex": "0.34",
+   "source": {
+    "definition": "MAE of MgSO4 in mM, ResNet-50, days held out (pooled)",
+    "section": "session",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ]
+   }
+  },
+  "SessDConvNeXt": {
+   "value": 0.034409142014827476,
+   "tex": "$+0.034$ [$-$0.013, 0.081]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus ConvNeXt-T, recipe bootstrap",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessDEffNet": {
+   "value": 0.0335957515552453,
+   "tex": "$+0.034$ [$-$0.008, 0.076]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus EfficientNetV2-S, recipe bootstrap",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessDResNet": {
+   "value": 0.11742447041806697,
+   "tex": "$+0.117$ [0.068, 0.170]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus ResNet-50, recipe bootstrap",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessDConc": {
+   "value": 0.11577866229569705,
+   "tex": "$+0.116$ [0.064, 0.174]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus No step losses, no init (abl_conconly), recipe bootstrap",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessDNoCry": {
+   "value": -0.009569311747728793,
+   "tex": "$-0.010$ [$-$0.030, 0.013]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus No crystal branch (abl_nocrystal), recipe bootstrap",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ]
+   }
+  },
+  "SessConcInit": {
+   "value": 0.5316804620266947,
+   "tex": "0.532",
+   "source": {
+    "definition": "No step losses (abl_conconly_init), days held out: 7-element mean R2, pooled",
+    "section": "session",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessDConcInit": {
+   "value": 0.03950029422345869,
+   "tex": "+0.040 [0.013, 0.070]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus No step losses (abl_conconly_init)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4",
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessConcInitSeeds": {
+   "value": 5,
+   "tex": "5",
+   "source": {
+    "definition": "seed runs of No step losses (abl_conconly_init) on the session split",
+    "section": "session",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessConcInitSaltNa": {
+   "value": 0.7065028588955669,
+   "tex": "0.71",
+   "source": {
+    "definition": "R2 of NaHCO3, No step losses (abl_conconly_init), days held out",
+    "section": "session",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessConcInitSaltCa": {
+   "value": 0.6457270493171856,
+   "tex": "0.65",
+   "source": {
+    "definition": "R2 of CaCl2, No step losses (abl_conconly_init), days held out",
+    "section": "session",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessConcInitSaltMg": {
+   "value": 0.3407305598077291,
+   "tex": "0.34",
+   "source": {
+    "definition": "R2 of MgSO4, No step losses (abl_conconly_init), days held out",
+    "section": "session",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ]
+   }
+  },
+  "SessNoInit": {
+   "value": 0.4940231738613821,
+   "tex": "0.494",
+   "source": {
+    "definition": "No EDS init (abl_noinit), days held out: 7-element mean R2, pooled",
+    "section": "session",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessDNoInit": {
+   "value": 0.0771575823887713,
+   "tex": "+0.077 [0.028, 0.131]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus No EDS init (abl_noinit)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4",
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessNoInitSeeds": {
+   "value": 3,
+   "tex": "3",
+   "source": {
+    "definition": "seed runs of No EDS init (abl_noinit) on the session split",
+    "section": "session",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessNoInitSaltNa": {
+   "value": 0.6545121073716514,
+   "tex": "0.65",
+   "source": {
+    "definition": "R2 of NaHCO3, No EDS init (abl_noinit), days held out",
+    "section": "session",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessNoInitSaltCa": {
+   "value": 0.6800222174598384,
+   "tex": "0.68",
+   "source": {
+    "definition": "R2 of CaCl2, No EDS init (abl_noinit), days held out",
+    "section": "session",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessNoInitSaltMg": {
+   "value": 0.28375284791050204,
+   "tex": "0.28",
+   "source": {
+    "definition": "R2 of MgSO4, No EDS init (abl_noinit), days held out",
+    "section": "session",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ]
+   }
+  },
+  "SessNoSem": {
+   "value": 0.544803355851004,
+   "tex": "0.545",
+   "source": {
+    "definition": "No SEM branch (abl_nosem), days held out: 7-element mean R2, pooled",
+    "section": "session",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessDNoSem": {
+   "value": 0.026377400399149376,
+   "tex": "+0.026 [0.006, 0.051]",
+   "source": {
+    "definition": "7-element mean R2, days held out: full model minus No SEM branch (abl_nosem)",
+    "section": "session",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4",
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessNoSemSeeds": {
+   "value": 3,
+   "tex": "3",
+   "source": {
+    "definition": "seed runs of No SEM branch (abl_nosem) on the session split",
+    "section": "session",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessNoSemSaltNa": {
+   "value": 0.6992425917824794,
+   "tex": "0.70",
+   "source": {
+    "definition": "R2 of NaHCO3, No SEM branch (abl_nosem), days held out",
+    "section": "session",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessNoSemSaltCa": {
+   "value": 0.6281525870228694,
+   "tex": "0.63",
+   "source": {
+    "definition": "R2 of CaCl2, No SEM branch (abl_nosem), days held out",
+    "section": "session",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessNoSemSaltMg": {
+   "value": 0.38791513121700794,
+   "tex": "0.39",
+   "source": {
+    "definition": "R2 of MgSO4, No SEM branch (abl_nosem), days held out",
+    "section": "session",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ]
+   }
+  },
+  "SessBest": {
+   "value": 0.5375850046949081,
+   "tex": "0.538",
+   "source": {
+    "definition": "highest 7-element mean R2 of the 11 baselines, days held out (EfficientNetV2-S)",
+    "section": "session",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ]
+   }
+  },
+  "SessBestName": {
+   "value": "EfficientNetV2-S",
+   "tex": "EfficientNetV2-S",
+   "source": {
+    "definition": "baseline with the highest 7-element mean R2, days held out",
+    "section": "session"
+   }
+  },
+  "SessBaseLo": {
+   "value": -0.9862446082136913,
+   "tex": "$-$0.986",
+   "source": {
+    "definition": "lowest 7-element mean R2 of the baselines, days held out",
+    "section": "session"
+   }
+  },
+  "SessBaseHi": {
+   "value": 0.5367716142353259,
+   "tex": "0.537",
+   "source": {
+    "definition": "second-highest 7-element mean R2 of the baselines, days held out (ConvNeXt-T; the highest is SessBest)",
+    "section": "session"
+   }
+  },
+  "SessDRange": {
+   "value": [
+    0.0335957515552453,
+    1.5574253644638447
+   ],
+   "tex": "0.03 to 1.56",
+   "source": {
+    "definition": "range over the baselines of (full model minus baseline), 7-element mean R2, days held out",
+    "section": "session"
+   }
+  },
+  "SessDWorst": {
+   "value": 1.5574253644638447,
+   "tex": "+1.557 [0.225, 4.130]",
+   "source": {
+    "definition": "full model minus the baseline with the largest difference (EfficientNet-B4)",
+    "section": "session"
+   }
+  },
+  "SessNsig": {
+   "value": 8,
+   "tex": "8",
+   "source": {
+    "definition": "baselines whose interval of (full model minus baseline) lies above 0",
+    "section": "session"
+   }
+  },
+  "SessNbase": {
+   "value": 11,
+   "tex": "11",
+   "source": {
+    "definition": "number of baselines on the session split",
+    "section": "session"
+   }
+  },
+  "SessGainBest": {
+   "value": 0.0335957515552453,
+   "tex": "0.03",
+   "source": {
+    "definition": "gain in 7-element mean R2, days held out, over the baseline with the highest 7-element mean R2 (EfficientNetV2-S); rounded to two decimals",
+    "section": "session"
+   }
+  },
+  "SessGainConc": {
+   "value": 0.11577866229569705,
+   "tex": "0.12",
+   "source": {
+    "definition": "gain in 7-element mean R2, days held out, over the concentration-loss-only model; rounded to two decimals",
+    "section": "session"
+   }
+  },
+  "SessGainInit": {
+   "value": 0.0771575823887713,
+   "tex": "0.08",
+   "source": {
+    "definition": "gain in 7-element mean R2, days held out, of the EDS-pretrained initialisation (full minus no init); rounded to two decimals",
+    "section": "session"
+   }
+  },
+  "SessGainSteps": {
+   "value": 0.03950029422345869,
+   "tex": "0.04",
+   "source": {
+    "definition": "gain in 7-element mean R2, days held out, of the step losses with the initialisation kept; rounded to two decimals",
+    "section": "session"
+   }
+  }
+ },
+ "data": {
+  "groups": {
+   "Ours (single model)": {
+    "label": "Ours (single model)",
+    "runs": [
+     "main_session_s0",
+     "main_session_s1",
+     "main_session_s2",
+     "main_session_s3",
+     "main_session_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.6004614290909178,
+     "R2_NaHCO3": 0.7266603582198331,
+     "R2_CaCl2": 0.677448673461962,
+     "R2_MgSO4": 0.39727525559095844,
+     "R2_CaMg": 0.5373619645264601,
+     "MAE_mean3": 0.26909984366979744,
+     "MAE_NaHCO3": 0.2436007019633668,
+     "MAE_CaCl2": 0.22679689152259624,
+     "MAE_MgSO4": 0.3369019375234292,
+     "R2_el7": 0.5711807562501534,
+     "MAE_el7": 0.5048942130824281,
+     "R2_C": 0.7271255626923694,
+     "R2_Ca": 0.6772486458362658,
+     "R2_Cl": 0.6771186462364023,
+     "R2_Mg": 0.3970140848674796,
+     "R2_Na": 0.7258813943952711,
+     "R2_O": 0.3968330903844253,
+     "R2_S": 0.3970438693388597
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.6126342582620815,
+      0.5971325409323499,
+      0.5875248679671013,
+      0.6206137842072814,
+      0.5844016940857752
+     ],
+     "R2_NaHCO3": [
+      0.7447114782436854,
+      0.6896656583668559,
+      0.7340372825551558,
+      0.7544160760294322,
+      0.7104712959040365
+     ],
+     "R2_CaCl2": [
+      0.6775919007608737,
+      0.6863554858466863,
+      0.6789193524951871,
+      0.690338064741921,
+      0.6540385634651422
+     ],
+     "R2_MgSO4": [
+      0.4155993957816855,
+      0.4153764785835078,
+      0.34961796885096097,
+      0.4170872118504908,
+      0.38869522288814706
+     ],
+     "R2_CaMg": [
+      0.5465956482712796,
+      0.550865982215097,
+      0.514268660673074,
+      0.5537126382962059,
+      0.5213668931766446
+     ],
+     "MAE_mean3": [
+      0.2632881134696036,
+      0.26955567258381485,
+      0.270999702635625,
+      0.26480465954400617,
+      0.2768510701159374
+     ],
+     "MAE_NaHCO3": [
+      0.23859160422964273,
+      0.25438781243830055,
+      0.23326646632915438,
+      0.24115728683238924,
+      0.2506003399873472
+     ],
+     "MAE_CaCl2": [
+      0.23046129360047998,
+      0.22123729404170153,
+      0.22401659257493736,
+      0.22100287825262327,
+      0.23726639914323913
+     ],
+     "MAE_MgSO4": [
+      0.32081144257868816,
+      0.3330419112714425,
+      0.35571604900278325,
+      0.33225381354700606,
+      0.3426864712172259
+     ],
+     "R2_el7": [
+      0.5834655894204824,
+      0.5714418189296772,
+      0.55185071922206,
+      0.5927391432005741,
+      0.556406510477973
+     ],
+     "MAE_el7": [
+      0.4987142422695318,
+      0.49543817512637667,
+      0.5194024919025682,
+      0.49767206749105464,
+      0.5132440886226097
+     ],
+     "R2_C": [
+      0.7476804329256674,
+      0.6867574434592887,
+      0.7332306121291966,
+      0.7556450014977119,
+      0.7123143234499825
+     ],
+     "R2_Ca": [
+      0.682495545604114,
+      0.6863373824404733,
+      0.6782147047112456,
+      0.6905015241257131,
+      0.6486940722997834
+     ],
+     "R2_Cl": [
+      0.6721947621867194,
+      0.6858422336236655,
+      0.6791779973588354,
+      0.6897117780904127,
+      0.6586664599223784
+     ],
+     "R2_Mg": [
+      0.4150336981202105,
+      0.4142979823693318,
+      0.349679653133662,
+      0.41865270964430523,
+      0.38740638106988856
+     ],
+     "R2_Na": [
+      0.7415204254552772,
+      0.6921210072454522,
+      0.7345245075857065,
+      0.7527830739769666,
+      0.7084579577129527
+     ],
+     "R2_O": [
+      0.40941677190172554,
+      0.4188202268269309,
+      0.33929161278250863,
+      0.42670119736630086,
+      0.38993564304466055
+     ],
+     "R2_S": [
+      0.4159174897496636,
+      0.4159164565425977,
+      0.3488359468532649,
+      0.4151787177026076,
+      0.3893707358461648
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7688654353562006,
+     "within_one_class": 1.0,
+     "MAE_mgL": 46.462894855605576
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.621489857810965,
+     "R2_NaHCO3": 0.7363467609543386,
+     "R2_CaCl2": 0.7072230575240707,
+     "R2_MgSO4": 0.42089975495448584,
+     "R2_CaMg": 0.5640614062392783,
+     "MAE_mean3": 0.2619712250056557,
+     "MAE_NaHCO3": 0.23857145958179557,
+     "MAE_CaCl2": 0.21695005593325042,
+     "MAE_MgSO4": 0.3303921595019211,
+     "R2_el7": 0.5919498953373926,
+     "MAE_el7": 0.49213114136172126,
+     "R2_C": 0.7372224893972265,
+     "R2_Ca": 0.7068121855605032,
+     "R2_Cl": 0.7074633357726372,
+     "R2_Mg": 0.4206510113520825,
+     "R2_Na": 0.7354197135853717,
+     "R2_O": 0.4150290964879657,
+     "R2_S": 0.421051435205962
+    }
+   },
+   "ResNet-50": {
+    "label": "ResNet-50",
+    "runs": [
+     "base_sess_resnet50_s0",
+     "base_sess_resnet50_s1",
+     "base_sess_resnet50_s2",
+     "base_sess_resnet50_s3",
+     "base_sess_resnet50_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.48561548552321154,
+     "R2_NaHCO3": 0.6116842106840513,
+     "R2_CaCl2": 0.4862922502842396,
+     "R2_MgSO4": 0.3588699956013436,
+     "R2_CaMg": 0.4225811229427917,
+     "MAE_mean3": 0.3154105008382386,
+     "MAE_NaHCO3": 0.30931689665311246,
+     "MAE_CaCl2": 0.2995844307235175,
+     "MAE_MgSO4": 0.33733017513808605,
+     "R2_el7": 0.45375628583208644,
+     "MAE_el7": 0.5877247518294271,
+     "R2_C": 0.6104600439855061,
+     "R2_Ca": 0.48301907617459083,
+     "R2_Cl": 0.4886274547232089,
+     "R2_Mg": 0.3582504724712754,
+     "R2_Na": 0.6122045198347061,
+     "R2_O": 0.26536116328418036,
+     "R2_S": 0.35837127035113747
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.461692480073509,
+      0.4683020433675574,
+      0.49781571900677096,
+      0.5196156204308873,
+      0.480651564737333
+     ],
+     "R2_NaHCO3": [
+      0.5588796748794226,
+      0.6050670065041145,
+      0.6221523883715834,
+      0.642546105407574,
+      0.6297758782575624
+     ],
+     "R2_CaCl2": [
+      0.4472879274671523,
+      0.4423535915637583,
+      0.5424537164150317,
+      0.5453461188509696,
+      0.45401989712428636
+     ],
+     "R2_MgSO4": [
+      0.37890983787395227,
+      0.3574855320347994,
+      0.328841052233698,
+      0.37095463703411835,
+      0.35815891883015005
+     ],
+     "R2_CaMg": [
+      0.4130988826705523,
+      0.39991956179927884,
+      0.43564738432436484,
+      0.458150377942544,
+      0.4060894079772182
+     ],
+     "MAE_mean3": [
+      0.3231739461579235,
+      0.3223062810293917,
+      0.31288621014372336,
+      0.3035406299269609,
+      0.3151454369331937
+     ],
+     "MAE_NaHCO3": [
+      0.3276355892498449,
+      0.32005107642635505,
+      0.30747771251327444,
+      0.2952324371381926,
+      0.29618766793789525
+     ],
+     "MAE_CaCl2": [
+      0.3073267192041654,
+      0.31561212410712935,
+      0.2836224152890862,
+      0.27964415532932435,
+      0.3117167396878819
+     ],
+     "MAE_MgSO4": [
+      0.33455953001976013,
+      0.33125564255469075,
+      0.34755850262880955,
+      0.3357452973133656,
+      0.337531903173804
+     ],
+     "R2_el7": [
+      0.43394698954878747,
+      0.4341953642533754,
+      0.4629443342587738,
+      0.49001890626551287,
+      0.44767583483398266
+     ],
+     "MAE_el7": [
+      0.5948152618501666,
+      0.6028611691007962,
+      0.5871433731725968,
+      0.5618791332053455,
+      0.5919248218182299
+     ],
+     "R2_C": [
+      0.5624075861663962,
+      0.6037747137857168,
+      0.6192500772026825,
+      0.6354392885868325,
+      0.6314285541859025
+     ],
+     "R2_Ca": [
+      0.4340797953666584,
+      0.4372016273886494,
+      0.540826596612558,
+      0.5403727011197987,
+      0.4626146603852894
+     ],
+     "R2_Cl": [
+      0.4596075212195705,
+      0.4467688155873649,
+      0.5428778942613349,
+      0.5494647747244683,
+      0.44441826782330573
+     ],
+     "R2_Mg": [
+      0.3758006093279085,
+      0.3594237922272213,
+      0.33273426525627636,
+      0.3721474080853395,
+      0.3511462874596314
+     ],
+     "R2_Na": [
+      0.5546308612455746,
+      0.6055512276416478,
+      0.6243967284089773,
+      0.6491113606949512,
+      0.6273324211823794
+     ],
+     "R2_O": [
+      0.2698550990032771,
+      0.23227748731588693,
+      0.256779730167769,
+      0.31510619844363275,
+      0.252787301490336
+     ],
+     "R2_S": [
+      0.38124745451212716,
+      0.3543698858271406,
+      0.32374504790181813,
+      0.36849061220356716,
+      0.36400335131103445
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7356200527704486,
+     "within_one_class": 0.9957783641160951,
+     "MAE_mgL": 54.12740956368767
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.508535796261171,
+     "R2_NaHCO3": 0.6235218166225152,
+     "R2_CaCl2": 0.516469552211374,
+     "R2_MgSO4": 0.3856160199496238,
+     "R2_CaMg": 0.4510427860804989,
+     "MAE_mean3": 0.30797636118392313,
+     "MAE_NaHCO3": 0.3041587812133074,
+     "MAE_CaCl2": 0.2914547995401248,
+     "MAE_MgSO4": 0.3283155027983372,
+     "R2_el7": 0.47707743645630557,
+     "MAE_el7": 0.5725061848484433,
+     "R2_C": 0.6222137429163821,
+     "R2_Ca": 0.5136193819220516,
+     "R2_Cl": 0.51916026278426,
+     "R2_Mg": 0.3856440356022909,
+     "R2_Na": 0.6246773105501673,
+     "R2_O": 0.28884173007560243,
+     "R2_S": 0.38538559134338424
+    },
+    "net": "resnet50",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.11742447041806697,
+      "ci95": [
+       0.06838122976249328,
+       0.17002509796550525
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.11484594356770628,
+      "ci95": [
+       0.07063117516555469,
+       0.16371531881580126
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.11478084158366841,
+      "ci95": [
+       0.053089596772019645,
+       0.18264477033463639
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.11497614753578178,
+      "ci95": [
+       0.07445382461390238,
+       0.1593306970149433
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.1911564231777224,
+      "ci95": [
+       0.11198894943633357,
+       0.2833443053089646
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.03840525998961486,
+      "ci95": [
+       -0.053023296099825944,
+       0.1288279391862722
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "ResNet-101": {
+    "label": "ResNet-101",
+    "runs": [
+     "base_sess_resnet101_s0",
+     "base_sess_resnet101_s1",
+     "base_sess_resnet101_s2",
+     "base_sess_resnet101_s3",
+     "base_sess_resnet101_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5112734584888999,
+     "R2_NaHCO3": 0.6297669939203716,
+     "R2_CaCl2": 0.5829363363461393,
+     "R2_MgSO4": 0.32111704520018874,
+     "R2_CaMg": 0.45202669077316404,
+     "MAE_mean3": 0.3053149315748911,
+     "MAE_NaHCO3": 0.30114870039171154,
+     "MAE_CaCl2": 0.2637824051927451,
+     "MAE_MgSO4": 0.35101368914021663,
+     "R2_el7": 0.47529355548149005,
+     "MAE_el7": 0.5696716094933677,
+     "R2_C": 0.6302059613718027,
+     "R2_Ca": 0.5821420453348379,
+     "R2_Cl": 0.5832924435395543,
+     "R2_Mg": 0.32201215528443927,
+     "R2_Na": 0.6290276311782461,
+     "R2_O": 0.2605116456168536,
+     "R2_S": 0.31986300604469625
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4983482835480861,
+      0.5013782482024167,
+      0.5197434376684668,
+      0.5016628994522269,
+      0.5352344235733032
+     ],
+     "R2_NaHCO3": [
+      0.6053673874870034,
+      0.6235424371764762,
+      0.6240837062821407,
+      0.6517539150738756,
+      0.6440875235823624
+     ],
+     "R2_CaCl2": [
+      0.55789366840888,
+      0.5542217473286548,
+      0.6107514405498099,
+      0.5601307717946731,
+      0.6316840536486787
+     ],
+     "R2_MgSO4": [
+      0.3317837947483747,
+      0.32637056010211907,
+      0.32439516617344966,
+      0.2931040114881319,
+      0.3299316934888684
+     ],
+     "R2_CaMg": [
+      0.44483873157862736,
+      0.44029615371538694,
+      0.4675733033616298,
+      0.4266173916414025,
+      0.4808078735687736
+     ],
+     "MAE_mean3": [
+      0.3106767856823109,
+      0.3064689939233852,
+      0.3047481309376795,
+      0.3110387720292141,
+      0.2936419753018658
+     ],
+     "MAE_NaHCO3": [
+      0.32161034219025936,
+      0.30011549812193594,
+      0.29998369125703395,
+      0.2941475931682813,
+      0.2898863772210471
+     ],
+     "MAE_CaCl2": [
+      0.2641696866238023,
+      0.26921456682650585,
+      0.26406521328520965,
+      0.27516167703278777,
+      0.24630088219541987
+     ],
+     "MAE_MgSO4": [
+      0.3462503282328709,
+      0.3500769168217138,
+      0.35019548827079483,
+      0.3638070458865732,
+      0.3447386664891306
+     ],
+     "R2_el7": [
+      0.4545978165133813,
+      0.4664069534716853,
+      0.4812973633715793,
+      0.473653941067579,
+      0.5005117029832253
+     ],
+     "MAE_el7": [
+      0.5871653649836632,
+      0.5705271609944754,
+      0.5734297013197401,
+      0.5710829015143,
+      0.54615291865466
+     ],
+     "R2_C": [
+      0.6038272125092652,
+      0.6225238984416347,
+      0.6265311096642,
+      0.6537216846043479,
+      0.6444259016395659
+     ],
+     "R2_Ca": [
+      0.5574023080690851,
+      0.5516540057529444,
+      0.6099078716009501,
+      0.5619827940521991,
+      0.6297632471990111
+     ],
+     "R2_Cl": [
+      0.5580285279119384,
+      0.5561797447638541,
+      0.6111429170650979,
+      0.5579911544821019,
+      0.6331198734747796
+     ],
+     "R2_Mg": [
+      0.33249684263482937,
+      0.32360227535489194,
+      0.3287138910469415,
+      0.29517349070080345,
+      0.3300742766847302
+     ],
+     "R2_Na": [
+      0.6066248823617019,
+      0.6242760824203542,
+      0.6213391571220275,
+      0.6495603058386243,
+      0.6433377281485224
+     ],
+     "R2_O": [
+      0.19306589666348362,
+      0.25776549745572164,
+      0.2518889465566684,
+      0.3064834734145737,
+      0.29335441399382045
+     ],
+     "R2_S": [
+      0.3307390454433652,
+      0.3288471701123963,
+      0.31955765054516994,
+      0.2906646843804025,
+      0.3295064797421473
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7124010554089711,
+     "within_one_class": 0.9994722955145118,
+     "MAE_mgL": 51.69869149320452
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5410323704968624,
+     "R2_NaHCO3": 0.6497647036074836,
+     "R2_CaCl2": 0.6195189149179494,
+     "R2_MgSO4": 0.35381349296515396,
+     "R2_CaMg": 0.4866662039415517,
+     "MAE_mean3": 0.2953927720180182,
+     "MAE_NaHCO3": 0.29414086078433693,
+     "MAE_CaCl2": 0.2507394671754662,
+     "MAE_MgSO4": 0.34129798809425155,
+     "R2_el7": 0.5054110716604144,
+     "MAE_el7": 0.5507471095423765,
+     "R2_C": 0.6500371382576408,
+     "R2_Ca": 0.6185856249055175,
+     "R2_Cl": 0.6203760602710575,
+     "R2_Mg": 0.3543424213921672,
+     "R2_Na": 0.649444749170488,
+     "R2_O": 0.29189236461755863,
+     "R2_S": 0.3531991430084721
+    },
+    "net": "resnet101",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.09588720076866336,
+      "ci95": [
+       0.045072519667883976,
+       0.14553846230122366
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.08918797060201789,
+      "ci95": [
+       0.04724518869962014,
+       0.13548494087414498
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.08533527375329608,
+      "ci95": [
+       0.029853443281377224,
+       0.14586773252493193
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.09689336429946149,
+      "ci95": [
+       0.06122891325331198,
+       0.1357324523707814
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.09451233711582274,
+      "ci95": [
+       0.042976374072605704,
+       0.15912647722485668
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.0761582103907697,
+      "ci95": [
+       -0.020570279916654163,
+       0.16981979352827387
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "DenseNet-121": {
+    "label": "DenseNet-121",
+    "runs": [
+     "base_sess_densenet121_s0",
+     "base_sess_densenet121_s1",
+     "base_sess_densenet121_s2",
+     "base_sess_densenet121_s3",
+     "base_sess_densenet121_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.4911279335395077,
+     "R2_NaHCO3": 0.5784536646153315,
+     "R2_CaCl2": 0.562972794043867,
+     "R2_MgSO4": 0.3319573419593242,
+     "R2_CaMg": 0.4474650680015956,
+     "MAE_mean3": 0.3153156361877657,
+     "MAE_NaHCO3": 0.3220513384543497,
+     "MAE_CaCl2": 0.2763398512529509,
+     "MAE_MgSO4": 0.34755571885599623,
+     "R2_el7": 0.45044182784080566,
+     "MAE_el7": 0.5966808115137419,
+     "R2_C": 0.5726673443051575,
+     "R2_Ca": 0.5520564408755109,
+     "R2_Cl": 0.5694169673423766,
+     "R2_Mg": 0.32917800875374703,
+     "R2_Na": 0.581001067073969,
+     "R2_O": 0.21916858510287707,
+     "R2_S": 0.3296043814320017
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5163202442578471,
+      0.4890570942727582,
+      0.5063891279140638,
+      0.44826191455551134,
+      0.4956112866973578
+     ],
+     "R2_NaHCO3": [
+      0.6095213756642579,
+      0.6106069816648478,
+      0.6214915303595535,
+      0.4865913723365254,
+      0.5640570630514732
+     ],
+     "R2_CaCl2": [
+      0.6011746935356013,
+      0.5236749018418794,
+      0.5881985062562743,
+      0.49823015204196874,
+      0.6035857165436116
+     ],
+     "R2_MgSO4": [
+      0.3382646635736818,
+      0.33288939931154726,
+      0.3094773471263633,
+      0.35996421928804,
+      0.3191910804969885
+     ],
+     "R2_CaMg": [
+      0.46971967855464153,
+      0.4282821505767133,
+      0.44883792669131883,
+      0.4290971856650044,
+      0.46138839852030006
+     ],
+     "MAE_mean3": [
+      0.30540104186786515,
+      0.31945052866151485,
+      0.30939826387633546,
+      0.33220169271883887,
+      0.31012665381427384
+     ],
+     "MAE_NaHCO3": [
+      0.30765111217555396,
+      0.3077700394439194,
+      0.3064441623505313,
+      0.3593267968273414,
+      0.3290645814744023
+     ],
+     "MAE_CaCl2": [
+      0.25822248016938687,
+      0.28849283175292306,
+      0.2678212648488601,
+      0.3027844060222203,
+      0.2643782734713642
+     ],
+     "MAE_MgSO4": [
+      0.3503295332586545,
+      0.36208871478770216,
+      0.3539293644296148,
+      0.3344938753069548,
+      0.336937106497055
+     ],
+     "R2_el7": [
+      0.4757731995073673,
+      0.4475480250401171,
+      0.469219946514345,
+      0.4072939516171793,
+      0.4523740165250198
+     ],
+     "MAE_el7": [
+      0.5823035905754795,
+      0.6126220298406542,
+      0.5823772474365148,
+      0.6187138564286482,
+      0.5873873332874127
+     ],
+     "R2_C": [
+      0.6110418718937307,
+      0.5963893046142896,
+      0.6065400184779342,
+      0.48829500536387094,
+      0.5610705211759623
+     ],
+     "R2_Ca": [
+      0.5933221470832974,
+      0.526448621781379,
+      0.5718113359534109,
+      0.49328806123581315,
+      0.5754120383236537
+     ],
+     "R2_Cl": [
+      0.606783184849106,
+      0.5174625149811469,
+      0.5978932796531498,
+      0.49961401432625785,
+      0.6253318429022221
+     ],
+     "R2_Mg": [
+      0.34611327656724666,
+      0.3206328609877027,
+      0.3089056482525052,
+      0.34830158275011347,
+      0.3219366752111672
+     ],
+     "R2_Na": [
+      0.606619683634644,
+      0.6216137509764225,
+      0.6320769534963984,
+      0.48119027411224113,
+      0.5635046731501393
+     ],
+     "R2_O": [
+      0.23944674541909639,
+      0.20904926871249707,
+      0.2620543743930883,
+      0.17587185369607616,
+      0.2094206832936274
+     ],
+     "R2_S": [
+      0.3270854871044494,
+      0.34123985322738193,
+      0.3052580153739285,
+      0.36449686983588203,
+      0.30994168161836666
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7113456464379947,
+     "within_one_class": 0.9963060686015831,
+     "MAE_mgL": 53.17472477640515
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5142611778110703,
+     "R2_NaHCO3": 0.590970898302112,
+     "R2_CaCl2": 0.5906554727025184,
+     "R2_MgSO4": 0.3611571624285804,
+     "R2_CaMg": 0.4759063175655494,
+     "MAE_mean3": 0.30851454402966355,
+     "MAE_NaHCO3": 0.3169335895603754,
+     "MAE_CaCl2": 0.2695095580769086,
+     "MAE_MgSO4": 0.3391004844517067,
+     "R2_el7": 0.4756352527982287,
+     "MAE_el7": 0.5846289005541954,
+     "R2_C": 0.5854180847552365,
+     "R2_Ca": 0.5799892861029969,
+     "R2_Cl": 0.6001318326429222,
+     "R2_Mg": 0.3621494681379316,
+     "R2_Na": 0.5956529692301283,
+     "R2_O": 0.2466161392209094,
+     "R2_S": 0.3594889894974759
+    },
+    "net": "densenet121",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.12073892840934775,
+      "ci95": [
+       0.07674483039333736,
+       0.17313598489770993
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.10933349555141014,
+      "ci95": [
+       0.06706671597074967,
+       0.15864855143681247
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.08989689652486454,
+      "ci95": [
+       0.030698129964967964,
+       0.1533999468899854
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.14820669360450156,
+      "ci95": [
+       0.10011408237148056,
+       0.20017629243411128
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.114475879418095,
+      "ci95": [
+       0.042841155010784865,
+       0.1935166721370222
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.06531791363163425,
+      "ci95": [
+       -0.027439159739040975,
+       0.15650766084296497
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "RegNetY-3.2GF": {
+    "label": "RegNetY-3.2GF",
+    "runs": [
+     "base_sess_regnety_032_s0",
+     "base_sess_regnety_032_s1",
+     "base_sess_regnety_032_s2",
+     "base_sess_regnety_032_s3",
+     "base_sess_regnety_032_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.4680226212537041,
+     "R2_NaHCO3": 0.6098172525333846,
+     "R2_CaCl2": 0.4919157177353505,
+     "R2_MgSO4": 0.3023348934923773,
+     "R2_CaMg": 0.3971253056138639,
+     "MAE_mean3": 0.3192701907302584,
+     "MAE_NaHCO3": 0.3112797841469027,
+     "MAE_CaCl2": 0.29325447040057123,
+     "MAE_MgSO4": 0.3532763176433015,
+     "R2_el7": 0.430851382851628,
+     "MAE_el7": 0.6008637550548478,
+     "R2_C": 0.6086087072195193,
+     "R2_Ca": 0.49053518236409666,
+     "R2_Cl": 0.49217097946759136,
+     "R2_Mg": 0.30335892439612017,
+     "R2_Na": 0.6101610459677648,
+     "R2_O": 0.21106168942200648,
+     "R2_S": 0.30006315112429716
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4749502231773259,
+      0.39399735545485354,
+      0.4754653177548083,
+      0.49875621447122526,
+      0.4969439954103074
+     ],
+     "R2_NaHCO3": [
+      0.6272597964961407,
+      0.512221203980282,
+      0.5880823262653485,
+      0.6750216756785282,
+      0.646501260246623
+     ],
+     "R2_CaCl2": [
+      0.4620980353596015,
+      0.4285234889431825,
+      0.5423778532830074,
+      0.5267394110535311,
+      0.4998398000374301
+     ],
+     "R2_MgSO4": [
+      0.3354928376762355,
+      0.24124737344109615,
+      0.29593577371606905,
+      0.29450755668161666,
+      0.34449092594686914
+     ],
+     "R2_CaMg": [
+      0.3987954365179185,
+      0.3348854311921393,
+      0.4191568134995382,
+      0.41062348386757386,
+      0.42216536299214963
+     ],
+     "MAE_mean3": [
+      0.31578055912712316,
+      0.34589526429444734,
+      0.3161154626463208,
+      0.3101888814303785,
+      0.30837078615302255
+     ],
+     "MAE_NaHCO3": [
+      0.3077278442700494,
+      0.3529572348874603,
+      0.3147588366726143,
+      0.2867409319550507,
+      0.29421407294933904
+     ],
+     "MAE_CaCl2": [
+      0.2987146920138739,
+      0.31399337990617376,
+      0.2805051575549989,
+      0.28630220087977387,
+      0.28675692164803557
+     ],
+     "MAE_MgSO4": [
+      0.34089914109744623,
+      0.370735178089708,
+      0.35308239371134925,
+      0.3575235114563109,
+      0.3441413638616929
+     ],
+     "R2_el7": [
+      0.4437902701647971,
+      0.3527576304105914,
+      0.4339732917151248,
+      0.4604708182151837,
+      0.4632649037524431
+     ],
+     "MAE_el7": [
+      0.5894639754672794,
+      0.6437436447384399,
+      0.5999497001659992,
+      0.5897783689843993,
+      0.581383085918121
+     ],
+     "R2_C": [
+      0.6291010857974643,
+      0.5132319623057239,
+      0.5912152336921305,
+      0.6706199543890212,
+      0.6388752999132568
+     ],
+     "R2_Ca": [
+      0.46069488796235036,
+      0.4228957925841196,
+      0.5445683651020072,
+      0.5227437963004207,
+      0.5017730698715853
+     ],
+     "R2_Cl": [
+      0.462461156592625,
+      0.43280741757048014,
+      0.5393064213786165,
+      0.5292660594119452,
+      0.49701384238429
+     ],
+     "R2_Mg": [
+      0.33380049336103923,
+      0.24733437302228567,
+      0.30040236872507464,
+      0.2913185951277393,
+      0.3439387917444622
+     ],
+     "R2_Na": [
+      0.6246319791447095,
+      0.5105428910435579,
+      0.5843188568933126,
+      0.678059145969895,
+      0.6532523567873489
+     ],
+     "R2_O": [
+      0.25979749528913576,
+      0.10849135152554512,
+      0.1882671527186981,
+      0.23499138419922605,
+      0.26376106337742744
+     ],
+     "R2_S": [
+      0.33604479300625534,
+      0.23399962482242753,
+      0.2897346434960336,
+      0.2962967921080387,
+      0.3442399021887307
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7139841688654354,
+     "within_one_class": 0.9989445910290238,
+     "MAE_mgL": 54.74933409493076
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.490075274728107,
+     "R2_NaHCO3": 0.6253225931394959,
+     "R2_CaCl2": 0.5199870678179627,
+     "R2_MgSO4": 0.32491616322686245,
+     "R2_CaMg": 0.42245161552241256,
+     "MAE_mean3": 0.3126048932866035,
+     "MAE_NaHCO3": 0.3076851474027835,
+     "MAE_CaCl2": 0.2840773786749879,
+     "MAE_MgSO4": 0.34605215378203913,
+     "R2_el7": 0.45372098907950603,
+     "MAE_el7": 0.5890270250363928,
+     "R2_C": 0.6241420005446706,
+     "R2_Ca": 0.5196132633056043,
+     "R2_Cl": 0.520152930255072,
+     "R2_Mg": 0.3268187911230752,
+     "R2_Na": 0.6263208481068101,
+     "R2_O": 0.23624867957647877,
+     "R2_S": 0.32275041064483123
+    },
+    "net": "regnety_032",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.14032937339852541,
+      "ci95": [
+       0.09106391815498316,
+       0.19182896503781788
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.13243880783721373,
+      "ci95": [
+       0.08630272531192305,
+       0.1855725181460282
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.14023665891259623,
+      "ci95": [
+       0.0674957687608147,
+       0.21579688795075366
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.11684310568644851,
+      "ci95": [
+       0.07766374762051038,
+       0.1550439741591675
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.18553295572661155,
+      "ci95": [
+       0.08742904790528913,
+       0.2970517475293279
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.09494036209858114,
+      "ci95": [
+       -0.006198975257761096,
+       0.19601517351512754
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "EfficientNet-B4": {
+    "label": "EfficientNet-B4",
+    "runs": [
+     "base_sess_efficientnet_b4_s0",
+     "base_sess_efficientnet_b4_s1",
+     "base_sess_efficientnet_b4_s2",
+     "base_sess_efficientnet_b4_s3",
+     "base_sess_efficientnet_b4_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": -1.0542679234027141,
+     "R2_NaHCO3": 0.5759322265256843,
+     "R2_CaCl2": -1.5405659854362763,
+     "R2_MgSO4": -2.19817001129755,
+     "R2_CaMg": -1.8693679983669131,
+     "MAE_mean3": 0.3467552144352343,
+     "MAE_NaHCO3": 0.29178841559899515,
+     "MAE_CaCl2": 0.31761247761016786,
+     "MAE_MgSO4": 0.43086475009653996,
+     "R2_el7": -0.9862446082136913,
+     "MAE_el7": 0.6311453429856393,
+     "R2_C": 0.393353978282761,
+     "R2_Ca": -1.2712842955903154,
+     "R2_Cl": -2.1578382200766866,
+     "R2_Mg": -2.16005041088352,
+     "R2_Na": 0.5563946509896462,
+     "R2_O": 0.11379048846797672,
+     "R2_S": -2.378078448685699
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4524101686433631,
+      0.3925001731111461,
+      0.4654590533239719,
+      0.4539864140690281,
+      -7.035695426161079
+     ],
+     "R2_NaHCO3": [
+      0.6730723402163461,
+      0.673922442517239,
+      0.6653923724944367,
+      0.6345572484160702,
+      0.23271672898432993
+     ],
+     "R2_CaCl2": [
+      0.5171196635281523,
+      0.33333980635944116,
+      0.5264834233528477,
+      0.5374531024721867,
+      -9.61722592289401
+     ],
+     "R2_MgSO4": [
+      0.1670385021855909,
+      0.1702382704567582,
+      0.20450136412463116,
+      0.18994889131882742,
+      -11.722577084573558
+     ],
+     "R2_CaMg": [
+      0.3420790828568716,
+      0.2517890384080997,
+      0.36549239373873943,
+      0.36370099689550706,
+      -10.669901503733783
+     ],
+     "MAE_mean3": [
+      0.3138829936243089,
+      0.32356706041459354,
+      0.3164030451232546,
+      0.3166612693245409,
+      0.46326170368947367
+     ],
+     "MAE_NaHCO3": [
+      0.2772634871559596,
+      0.2792047316842469,
+      0.28656645339365683,
+      0.2904762012348326,
+      0.3254312045262797
+     ],
+     "MAE_CaCl2": [
+      0.2706109096632784,
+      0.3062726558041132,
+      0.27827510481459483,
+      0.2780042684644382,
+      0.4548994493044146
+     ],
+     "MAE_MgSO4": [
+      0.39377458405368876,
+      0.3852237937554206,
+      0.38436757716151215,
+      0.38150333827435184,
+      0.6094544572377267
+     ],
+     "R2_el7": [
+      0.4117223331067847,
+      0.3313209770925725,
+      0.41957910770622087,
+      0.40825649415879367,
+      -6.502101953132828
+     ],
+     "MAE_el7": [
+      0.5850678393403135,
+      0.6015242555210648,
+      0.5984563716415904,
+      0.5979762904899236,
+      0.7727019579353037
+     ],
+     "R2_C": [
+      0.6548413947812928,
+      0.6804008461856861,
+      0.6663843370013859,
+      0.6138389011829601,
+      -0.6486955877375198
+     ],
+     "R2_Ca": [
+      0.5007392421314976,
+      0.11403385082121897,
+      0.5036774235702288,
+      0.503778178008403,
+      -7.978650172482926
+     ],
+     "R2_Cl": [
+      0.521056590858529,
+      0.43010004896814724,
+      0.5392650913782857,
+      0.5600560920481243,
+      -12.839668923636518
+     ],
+     "R2_Mg": [
+      0.1614485847940118,
+      0.12128856481644112,
+      0.19653407980281812,
+      0.20114800148525713,
+      -11.480671285316127
+     ],
+     "R2_Na": [
+      0.6699107620818225,
+      0.6303646291533682,
+      0.6512799491169252,
+      0.645708727570516,
+      0.18470918702559924
+     ],
+     "R2_O": [
+      0.21428165239205121,
+      0.16596898491124168,
+      0.18429142276725563,
+      0.16697651722413442,
+      -0.16256613495479932
+     ],
+     "R2_S": [
+      0.15977810470828835,
+      0.1770899147919044,
+      0.19562145030664657,
+      0.1662890415921603,
+      -12.589170754827496
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7361477572559367,
+     "within_one_class": 0.9957783641160951,
+     "MAE_mgL": 63.77785172467151
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.23968777206046457,
+     "R2_NaHCO3": 0.6609364990545381,
+     "R2_CaCl2": 0.3036442345542143,
+     "R2_MgSO4": -0.24551741742735866,
+     "R2_CaMg": 0.029063408563427817,
+     "MAE_mean3": 0.33110222865482536,
+     "MAE_NaHCO3": 0.28317575218023283,
+     "MAE_CaCl2": 0.2920126642432251,
+     "MAE_MgSO4": 0.4181182695410182,
+     "R2_el7": 0.21602289819774265,
+     "MAE_el7": 0.6040875999940102,
+     "R2_C": 0.6366872695823069,
+     "R2_Ca": 0.3395190530011579,
+     "R2_Cl": 0.18954514488649465,
+     "R2_Mg": -0.2343124802538048,
+     "R2_Na": 0.652282952193115,
+     "R2_O": 0.21288215857669301,
+     "R2_S": -0.28444381060176416
+    },
+    "net": "efficientnet_b4",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 1.5574253644638447,
+      "ci95": [
+       0.224645802654254,
+       4.130426757425322
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 1.654729352493632,
+      "ci95": [
+       0.19156075271369274,
+       4.566431755615223
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 2.4067299628933734,
+      "ci95": [
+       0.25464710950059977,
+       6.724231885882464
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.15072813169414878,
+      "ci95": [
+       0.059903147780531664,
+       0.2915964324512157
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 2.2180146588982383,
+      "ci95": [
+       0.18027777145764404,
+       6.193342293950829
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 2.5954452668885084,
+      "ci95": [
+       0.31414207802538846,
+       7.565676361160358
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "EfficientNetV2-S": {
+    "label": "EfficientNetV2-S",
+    "runs": [
+     "base_sess_tf_efficientnetv2_s_s0",
+     "base_sess_tf_efficientnetv2_s_s1",
+     "base_sess_tf_efficientnetv2_s_s2",
+     "base_sess_tf_efficientnetv2_s_s3",
+     "base_sess_tf_efficientnetv2_s_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5757744082016654,
+     "R2_NaHCO3": 0.6741215527043585,
+     "R2_CaCl2": 0.7067792730226419,
+     "R2_MgSO4": 0.34642239887799564,
+     "R2_CaMg": 0.5266008359503187,
+     "MAE_mean3": 0.2746647993068267,
+     "MAE_NaHCO3": 0.26855194304423474,
+     "MAE_CaCl2": 0.21721250550098975,
+     "MAE_MgSO4": 0.33822994937525575,
+     "R2_el7": 0.5375850046949081,
+     "MAE_el7": 0.5181693627997879,
+     "R2_C": 0.669768488954422,
+     "R2_Ca": 0.7064595756864916,
+     "R2_Cl": 0.6998679761670598,
+     "R2_Mg": 0.34093765701679046,
+     "R2_Na": 0.6750034760549208,
+     "R2_O": 0.3240037404402904,
+     "R2_S": 0.3470541185443824
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5566813101002185,
+      0.5847020724614473,
+      0.5803846505754396,
+      0.5851705785105753,
+      0.571933429360646
+     ],
+     "R2_NaHCO3": [
+      0.6786120435110627,
+      0.687069224252574,
+      0.6726910557959018,
+      0.6810271030346011,
+      0.6512083369276527
+     ],
+     "R2_CaCl2": [
+      0.6722339370412587,
+      0.7278722846610356,
+      0.7035375065537175,
+      0.7156989033272616,
+      0.7145537335299361
+     ],
+     "R2_MgSO4": [
+      0.31919794974833404,
+      0.3391647084707323,
+      0.3649253893766997,
+      0.35878572916986307,
+      0.35003821762434906
+     ],
+     "R2_CaMg": [
+      0.49571594339479635,
+      0.5335184965658839,
+      0.5342314479652086,
+      0.5372423162485623,
+      0.5322959755771426
+     ],
+     "MAE_mean3": [
+      0.27943066852912635,
+      0.2721434951536259,
+      0.27554530329943333,
+      0.2700797113128786,
+      0.2761248182390694
+     ],
+     "MAE_NaHCO3": [
+      0.2675883655183233,
+      0.2651947054589329,
+      0.270490708050753,
+      0.26855338669546674,
+      0.27093254949769746
+     ],
+     "MAE_CaCl2": [
+      0.22381113394898286,
+      0.2108954165258634,
+      0.2226446310259736,
+      0.2102149153290449,
+      0.21849643067508384
+     ],
+     "MAE_MgSO4": [
+      0.34689250612007283,
+      0.3403403634760814,
+      0.33350057082157336,
+      0.3314708319141242,
+      0.33894547454442703
+     ],
+     "R2_el7": [
+      0.5234944361611663,
+      0.5412043567016961,
+      0.544800662199717,
+      0.5475530445906512,
+      0.5308725238213101
+     ],
+     "MAE_el7": [
+      0.5208361963034125,
+      0.5217177717698281,
+      0.5164608183870485,
+      0.507122562015187,
+      0.5247094655234635
+     ],
+     "R2_C": [
+      0.68316291971113,
+      0.685843801281792,
+      0.6586714879602082,
+      0.6727124043274977,
+      0.648451831491482
+     ],
+     "R2_Ca": [
+      0.69551785442053,
+      0.718866030321635,
+      0.7028828401760072,
+      0.7160880689177704,
+      0.6989430845965157
+     ],
+     "R2_Cl": [
+      0.6379143082762134,
+      0.7331435851746378,
+      0.6998685849635062,
+      0.7083676739534273,
+      0.7200457284675141
+     ],
+     "R2_Mg": [
+      0.31367796484921673,
+      0.323406620459903,
+      0.34841252268606393,
+      0.3602898769399413,
+      0.3589013001488276
+     ],
+     "R2_Na": [
+      0.670493921920444,
+      0.6851764072442434,
+      0.6839832196620467,
+      0.6865736854582319,
+      0.6487901459896381
+     ],
+     "R2_O": [
+      0.34265558950446384,
+      0.293986562971434,
+      0.3425702330716588,
+      0.3360029254813133,
+      0.30480339117258204
+     ],
+     "R2_S": [
+      0.3210384944461666,
+      0.348007489458228,
+      0.37721574687852866,
+      0.3528366770563769,
+      0.33617218488261147
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7730870712401055,
+     "within_one_class": 1.0,
+     "MAE_mgL": 45.34876248563531
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5865871328969852,
+     "R2_NaHCO3": 0.6798947902392156,
+     "R2_CaCl2": 0.7215863229896367,
+     "R2_MgSO4": 0.3582802854621032,
+     "R2_CaMg": 0.5399333042258699,
+     "MAE_mean3": 0.26999223017073976,
+     "MAE_NaHCO3": 0.26584763213952806,
+     "MAE_CaCl2": 0.21037910228354315,
+     "MAE_MgSO4": 0.333749956089148,
+     "R2_el7": 0.5504136404192849,
+     "MAE_el7": 0.5084744564169447,
+     "R2_C": 0.676775811335844,
+     "R2_Ca": 0.7218586017692827,
+     "R2_Cl": 0.7196908013660306,
+     "R2_Mg": 0.3548377334902435,
+     "R2_Na": 0.6821773498997785,
+     "R2_O": 0.3368786100254275,
+     "R2_S": 0.36067657504838746
+    },
+    "net": "tf_efficientnetv2_s",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.0335957515552453,
+      "ci95": [
+       -0.007939677616158559,
+       0.0760678959635415
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.024687020889252453,
+      "ci95": [
+       -0.015601677079620664,
+       0.06542941801249558
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.010761128576141421,
+      "ci95": [
+       -0.04909347785635661,
+       0.07093086115578758
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.05253880551547463,
+      "ci95": [
+       0.025087367747046372,
+       0.08288885445046175
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": -0.02933059956067985,
+      "ci95": [
+       -0.10108340190892089,
+       0.043892823874451696
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.0508528567129628,
+      "ci95": [
+       -0.04800383699633786,
+       0.13841790424554035
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "ConvNeXt-T": {
+    "label": "ConvNeXt-T",
+    "runs": [
+     "base_sess_convnext_tiny_s0",
+     "base_sess_convnext_tiny_s1",
+     "base_sess_convnext_tiny_s2",
+     "base_sess_convnext_tiny_s3",
+     "base_sess_convnext_tiny_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5666049333886802,
+     "R2_NaHCO3": 0.6241456804305486,
+     "R2_CaCl2": 0.655843048379736,
+     "R2_MgSO4": 0.41982607135575584,
+     "R2_CaMg": 0.5378345598677459,
+     "MAE_mean3": 0.2850272046256296,
+     "MAE_NaHCO3": 0.29690990888348984,
+     "MAE_CaCl2": 0.24277594451224896,
+     "MAE_MgSO4": 0.31539576048115,
+     "R2_el7": 0.5367716142353259,
+     "MAE_el7": 0.5330413893151633,
+     "R2_C": 0.6224649174593895,
+     "R2_Ca": 0.6550363899034786,
+     "R2_Cl": 0.6557038592306235,
+     "R2_Mg": 0.42164563530047994,
+     "R2_Na": 0.625106005256338,
+     "R2_O": 0.36033714557375324,
+     "R2_S": 0.41710734692321855
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5792471975788139,
+      0.5654754603737514,
+      0.5880164775553359,
+      0.5370292365680571,
+      0.5632562948674424
+     ],
+     "R2_NaHCO3": [
+      0.6413660786651671,
+      0.6156648882016547,
+      0.6619586203367898,
+      0.592499710371079,
+      0.609239104578053
+     ],
+     "R2_CaCl2": [
+      0.6840411001907646,
+      0.666028473295295,
+      0.6596641127953058,
+      0.6082588097642248,
+      0.6612227458530899
+     ],
+     "R2_MgSO4": [
+      0.4123344138805104,
+      0.41473301962430453,
+      0.44242669953391234,
+      0.41032918956886755,
+      0.4193070341711844
+     ],
+     "R2_CaMg": [
+      0.5481877570356375,
+      0.5403807464597998,
+      0.5510454061646091,
+      0.5092939996665462,
+      0.5402648900121372
+     ],
+     "MAE_mean3": [
+      0.28258326198830347,
+      0.28535761722841074,
+      0.27611230706948403,
+      0.29362721557719934,
+      0.2874556212647504
+     ],
+     "MAE_NaHCO3": [
+      0.2929475384132843,
+      0.3009504760789997,
+      0.28592543732522346,
+      0.3021264569661863,
+      0.30259963563375547
+     ],
+     "MAE_CaCl2": [
+      0.23304491228667287,
+      0.23545593125524494,
+      0.23991733742263513,
+      0.2641969662071218,
+      0.24126457538957016
+     ],
+     "MAE_MgSO4": [
+      0.32175733526495326,
+      0.31966644435098746,
+      0.3024941464605935,
+      0.31455822355829005,
+      0.31850265277092565
+     ],
+     "R2_el7": [
+      0.5491919542522046,
+      0.5310688407672022,
+      0.5615713982681311,
+      0.5078580522564867,
+      0.5341678256326049
+     ],
+     "MAE_el7": [
+      0.5284798331544663,
+      0.5411801419862926,
+      0.5118106777628457,
+      0.5478255156184699,
+      0.5359107780537423
+     ],
+     "R2_C": [
+      0.6423763589323936,
+      0.6181050523936895,
+      0.659104316933832,
+      0.5875416367351607,
+      0.605197222301872
+     ],
+     "R2_Ca": [
+      0.6824265658874432,
+      0.6675804401767014,
+      0.660016676379267,
+      0.6044706971073674,
+      0.6606875699666138
+     ],
+     "R2_Cl": [
+      0.6848629637286416,
+      0.6635900001023861,
+      0.6581769520250829,
+      0.6108279251384672,
+      0.6610614551585394
+     ],
+     "R2_Mg": [
+      0.41643822379900797,
+      0.41271220936841646,
+      0.4452970249350193,
+      0.4111548072734186,
+      0.42262591112653747
+     ],
+     "R2_Na": [
+      0.6398284296192505,
+      0.6123945076036695,
+      0.6640148508449707,
+      0.5965599712842165,
+      0.6127322669295823
+     ],
+     "R2_O": [
+      0.37096814271217093,
+      0.32726483281183105,
+      0.4058824603078304,
+      0.33589810339119686,
+      0.3616721886457368
+     ],
+     "R2_S": [
+      0.40744299508652393,
+      0.4158348429137214,
+      0.4385075064509152,
+      0.4085532248655792,
+      0.41519816529935305
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7387862796833773,
+     "within_one_class": 1.0,
+     "MAE_mgL": 46.51455777530556
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5786740183514059,
+     "R2_NaHCO3": 0.6298062478133526,
+     "R2_CaCl2": 0.6698184473298465,
+     "R2_MgSO4": 0.43639735991101847,
+     "R2_CaMg": 0.5531079036204325,
+     "MAE_mean3": 0.2815431689759989,
+     "MAE_NaHCO3": 0.2942489097017728,
+     "MAE_CaCl2": 0.2381668110007034,
+     "MAE_MgSO4": 0.31221378622552043,
+     "R2_el7": 0.5493549302463286,
+     "MAE_el7": 0.5266217915260522,
+     "R2_C": 0.6284661797573226,
+     "R2_Ca": 0.6693705982350042,
+     "R2_Cl": 0.6700193029101822,
+     "R2_Mg": 0.4382605631777833,
+     "R2_Na": 0.6310018320145103,
+     "R2_O": 0.3740245868474207,
+     "R2_S": 0.43434144878207737
+    },
+    "net": "convnext_tiny",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.034409142014827476,
+      "ci95": [
+       -0.013398808316501228,
+       0.08105498936659727
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.03385649570223759,
+      "ci95": [
+       -0.010577040572391797,
+       0.07808526110613993
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": -0.000472595341285742,
+      "ci95": [
+       -0.06385262853817827,
+       0.06495839471713105
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.10251467778928447,
+      "ci95": [
+       0.06466623114871384,
+       0.1460859023371871
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.021605625082226076,
+      "ci95": [
+       -0.03747605181809411,
+       0.08254836809546855
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": -0.022550815764797394,
+      "ci95": [
+       -0.11775495522507216,
+       0.06583860661405054
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "ConvNeXt-S": {
+    "label": "ConvNeXt-S",
+    "runs": [
+     "base_sess_convnext_small_s0",
+     "base_sess_convnext_small_s1",
+     "base_sess_convnext_small_s2",
+     "base_sess_convnext_small_s3",
+     "base_sess_convnext_small_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5538123002186061,
+     "R2_NaHCO3": 0.6662013231034973,
+     "R2_CaCl2": 0.6040217889493187,
+     "R2_MgSO4": 0.3912137886030023,
+     "R2_CaMg": 0.4976177887761605,
+     "MAE_mean3": 0.2922240111161033,
+     "MAE_NaHCO3": 0.2918307453944375,
+     "MAE_CaCl2": 0.25729151226599806,
+     "MAE_MgSO4": 0.32754977568787447,
+     "R2_el7": 0.5228103814882492,
+     "MAE_el7": 0.5376704731977888,
+     "R2_C": 0.6663384053743217,
+     "R2_Ca": 0.6034540197429499,
+     "R2_Cl": 0.6029767587470822,
+     "R2_Mg": 0.38807667325873874,
+     "R2_Na": 0.6648760588891165,
+     "R2_O": 0.34106614505512256,
+     "R2_S": 0.3928846093504127
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5381634050210736,
+      0.5590848465130135,
+      0.5582352549712021,
+      0.5504986427419731,
+      0.5630793518457683
+     ],
+     "R2_NaHCO3": [
+      0.6037327999423925,
+      0.7026040433359164,
+      0.6774729746403287,
+      0.6673770800302532,
+      0.6798197175685958
+     ],
+     "R2_CaCl2": [
+      0.6080388123326301,
+      0.5626114173180379,
+      0.6048268184031294,
+      0.6042156108164511,
+      0.6404162858763449
+     ],
+     "R2_MgSO4": [
+      0.40271860278819827,
+      0.4120390788850862,
+      0.3924059718701479,
+      0.37990323737921505,
+      0.36900205209236414
+     ],
+     "R2_CaMg": [
+      0.5053787075604141,
+      0.487325248101562,
+      0.49861639513663863,
+      0.4920594240978331,
+      0.5047091689843546
+     ],
+     "MAE_mean3": [
+      0.2988773787503926,
+      0.2907028120263375,
+      0.28917451458430227,
+      0.29626436582655896,
+      0.2861009843929252
+     ],
+     "MAE_NaHCO3": [
+      0.31950616478762717,
+      0.27934969820101846,
+      0.2864874802274251,
+      0.2958139820039115,
+      0.2779964017522052
+     ],
+     "MAE_CaCl2": [
+      0.2575838735676063,
+      0.26915725192797213,
+      0.2560601141647802,
+      0.2606920385266357,
+      0.2429642831429957
+     ],
+     "MAE_MgSO4": [
+      0.31954209789594434,
+      0.3236014859500221,
+      0.3249759493607015,
+      0.3322870769491296,
+      0.3373422682835748
+     ],
+     "R2_el7": [
+      0.5084612840498753,
+      0.5329290788767509,
+      0.53238451862906,
+      0.5154790541046249,
+      0.5247979717809348
+     ],
+     "MAE_el7": [
+      0.5416313962490659,
+      0.5313176342980889,
+      0.522845730865132,
+      0.5505560759863581,
+      0.5420015285902997
+     ],
+     "R2_C": [
+      0.6084497862223197,
+      0.6963822801129025,
+      0.6815044751622938,
+      0.6675910374291443,
+      0.6777644479449483
+     ],
+     "R2_Ca": [
+      0.6055450316836152,
+      0.5634589470427156,
+      0.6014539151418827,
+      0.6092869639822753,
+      0.63752524086426
+     ],
+     "R2_Cl": [
+      0.6083226257718877,
+      0.5601706334913118,
+      0.6068150227285982,
+      0.5973749700966808,
+      0.6422005416469329
+     ],
+     "R2_Mg": [
+      0.40272995126950284,
+      0.4007624151531821,
+      0.39480567650909903,
+      0.37861356365234844,
+      0.36347175970956136
+     ],
+     "R2_Na": [
+      0.5976141458039428,
+      0.7077173735655002,
+      0.6722378902073699,
+      0.6657539575845788,
+      0.6810569272841906
+     ],
+     "R2_O": [
+      0.3357676793328075,
+      0.38081457549913034,
+      0.3812079005124992,
+      0.30958076365955955,
+      0.29795980627161633
+     ],
+     "R2_S": [
+      0.40079976826505104,
+      0.42119732727251435,
+      0.38866675014167684,
+      0.3801521223277874,
+      0.37360707874503385
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7350923482849604,
+     "within_one_class": 1.0,
+     "MAE_mgL": 49.91043648864223
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5723984086644253,
+     "R2_NaHCO3": 0.6770243450638154,
+     "R2_CaCl2": 0.6254844090572388,
+     "R2_MgSO4": 0.41468647187222174,
+     "R2_CaMg": 0.5200854404647303,
+     "MAE_mean3": 0.2870139103032248,
+     "MAE_NaHCO3": 0.28893619013021377,
+     "MAE_CaCl2": 0.2509428097736235,
+     "MAE_MgSO4": 0.32116273100583725,
+     "R2_el7": 0.5423874130599877,
+     "MAE_el7": 0.5272524644238429,
+     "R2_C": 0.6774088178533506,
+     "R2_Ca": 0.6241635326418744,
+     "R2_Cl": 0.6265755758069727,
+     "R2_Mg": 0.41216708889571785,
+     "R2_Na": 0.6764041243887189,
+     "R2_O": 0.36309028516045094,
+     "R2_S": 0.4169024666728294
+    },
+    "net": "convnext_small",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.0483703747619042,
+      "ci95": [
+       -0.007439201713747051,
+       0.10749764125870633
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.04664912887231176,
+      "ci95": [
+       -0.0036835094828532398,
+       0.10062409863839711
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.03974417575029965,
+      "ci95": [
+       -0.028398247274525067,
+       0.11256497882198857
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.06045903511633577,
+      "ci95": [
+       0.016280583861042152,
+       0.10146270477815064
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.07342688451264334,
+      "ci95": [
+       -0.008703790055328939,
+       0.15636488240162727
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.006061466987956121,
+      "ci95": [
+       -0.08359088366594779,
+       0.10061130607818042
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "ViT-S/16": {
+    "label": "ViT-S/16",
+    "runs": [
+     "base_sess_vit_small_patch16_224_s0",
+     "base_sess_vit_small_patch16_224_s1",
+     "base_sess_vit_small_patch16_224_s2",
+     "base_sess_vit_small_patch16_224_s3",
+     "base_sess_vit_small_patch16_224_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.46197793691782163,
+     "R2_NaHCO3": 0.5172482148473689,
+     "R2_CaCl2": 0.5952748807952796,
+     "R2_MgSO4": 0.27341071511081666,
+     "R2_CaMg": 0.4343427979530481,
+     "MAE_mean3": 0.3146858666377206,
+     "MAE_NaHCO3": 0.33197214802368336,
+     "MAE_CaCl2": 0.25656196149483834,
+     "MAE_MgSO4": 0.3555234903946401,
+     "R2_el7": 0.41862990918767384,
+     "MAE_el7": 0.5994118742209491,
+     "R2_C": 0.5182911650219784,
+     "R2_Ca": 0.5921660719469914,
+     "R2_Cl": 0.5967516287990665,
+     "R2_Mg": 0.27218612668687825,
+     "R2_Na": 0.515129456832492,
+     "R2_O": 0.16283700540717586,
+     "R2_S": 0.2730479096191347
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4378119364026361,
+      0.46952965182618644,
+      0.4699719365995699,
+      0.45429888783256356,
+      0.47827727192815245
+     ],
+     "R2_NaHCO3": [
+      0.5306900647903345,
+      0.5294613411696016,
+      0.5073505815890726,
+      0.4914519747618614,
+      0.527287111925974
+     ],
+     "R2_CaCl2": [
+      0.5419694873197569,
+      0.627059379081536,
+      0.5842397215803855,
+      0.6130360070093794,
+      0.61006980898534
+     ],
+     "R2_MgSO4": [
+      0.24077625709781703,
+      0.2520682352274217,
+      0.3183255066292515,
+      0.2584086817264497,
+      0.29747489487314327
+     ],
+     "R2_CaMg": [
+      0.39137287220878697,
+      0.43956380715447885,
+      0.4512826141048185,
+      0.43572234436791457,
+      0.45377235192924165
+     ],
+     "MAE_mean3": [
+      0.32511279774582375,
+      0.31170973823903,
+      0.30909992046752516,
+      0.3190448420055099,
+      0.30846203473071415
+     ],
+     "MAE_NaHCO3": [
+      0.3280624677685131,
+      0.3272482039588737,
+      0.3346709700640399,
+      0.3446302900685484,
+      0.32524880825844166
+     ],
+     "MAE_CaCl2": [
+      0.2712492716343862,
+      0.24557024421352194,
+      0.255365154202192,
+      0.2509940106981977,
+      0.25963112672589383
+     ],
+     "MAE_MgSO4": [
+      0.37602665383457196,
+      0.3623107665446943,
+      0.3372636371363436,
+      0.36151022524978366,
+      0.34050616920780696
+     ],
+     "R2_el7": [
+      0.3932775866784021,
+      0.4213383687760991,
+      0.42893818747125306,
+      0.4113538579519774,
+      0.4382415450606378
+     ],
+     "MAE_el7": [
+      0.620439222420201,
+      0.6006859679784677,
+      0.5900283722867616,
+      0.6029440304647066,
+      0.5829617779546084
+     ],
+     "R2_C": [
+      0.5366789034706975,
+      0.5260779028664035,
+      0.5051980138946969,
+      0.4956472146079681,
+      0.5278537902701257
+     ],
+     "R2_Ca": [
+      0.5358718705413095,
+      0.6274845090106931,
+      0.5831515749589636,
+      0.6096262342197512,
+      0.6046961710042397
+     ],
+     "R2_Cl": [
+      0.5450969694079874,
+      0.6256952788858527,
+      0.58321731574303,
+      0.615389677976665,
+      0.6143589019817973
+     ],
+     "R2_Mg": [
+      0.23028802243702928,
+      0.250670605993199,
+      0.32019525284116457,
+      0.2589348193955372,
+      0.3008419327674611
+     ],
+     "R2_Na": [
+      0.5223542757816542,
+      0.5322420995361787,
+      0.5083835003401518,
+      0.4865243834469597,
+      0.5261430250575154
+     ],
+     "R2_O": [
+      0.13419033872281072,
+      0.1345138000809667,
+      0.18865142050838568,
+      0.15628621757824057,
+      0.20054325014547558
+     ],
+     "R2_S": [
+      0.2484627263873258,
+      0.25268438505939994,
+      0.3137702340123786,
+      0.2570684584387196,
+      0.29325374419784944
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7324538258575197,
+     "within_one_class": 1.0,
+     "MAE_mgL": 51.083760629193144
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.4848517270818545,
+     "R2_NaHCO3": 0.528967288953676,
+     "R2_CaCl2": 0.6219679301268337,
+     "R2_MgSO4": 0.3036199621650538,
+     "R2_CaMg": 0.46279394614594377,
+     "MAE_mean3": 0.3076584279642047,
+     "MAE_NaHCO3": 0.32770732157620425,
+     "MAE_CaCl2": 0.24811554810617076,
+     "MAE_MgSO4": 0.3471524142102389,
+     "R2_el7": 0.442284491783606,
+     "MAE_el7": 0.5882538267364604,
+     "R2_C": 0.5302519242911283,
+     "R2_Ca": 0.6203914050726524,
+     "R2_Cl": 0.6232627094082532,
+     "R2_Mg": 0.3035437895251739,
+     "R2_Na": 0.5274963491572124,
+     "R2_O": 0.18758411946913056,
+     "R2_S": 0.3034611455616909
+    },
+    "net": "vit_small_patch16_224",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.15255084706247957,
+      "ci95": [
+       0.0834219272345945,
+       0.22137599388724913
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.1384834921730962,
+      "ci95": [
+       0.07695590335427778,
+       0.20178690939532634
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.10301916657341204,
+      "ci95": [
+       0.024988087483961485,
+       0.1910920914749859
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.20941214337246417,
+      "ci95": [
+       0.14417093642540602,
+       0.2880876206217813
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.08217379266668245,
+      "ci95": [
+       0.003886764273147566,
+       0.17292659970385227
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.12386454048014178,
+      "ci95": [
+       0.000524095564921378,
+       0.2512910708039354
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "DINOv2 ViT-S/14": {
+    "label": "DINOv2 ViT-S/14",
+    "runs": [
+     "base_sess_lr3e5_vit_small_patch14_dinov2_s0",
+     "base_sess_lr3e5_vit_small_patch14_dinov2_s1",
+     "base_sess_lr3e5_vit_small_patch14_dinov2_s2",
+     "base_sess_lr3e5_vit_small_patch14_dinov2_s3",
+     "base_sess_lr3e5_vit_small_patch14_dinov2_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.49401948717060795,
+     "R2_NaHCO3": 0.5726307559035948,
+     "R2_CaCl2": 0.5624999292822708,
+     "R2_MgSO4": 0.3469277763259584,
+     "R2_CaMg": 0.4547138528041145,
+     "MAE_mean3": 0.30887487223249,
+     "MAE_NaHCO3": 0.31660978946648044,
+     "MAE_CaCl2": 0.27033400880000835,
+     "MAE_MgSO4": 0.3396808184309811,
+     "R2_el7": 0.4604393430799211,
+     "MAE_el7": 0.5775493527667459,
+     "R2_C": 0.5710223135649596,
+     "R2_Ca": 0.5621824353556465,
+     "R2_Cl": 0.560930008918173,
+     "R2_Mg": 0.3455863767296629,
+     "R2_Na": 0.572531883264832,
+     "R2_O": 0.2647233852028862,
+     "R2_S": 0.3460989985232872
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4931665544670028,
+      0.4661993026207738,
+      0.4888756106083576,
+      0.49684422217614826,
+      0.5250117459807575
+     ],
+     "R2_NaHCO3": [
+      0.5930733613930699,
+      0.5110010204379156,
+      0.544223537846038,
+      0.5625000807017687,
+      0.6523557791391819
+     ],
+     "R2_CaCl2": [
+      0.5672315104050871,
+      0.5235399198812236,
+      0.5626114132898733,
+      0.5368665555363081,
+      0.6222502472988617
+     ],
+     "R2_MgSO4": [
+      0.31919479160285136,
+      0.3640569675431822,
+      0.35979188068916135,
+      0.391166030290368,
+      0.30042921150422885
+     ],
+     "R2_CaMg": [
+      0.44321315100396924,
+      0.4437984437122029,
+      0.4612016469895173,
+      0.46401629291333807,
+      0.4613397294015453
+     ],
+     "MAE_mean3": [
+      0.3115020299440114,
+      0.3129000007424736,
+      0.313798212950022,
+      0.306799572619725,
+      0.2993745449062178
+     ],
+     "MAE_NaHCO3": [
+      0.3190291429179325,
+      0.32722259161497486,
+      0.328061384937694,
+      0.320908255737501,
+      0.28782757212430005
+     ],
+     "MAE_CaCl2": [
+      0.26882415561688605,
+      0.2778080736427005,
+      0.2731521942684707,
+      0.28152677511162366,
+      0.25035884536036085
+     ],
+     "MAE_MgSO4": [
+      0.3466527912972156,
+      0.3336693369697455,
+      0.34018105964390144,
+      0.31796368701005046,
+      0.3599372172339925
+     ],
+     "R2_el7": [
+      0.45982854874971274,
+      0.4306417320066988,
+      0.457480859854407,
+      0.4657523586515667,
+      0.48849321613722024
+     ],
+     "MAE_el7": [
+      0.5850693364211671,
+      0.588229530584664,
+      0.5787059286945592,
+      0.5678742608505513,
+      0.5678677072827878
+     ],
+     "R2_C": [
+      0.5919383435069603,
+      0.5163416017365599,
+      0.5472853165992818,
+      0.5609439442124335,
+      0.6386023617695624
+     ],
+     "R2_Ca": [
+      0.5667956514251848,
+      0.5276945825159496,
+      0.5552193253907096,
+      0.5349676644501014,
+      0.626234952996287
+     ],
+     "R2_Cl": [
+      0.5662588132471535,
+      0.5184273389587863,
+      0.5675759938477262,
+      0.5361643784731782,
+      0.6162235200640214
+     ],
+     "R2_Mg": [
+      0.3160936177307001,
+      0.3611851897744708,
+      0.37171512675356755,
+      0.3963773881290219,
+      0.2825605612605544
+     ],
+     "R2_Na": [
+      0.5923254108806678,
+      0.5046980875938238,
+      0.5382755079369387,
+      0.5627024217140116,
+      0.6646579881987182
+     ],
+     "R2_O": [
+      0.26494027141948095,
+      0.2201686127379704,
+      0.2775860784103974,
+      0.28547189129878925,
+      0.27545007214779293
+     ],
+     "R2_S": [
+      0.3204477330378416,
+      0.3659767107293309,
+      0.34470867004222727,
+      0.38363882228343105,
+      0.315723056523605
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7488126649076516,
+     "within_one_class": 1.0,
+     "MAE_mgL": 50.23956656540793
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5210550619700941,
+     "R2_NaHCO3": 0.5852813059194919,
+     "R2_CaCl2": 0.590284184246034,
+     "R2_MgSO4": 0.3875996957447565,
+     "R2_CaMg": 0.48894193999539526,
+     "MAE_mean3": 0.30148605815181634,
+     "MAE_NaHCO3": 0.3116793488449662,
+     "MAE_CaCl2": 0.26219089293857384,
+     "MAE_MgSO4": 0.3305879326719091,
+     "R2_el7": 0.48933419907157866,
+     "MAE_el7": 0.565833401727173,
+     "R2_C": 0.5836789575592065,
+     "R2_Ca": 0.5907866066917489,
+     "R2_Cl": 0.5893854901349025,
+     "R2_Mg": 0.38669638307195187,
+     "R2_Na": 0.5865701533183048,
+     "R2_O": 0.3001586104705112,
+     "R2_S": 0.38806319225442476
+    },
+    "net": "vit_small_patch14_dinov2",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.11074141317023228,
+      "ci95": [
+       0.055985808133358544,
+       0.17268673463424236
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.10644194192030987,
+      "ci95": [
+       0.05383488278225142,
+       0.16631527763573778
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.0826481117223456,
+      "ci95": [
+       0.008753503816535349,
+       0.1603758701313546
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.1540296023162383,
+      "ci95": [
+       0.1115508589352931,
+       0.20460906231759868
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.11494874417969125,
+      "ci95": [
+       0.035333362939144616,
+       0.20678404681028548
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.05034747926500005,
+      "ci95": [
+       -0.05010438944733215,
+       0.14513850040269308
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "Swin-T": {
+    "label": "Swin-T",
+    "runs": [
+     "base_sess_swin_tiny_patch4_window7_224_s0",
+     "base_sess_swin_tiny_patch4_window7_224_s1",
+     "base_sess_swin_tiny_patch4_window7_224_s2",
+     "base_sess_swin_tiny_patch4_window7_224_s3",
+     "base_sess_swin_tiny_patch4_window7_224_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5330354254882231,
+     "R2_NaHCO3": 0.6111706449864878,
+     "R2_CaCl2": 0.622249623885886,
+     "R2_MgSO4": 0.36568600759229614,
+     "R2_CaMg": 0.493967815739091,
+     "MAE_mean3": 0.29685737217007335,
+     "MAE_NaHCO3": 0.305271099849867,
+     "MAE_CaCl2": 0.25361845961975865,
+     "MAE_MgSO4": 0.33168255704059446,
+     "R2_el7": 0.49715647747179503,
+     "MAE_el7": 0.5582279115095258,
+     "R2_C": 0.609353486709294,
+     "R2_Ca": 0.6209451680592071,
+     "R2_Cl": 0.6223626146040948,
+     "R2_Mg": 0.36634242286060753,
+     "R2_Na": 0.6122069764522979,
+     "R2_O": 0.2850636583560423,
+     "R2_S": 0.3638210152610212
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5288229062976224,
+      0.551548852747544,
+      0.5488903250349932,
+      0.4859604340482743,
+      0.5499546093126823
+     ],
+     "R2_NaHCO3": [
+      0.5855758114547722,
+      0.6549624909446887,
+      0.6184693945307818,
+      0.6035936546281921,
+      0.5932518733740035
+     ],
+     "R2_CaCl2": [
+      0.6083705928723944,
+      0.6305558265020399,
+      0.661679120815347,
+      0.5520211207653288,
+      0.65862145847432
+     ],
+     "R2_MgSO4": [
+      0.39252231456570064,
+      0.36912824079590334,
+      0.3665224597588509,
+      0.30226652675130217,
+      0.3979904960897235
+     ],
+     "R2_CaMg": [
+      0.5004464537190475,
+      0.4998420336489716,
+      0.5141007902870989,
+      0.4271438237583155,
+      0.5283059772820218
+     ],
+     "MAE_mean3": [
+      0.30115310117772726,
+      0.286276282256071,
+      0.2894297111107785,
+      0.3141468266908181,
+      0.293280939614972
+     ],
+     "MAE_NaHCO3": [
+      0.3193023983674188,
+      0.28593025433199387,
+      0.2987416029605513,
+      0.31341658776385173,
+      0.3089646558255193
+     ],
+     "MAE_CaCl2": [
+      0.2591898214848501,
+      0.2504903561678914,
+      0.24000480991240228,
+      0.2751803046637915,
+      0.24322700586985788
+     ],
+     "MAE_MgSO4": [
+      0.3249670836809128,
+      0.3224082362683279,
+      0.32954272045938193,
+      0.35384358764481105,
+      0.32765115714953885
+     ],
+     "R2_el7": [
+      0.4950401268744166,
+      0.51634123697917,
+      0.5135309922096754,
+      0.4470875549506788,
+      0.5137824763450342
+     ],
+     "MAE_el7": [
+      0.5643915706565145,
+      0.5411254155087641,
+      0.5474947994266687,
+      0.5886019968645015,
+      0.5495257750911798
+     ],
+     "R2_C": [
+      0.5839186631674778,
+      0.6514865274306519,
+      0.6201475963705902,
+      0.5982783730771567,
+      0.5929362735005931
+     ],
+     "R2_Ca": [
+      0.6063851832133649,
+      0.630743349539391,
+      0.6553712547056714,
+      0.5582581559517884,
+      0.6539678968858195
+     ],
+     "R2_Cl": [
+      0.6092490245346299,
+      0.629194610067277,
+      0.6663339527386323,
+      0.5445885355121739,
+      0.6624469501677608
+     ],
+     "R2_Mg": [
+      0.39020898811292193,
+      0.3685904212269071,
+      0.3692111885499524,
+      0.3070798997741683,
+      0.3966216166390879
+     ],
+     "R2_Na": [
+      0.5867097492861926,
+      0.6576522135365428,
+      0.615302722769925,
+      0.6081490938286587,
+      0.593221102840171
+     ],
+     "R2_O": [
+      0.29482612675881703,
+      0.3081472609527365,
+      0.3061086992755261,
+      0.21774740256771596,
+      0.29848880222541585
+     ],
+     "R2_S": [
+      0.39398315304751186,
+      0.36857427610068394,
+      0.3622415310574306,
+      0.29551142394308927,
+      0.3987946921563903
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7319261213720317,
+     "within_one_class": 1.0,
+     "MAE_mgL": 49.64832746870316
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5541228638348208,
+     "R2_NaHCO3": 0.6199297771129441,
+     "R2_CaCl2": 0.6454309334475191,
+     "R2_MgSO4": 0.3970078809439992,
+     "R2_CaMg": 0.5212194071957592,
+     "MAE_mean3": 0.2910746427565787,
+     "MAE_NaHCO3": 0.30198024440566584,
+     "MAE_CaCl2": 0.24710517892107778,
+     "MAE_MgSO4": 0.32413850494299246,
+     "R2_el7": 0.5191507979235046,
+     "MAE_el7": 0.5480185051526921,
+     "R2_C": 0.6183142738085079,
+     "R2_Ca": 0.6436158062944567,
+     "R2_Cl": 0.6470054679780166,
+     "R2_Mg": 0.3977554989508467,
+     "R2_Na": 0.6214058449921538,
+     "R2_O": 0.30988420923140525,
+     "R2_S": 0.39607448420914537
+    },
+    "net": "swin_tiny_patch4_window7_224",
+    "kind": "baseline",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.07402427877835838,
+      "ci95": [
+       0.027286195624053704,
+       0.12568658245644493
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.06742600360269468,
+      "ci95": [
+       0.023731372131964548,
+       0.11607910385414492
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.043394148787369136,
+      "ci95": [
+       -0.010797220796042372,
+       0.10626792267738396
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.11548971323334534,
+      "ci95": [
+       0.07036394108087866,
+       0.16597396214354282
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.05519904957607602,
+      "ci95": [
+       -0.007456853362655571,
+       0.13175474927406444
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.031589247998662306,
+      "ci95": [
+       -0.05461841357100158,
+       0.12666141175204892
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "No global bypass": {
+    "label": "No global bypass",
+    "runs": [
+     "sess_noglobal_s0",
+     "sess_noglobal_s1",
+     "sess_noglobal_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.6076249438022984,
+     "R2_NaHCO3": 0.7241277213721237,
+     "R2_CaCl2": 0.643124993270608,
+     "R2_MgSO4": 0.45562211676416337,
+     "R2_CaMg": 0.5493735550173856,
+     "MAE_mean3": 0.2751642407358514,
+     "MAE_NaHCO3": 0.26174161049128625,
+     "MAE_CaCl2": 0.2443875746446004,
+     "MAE_MgSO4": 0.3193635370716675,
+     "R2_el7": 0.5862382794011396,
+     "MAE_el7": 0.5050623232335179,
+     "R2_C": 0.7263732445791901,
+     "R2_Ca": 0.6433602169091418,
+     "R2_Cl": 0.6423460558986394,
+     "R2_Mg": 0.4574709122545857,
+     "R2_Na": 0.7214206764606704,
+     "R2_O": 0.4594189231819723,
+     "R2_S": 0.4532779265237776
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.6251660414231645,
+      0.5883975837121261,
+      0.6093112062716045
+     ],
+     "R2_NaHCO3": [
+      0.7636189151128141,
+      0.651252632570615,
+      0.7575116164329421
+     ],
+     "R2_CaCl2": [
+      0.6944767512089638,
+      0.6274237523737614,
+      0.6074744762290989
+     ],
+     "R2_MgSO4": [
+      0.41740245794771547,
+      0.486516366192002,
+      0.46294752615277257
+     ],
+     "R2_CaMg": [
+      0.5559396045783396,
+      0.5569700592828817,
+      0.5352110011909357
+     ],
+     "MAE_mean3": [
+      0.26752076666923397,
+      0.2815291301241651,
+      0.27644282541415516
+     ],
+     "MAE_NaHCO3": [
+      0.2496656357534328,
+      0.2826756161089623,
+      0.25288357961146374
+     ],
+     "MAE_CaCl2": [
+      0.2256997371569158,
+      0.2509157791301254,
+      0.25654720764676
+     ],
+     "MAE_MgSO4": [
+      0.32719692709735326,
+      0.31099599513340753,
+      0.3198976889842418
+     ],
+     "R2_el7": [
+      0.5956323664919445,
+      0.5720348518652217,
+      0.5910476198462524
+     ],
+     "MAE_el7": [
+      0.5025460844528796,
+      0.5071426508698965,
+      0.5054982343777773
+     ],
+     "R2_C": [
+      0.7636410213126468,
+      0.6530377971548318,
+      0.7624409152700915
+     ],
+     "R2_Ca": [
+      0.6964549692202997,
+      0.6251229473864086,
+      0.6085027341207172
+     ],
+     "R2_Cl": [
+      0.6919943943278799,
+      0.6290880710327839,
+      0.6059557023352543
+     ],
+     "R2_Mg": [
+      0.41646217695898613,
+      0.48720522161697233,
+      0.4687453381877986
+     ],
+     "R2_Na": [
+      0.7633419364206786,
+      0.6489431865733715,
+      0.7519769063879614
+     ],
+     "R2_O": [
+      0.4195503413928293,
+      0.47554731459753674,
+      0.48315911355555086
+     ],
+     "R2_S": [
+      0.4179817258102916,
+      0.4852994246946478,
+      0.45655262906639327
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7897977132805628,
+     "within_one_class": 1.0,
+     "MAE_mgL": 45.43947029364508
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.6251897953598445,
+     "R2_NaHCO3": 0.7370792728892669,
+     "R2_CaCl2": 0.6629600313716418,
+     "R2_MgSO4": 0.4755300818186249,
+     "R2_CaMg": 0.5692450565951334,
+     "MAE_mean3": 0.2680518946639607,
+     "MAE_NaHCO3": 0.25566268762739053,
+     "MAE_CaCl2": 0.2351303957173357,
+     "MAE_MgSO4": 0.31336260064715565,
+     "R2_el7": 0.603864040950098,
+     "MAE_el7": 0.49280889159861135,
+     "R2_C": 0.7392631414889627,
+     "R2_Ca": 0.6637133924141752,
+     "R2_Cl": 0.6620827695988974,
+     "R2_Mg": 0.47734721217279197,
+     "R2_Na": 0.7347627909395775,
+     "R2_O": 0.47633547768642326,
+     "R2_S": 0.473543502349858
+    },
+    "kind": "control",
+    "id": "noglobal",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": -0.015057523150986185,
+      "ci95": [
+       -0.04494616018881874,
+       0.016555838463248318
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": -0.0071635147113805475,
+      "ci95": [
+       -0.03576071101869132,
+       0.022856888917477107
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": -0.012011590490925483,
+      "ci95": [
+       -0.049033950763065146,
+       0.023327867323469365
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.002532636847709435,
+      "ci95": [
+       -0.03940322042057391,
+       0.043705291954982566
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.03432368019135401,
+      "ci95": [
+       0.00024139250252307504,
+       0.06830092508887423
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": -0.05834686117320492,
+      "ci95": [
+       -0.12207411935850555,
+       0.007147016458529918
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "No global bypass, concept gradient cut": {
+    "label": "No global bypass, concept gradient cut",
+    "runs": [
+     "sess_noglobal_detach_s0",
+     "sess_noglobal_detach_s1",
+     "sess_noglobal_detach_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.5785035155287042,
+     "R2_NaHCO3": 0.7712284064212399,
+     "R2_CaCl2": 0.6960229683326711,
+     "R2_MgSO4": 0.26825917183220127,
+     "R2_CaMg": 0.48214107008243623,
+     "MAE_mean3": 0.2817916423737636,
+     "MAE_NaHCO3": 0.23266746713177824,
+     "MAE_CaCl2": 0.22588662175410867,
+     "MAE_MgSO4": 0.38682083823540386,
+     "R2_el7": 0.5545841705314419,
+     "MAE_el7": 0.5176207405461305,
+     "R2_C": 0.7720822143168405,
+     "R2_Ca": 0.6974732466354986,
+     "R2_Cl": 0.6935547623097875,
+     "R2_Mg": 0.25970443429837015,
+     "R2_Na": 0.7697051931915081,
+     "R2_O": 0.41414781872815065,
+     "R2_S": 0.27542152423993793
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5792629514145627,
+      0.5773462206786811,
+      0.5789013744928685
+     ],
+     "R2_NaHCO3": [
+      0.7699473014224727,
+      0.7433912258078013,
+      0.8003466920334457
+     ],
+     "R2_CaCl2": [
+      0.7269387725786411,
+      0.6898644277895412,
+      0.671265704629831
+     ],
+     "R2_MgSO4": [
+      0.24090278024257428,
+      0.298783008438701,
+      0.26509172681532855
+     ],
+     "R2_CaMg": [
+      0.4839207764106077,
+      0.49432371811412107,
+      0.4681787157225798
+     ],
+     "MAE_mean3": [
+      0.2802303555039009,
+      0.2832629869486432,
+      0.28188158466874663
+     ],
+     "MAE_NaHCO3": [
+      0.23617795365309652,
+      0.24412532811271798,
+      0.21769911962952024
+     ],
+     "MAE_CaCl2": [
+      0.21571074744642252,
+      0.2284852846631274,
+      0.23346383315277602
+     ],
+     "MAE_MgSO4": [
+      0.38880236541218366,
+      0.37717834807008427,
+      0.3944818012239436
+     ],
+     "R2_el7": [
+      0.5513618290034105,
+      0.5573752215137563,
+      0.5550154610771589
+     ],
+     "MAE_el7": [
+      0.5142738330692244,
+      0.5150053695804705,
+      0.5235830189886966
+     ],
+     "R2_C": [
+      0.7707482389158762,
+      0.7442148187561608,
+      0.8012835852784845
+     ],
+     "R2_Ca": [
+      0.7265466547271113,
+      0.6912794102255746,
+      0.67459367495381
+     ],
+     "R2_Cl": [
+      0.7265269045199124,
+      0.6870522440981404,
+      0.6670851383113099
+     ],
+     "R2_Mg": [
+      0.23238962230937832,
+      0.2895460300563564,
+      0.2571776505293757
+     ],
+     "R2_Na": [
+      0.7686154292680335,
+      0.7419151204267596,
+      0.7985850298797311
+     ],
+     "R2_O": [
+      0.38604240440535564,
+      0.44063647489571234,
+      0.415764576883384
+     ],
+     "R2_S": [
+      0.24866354887820608,
+      0.30698245213759,
+      0.2706185717040177
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7880386983289358,
+     "within_one_class": 0.9991204925241864,
+     "MAE_mgL": 49.328965270347844
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5928582018706964,
+     "R2_NaHCO3": 0.7833172883284989,
+     "R2_CaCl2": 0.7075990106704474,
+     "R2_MgSO4": 0.28765830661314296,
+     "R2_CaMg": 0.4976286586417952,
+     "MAE_mean3": 0.27572438760399304,
+     "MAE_NaHCO3": 0.22404234749555793,
+     "MAE_CaCl2": 0.22163611021394167,
+     "MAE_MgSO4": 0.38149470510247946,
+     "R2_el7": 0.5703102405148512,
+     "MAE_el7": 0.507611364294707,
+     "R2_C": 0.785173069224636,
+     "R2_Ca": 0.709349805656782,
+     "R2_Cl": 0.7054686613510293,
+     "R2_Mg": 0.28065024197208577,
+     "R2_Na": 0.781223185209817,
+     "R2_O": 0.43625080368731073,
+     "R2_S": 0.2940559165022979
+    },
+    "kind": "control",
+    "id": "noglobal_detach",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.016596585718711476,
+      "ci95": [
+       -0.038627264792837,
+       0.08193796926609602
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.02195791356221366,
+      "ci95": [
+       -0.030184369300885226,
+       0.0824637926926384
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.055220894444023894,
+      "ci95": [
+       -0.017021748554086585,
+       0.14546244254024515
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": -0.04456804820140681,
+      "ci95": [
+       -0.10006851279062592,
+       0.01580280040471907
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": -0.01857429487070905,
+      "ci95": [
+       -0.08477502657119243,
+       0.040945175509387186
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.12901608375875717,
+      "ci95": [
+       0.018145843193097033,
+       0.282516971981186
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "No crystal branch": {
+    "label": "No crystal branch",
+    "runs": [
+     "sess_nocrystal_s0",
+     "sess_nocrystal_s1",
+     "sess_nocrystal_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.6077135314745967,
+     "R2_NaHCO3": 0.7337705822914549,
+     "R2_CaCl2": 0.6873572674029137,
+     "R2_MgSO4": 0.4020127447294217,
+     "R2_CaMg": 0.5446850060661677,
+     "MAE_mean3": 0.26789256829437497,
+     "MAE_NaHCO3": 0.24427065761758238,
+     "MAE_CaCl2": 0.21764375519731535,
+     "MAE_MgSO4": 0.34176329206822725,
+     "R2_el7": 0.5807500679978822,
+     "MAE_el7": 0.49806297678776096,
+     "R2_C": 0.732583311814928,
+     "R2_Ca": 0.6874853457766587,
+     "R2_Cl": 0.6868127883479499,
+     "R2_Mg": 0.40064155248797667,
+     "R2_Na": 0.7346128251764682,
+     "R2_O": 0.4202197546454885,
+     "R2_S": 0.4028948977357052
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.6294323901847584,
+      0.5828181886307623,
+      0.6108900156082695
+     ],
+     "R2_NaHCO3": [
+      0.7382724576963775,
+      0.6793594124040859,
+      0.783679876773901
+     ],
+     "R2_CaCl2": [
+      0.6772156614649203,
+      0.6957872767729889,
+      0.6890688639708319
+     ],
+     "R2_MgSO4": [
+      0.47280905139297746,
+      0.37330787671521193,
+      0.35992130608007566
+     ],
+     "R2_CaMg": [
+      0.5750123564289489,
+      0.5345475767441004,
+      0.5244950850254537
+     ],
+     "MAE_mean3": [
+      0.26463657831191595,
+      0.27527210122939255,
+      0.2637690253418165
+     ],
+     "MAE_NaHCO3": [
+      0.2541941221518378,
+      0.26074439306844194,
+      0.21787345763246743
+     ],
+     "MAE_CaCl2": [
+      0.21642481620204795,
+      0.21400871306736424,
+      0.2224977363225338
+     ],
+     "MAE_MgSO4": [
+      0.32329079658186216,
+      0.3510631975523715,
+      0.3509358820704483
+     ],
+     "R2_el7": [
+      0.6116890254887618,
+      0.5513387295180854,
+      0.5792224489867992
+     ],
+     "MAE_el7": [
+      0.47825876577054155,
+      0.518154419113275,
+      0.4977757454794665
+     ],
+     "R2_C": [
+      0.7339033004287081,
+      0.676464137365257,
+      0.7873824976508188
+     ],
+     "R2_Ca": [
+      0.6763875327709912,
+      0.6970922216752606,
+      0.6889762828837241
+     ],
+     "R2_Cl": [
+      0.6778182312650352,
+      0.6942025363289095,
+      0.6884175974499049
+     ],
+     "R2_Mg": [
+      0.47502973855979036,
+      0.3730400768727541,
+      0.3538548420313856
+     ],
+     "R2_Na": [
+      0.7422223666004302,
+      0.6820725359067756,
+      0.7795435730221987
+     ],
+     "R2_O": [
+      0.5062910691489552,
+      0.36337855329602853,
+      0.39098964149148197
+     ],
+     "R2_S": [
+      0.47017093964742307,
+      0.3731210451816125,
+      0.3653927083780799
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7634124890061565,
+     "within_one_class": 1.0,
+     "MAE_mgL": 46.560842694919565
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.6276657979071184,
+     "R2_NaHCO3": 0.7465921665622732,
+     "R2_CaCl2": 0.7041528258692649,
+     "R2_MgSO4": 0.4322524012898169,
+     "R2_CaMg": 0.5682026135795408,
+     "MAE_mean3": 0.2614416282212269,
+     "MAE_NaHCO3": 0.2395315181296858,
+     "MAE_CaCl2": 0.21073956377378353,
+     "MAE_MgSO4": 0.33405380276021135,
+     "R2_el7": 0.6010047186119662,
+     "MAE_el7": 0.48806237729219715,
+     "R2_C": 0.7457476422053742,
+     "R2_Ca": 0.7041080830857775,
+     "R2_Cl": 0.7040605880445971,
+     "R2_Mg": 0.4323883596133502,
+     "R2_Na": 0.747350983272923,
+     "R2_O": 0.4414244701930802,
+     "R2_S": 0.4319529038686615
+    },
+    "kind": "control",
+    "id": "nocrystal",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": -0.009569311747728793,
+      "ci95": [
+       -0.03039284676201409,
+       0.013120159541457448
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": -0.0072521023836789045,
+      "ci95": [
+       -0.028180872186370304,
+       0.01527171511618152
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": -0.007323041539707531,
+      "ci95": [
+       -0.03886720068637672,
+       0.027744415406090243
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": -0.007110224071621762,
+      "ci95": [
+       -0.02813722155443029,
+       0.014139168321166596
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": -0.009908593940951671,
+      "ci95": [
+       -0.04791132472811245,
+       0.03139734343960614
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": -0.00473748913846328,
+      "ci95": [
+       -0.043862059961523744,
+       0.044655293619042795
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "No EDS-pretrained init": {
+    "label": "No EDS-pretrained init",
+    "runs": [
+     "sess_noinit_s0",
+     "sess_noinit_s1",
+     "sess_noinit_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.539429057580664,
+     "R2_NaHCO3": 0.6545121073716514,
+     "R2_CaCl2": 0.6800222174598384,
+     "R2_MgSO4": 0.28375284791050204,
+     "R2_CaMg": 0.4818875326851702,
+     "MAE_mean3": 0.2968679058896031,
+     "MAE_NaHCO3": 0.2965937214088524,
+     "MAE_CaCl2": 0.22617816285491513,
+     "MAE_MgSO4": 0.3678318334050417,
+     "R2_el7": 0.4940231738613821,
+     "MAE_el7": 0.574496851167063,
+     "R2_C": 0.6529612181285576,
+     "R2_Ca": 0.6797861550397378,
+     "R2_Cl": 0.6799686941129061,
+     "R2_Mg": 0.28242419833508453,
+     "R2_Na": 0.6558972291268886,
+     "R2_O": 0.2225792072893871,
+     "R2_S": 0.2845455149971134
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.49449479142366987,
+      0.5625682316522277,
+      0.5612241496660944
+     ],
+     "R2_NaHCO3": [
+      0.5817572106781499,
+      0.6724680650760999,
+      0.7093110463607045
+     ],
+     "R2_CaCl2": [
+      0.6338761936351899,
+      0.6989508081581182,
+      0.7072396505862073
+     ],
+     "R2_MgSO4": [
+      0.26785096995766977,
+      0.3162858217224651,
+      0.26712175205137123
+     ],
+     "R2_CaMg": [
+      0.4508635817964298,
+      0.5076183149402916,
+      0.48718070131878927
+     ],
+     "MAE_mean3": [
+      0.3168020483529033,
+      0.2904234121872232,
+      0.2833782571286828
+     ],
+     "MAE_NaHCO3": [
+      0.3341412804529346,
+      0.2868314252915672,
+      0.26880845848205537
+     ],
+     "MAE_CaCl2": [
+      0.24504686211847693,
+      0.21742607444760667,
+      0.2160615519986618
+     ],
+     "MAE_MgSO4": [
+      0.37121800248729836,
+      0.3670127368224957,
+      0.3652647609053312
+     ],
+     "R2_el7": [
+      0.44800948387083495,
+      0.5173571090276571,
+      0.5167029286856544
+     ],
+     "MAE_el7": [
+      0.6104756379594815,
+      0.565625027973518,
+      0.5473898875681895
+     ],
+     "R2_C": [
+      0.5807090362896798,
+      0.6703617864288671,
+      0.7078128316671257
+     ],
+     "R2_Ca": [
+      0.6345596939260513,
+      0.6979390193587345,
+      0.7068597518344278
+     ],
+     "R2_Cl": [
+      0.632986543554425,
+      0.6996953078612475,
+      0.707224230923046
+     ],
+     "R2_Mg": [
+      0.27053700459740593,
+      0.3092644561875374,
+      0.2674711342203102
+     ],
+     "R2_Na": [
+      0.5826815090983275,
+      0.6744390521508427,
+      0.7105711261314956
+     ],
+     "R2_O": [
+      0.16969590934344825,
+      0.24678413489241213,
+      0.25125757763230094
+     ],
+     "R2_S": [
+      0.2648966902865074,
+      0.32301600631395866,
+      0.26572384839087404
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7423043095866314,
+     "within_one_class": 0.9991204925241864,
+     "MAE_mgL": 46.228264681772906
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5703274299179119,
+     "R2_NaHCO3": 0.6681062246392275,
+     "R2_CaCl2": 0.7139557233826976,
+     "R2_MgSO4": 0.3289203417318106,
+     "R2_CaMg": 0.5214380325572541,
+     "MAE_mean3": 0.28782998896508366,
+     "MAE_NaHCO3": 0.29250896239133917,
+     "MAE_CaCl2": 0.2152246252527967,
+     "MAE_MgSO4": 0.35575637925111514,
+     "R2_el7": 0.5259153982723566,
+     "MAE_el7": 0.556840838742984,
+     "R2_C": 0.6667008673840191,
+     "R2_Ca": 0.713472896258424,
+     "R2_Cl": 0.7143713235733833,
+     "R2_Mg": 0.32827419535688973,
+     "R2_Na": 0.6694390596758115,
+     "R2_O": 0.25982611102851105,
+     "R2_S": 0.32932333462945684
+    },
+    "kind": "control",
+    "id": "noinit",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.0771575823887713,
+      "ci95": [
+       0.028351539038656108,
+       0.13124476579210206
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.06103237151025387,
+      "ci95": [
+       0.016172230054620616,
+       0.11093008191984939
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.05547443184128992,
+      "ci95": [
+       -0.007257154315706093,
+       0.11843809041890078
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.07214825084818166,
+      "ci95": [
+       0.038598940757024726,
+       0.11041558691427658
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": -0.0025735439978763486,
+      "ci95": [
+       -0.06467329025339426,
+       0.06464806783246883
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.1135224076804564,
+      "ci95": [
+       0.01964857980861824,
+       0.21673131364847004
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "Step losses off, no init": {
+    "label": "Step losses off, no init",
+    "runs": [
+     "sess_conconly_s0",
+     "sess_conconly_s1",
+     "sess_conconly_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.5079197849490251,
+     "R2_NaHCO3": 0.5948660000575811,
+     "R2_CaCl2": 0.7274342615334802,
+     "R2_MgSO4": 0.20145909325601422,
+     "R2_CaMg": 0.46444667739474726,
+     "MAE_mean3": 0.297412906210117,
+     "MAE_NaHCO3": 0.3024591932510638,
+     "MAE_CaCl2": 0.2057588449568736,
+     "MAE_MgSO4": 0.38402068042241383,
+     "R2_el7": 0.45540209395445636,
+     "MAE_el7": 0.5804588598310235,
+     "R2_C": 0.596589288759067,
+     "R2_Ca": 0.7291000729641498,
+     "R2_Cl": 0.7253666858550166,
+     "R2_Mg": 0.20229362261858838,
+     "R2_Na": 0.5929325469924421,
+     "R2_O": 0.14117043670649457,
+     "R2_S": 0.2003620037854362
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.4949560142841534,
+      0.5048369160978736,
+      0.5239664244650483
+     ],
+     "R2_NaHCO3": [
+      0.5760218867930089,
+      0.5892015841444541,
+      0.6193745292352801
+     ],
+     "R2_CaCl2": [
+      0.736756505350842,
+      0.7505736815412061,
+      0.6949725977083925
+     ],
+     "R2_MgSO4": [
+      0.1720896507086095,
+      0.1747354826079609,
+      0.2575521464514723
+     ],
+     "R2_CaMg": [
+      0.45442307802972576,
+      0.4626545820745835,
+      0.4762623720799324
+     ],
+     "MAE_mean3": [
+      0.30025706147298337,
+      0.3005906911722483,
+      0.2913909659851195
+     ],
+     "MAE_NaHCO3": [
+      0.30743785265410484,
+      0.3052991728512153,
+      0.2946405542478712
+     ],
+     "MAE_CaCl2": [
+      0.20221040824472433,
+      0.19804509365464262,
+      0.2170210329712538
+     ],
+     "MAE_MgSO4": [
+      0.3911229235201209,
+      0.39842780701088715,
+      0.36251131073623344
+     ],
+     "R2_el7": [
+      0.43735554574894503,
+      0.44255832195103,
+      0.486292414163394
+     ],
+     "MAE_el7": [
+      0.5862174019402843,
+      0.5979010430183943,
+      0.5572581345343922
+     ],
+     "R2_C": [
+      0.5823326133761867,
+      0.5865088875446642,
+      0.6209263653563498
+     ],
+     "R2_Ca": [
+      0.7364293270225666,
+      0.7500848996684921,
+      0.7007859922013909
+     ],
+     "R2_Cl": [
+      0.7365955021355379,
+      0.7507181320108044,
+      0.6887864234187075
+     ],
+     "R2_Mg": [
+      0.1712321234065597,
+      0.1765290108604538,
+      0.2591197335887516
+     ],
+     "R2_Na": [
+      0.5694101264359495,
+      0.5916813122168862,
+      0.6177062023244906
+     ],
+     "R2_O": [
+      0.09285616729171897,
+      0.06976305472010291,
+      0.26089208810766185
+     ],
+     "R2_S": [
+      0.17263296057409594,
+      0.1726229566358064,
+      0.25583009414640623
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7080035180299032,
+     "within_one_class": 1.0,
+     "MAE_mgL": 50.2597279587574
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5399652242434502,
+     "R2_NaHCO3": 0.6097698776485887,
+     "R2_CaCl2": 0.7595197429349367,
+     "R2_MgSO4": 0.2506060521468253,
+     "R2_CaMg": 0.5050628975408811,
+     "MAE_mean3": 0.2896896301258417,
+     "MAE_NaHCO3": 0.2995534240413151,
+     "MAE_CaCl2": 0.19683874576051918,
+     "MAE_MgSO4": 0.37267672057569085,
+     "R2_el7": 0.48957713994229773,
+     "MAE_el7": 0.5664360091897135,
+     "R2_C": 0.6116751732779628,
+     "R2_Ca": 0.7597151741612458,
+     "R2_Cl": 0.7592126975499767,
+     "R2_Mg": 0.25151006484709915,
+     "R2_Na": 0.607798901061653,
+     "R2_O": 0.18752296484235198,
+     "R2_S": 0.24960500385579487
+    },
+    "kind": "control",
+    "id": "conconly",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.11577866229569705,
+      "ci95": [
+       0.06350513813348581,
+       0.17405357950198408
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.0925416441418927,
+      "ci95": [
+       0.04637619039858231,
+       0.14192971657487222
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.07291528713171286,
+      "ci95": [
+       0.01518106281456972,
+       0.13883125279981698
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.13179435816225205,
+      "ci95": [
+       0.0917882686558099,
+       0.18417451910229768
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": -0.049985588071518205,
+      "ci95": [
+       -0.09956304155985997,
+       0.0009510776187076627
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.19581616233494423,
+      "ci95": [
+       0.09701504670288644,
+       0.31434803881530426
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "Step losses off, init kept": {
+    "label": "Step losses off, init kept",
+    "runs": [
+     "sess_conconly_init_s0",
+     "sess_conconly_init_s1",
+     "sess_conconly_init_s2",
+     "sess_conconly_init_s3",
+     "sess_conconly_init_s4"
+    ],
+    "n_seeds": 5,
+    "mean": {
+     "R2_mean3": 0.5643201560068272,
+     "R2_NaHCO3": 0.7065028588955669,
+     "R2_CaCl2": 0.6457270493171856,
+     "R2_MgSO4": 0.3407305598077291,
+     "R2_CaMg": 0.4932288045624572,
+     "MAE_mean3": 0.2812730065488774,
+     "MAE_NaHCO3": 0.2578405374587368,
+     "MAE_CaCl2": 0.23026380108025585,
+     "MAE_MgSO4": 0.3557146811076394,
+     "R2_el7": 0.5316804620266947,
+     "MAE_el7": 0.5327355193948009,
+     "R2_C": 0.7064437361438207,
+     "R2_Ca": 0.6459631173734427,
+     "R2_Cl": 0.6450592882557948,
+     "R2_Mg": 0.3392404209621148,
+     "R2_Na": 0.7063000288862542,
+     "R2_O": 0.3371837829915914,
+     "R2_S": 0.3415728595738445
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.549073956204813,
+      0.5843465520813463,
+      0.5499484361998779,
+      0.5642133392467327,
+      0.5740184963013659
+     ],
+     "R2_NaHCO3": [
+      0.7542959167894593,
+      0.7085813592426958,
+      0.7077059487075936,
+      0.6610524164184801,
+      0.7008786533196053
+     ],
+     "R2_CaCl2": [
+      0.5914914871368474,
+      0.6474111497073827,
+      0.6605585196546946,
+      0.6568188395559261,
+      0.6723552505310767
+     ],
+     "R2_MgSO4": [
+      0.3014344646881325,
+      0.3970471472939602,
+      0.2815808402373454,
+      0.37476876176579177,
+      0.34882158505341565
+     ],
+     "R2_CaMg": [
+      0.44646297591248996,
+      0.5222291485006714,
+      0.47106967994602,
+      0.5157938006608589,
+      0.5105884177922462
+     ],
+     "MAE_mean3": [
+      0.28631338741869494,
+      0.27323640775502306,
+      0.2851551874960947,
+      0.2842471671791169,
+      0.2774128828954571
+     ],
+     "MAE_NaHCO3": [
+      0.2434329723934385,
+      0.26124898153590653,
+      0.25453770781884405,
+      0.26707983862284307,
+      0.26290318692265213
+     ],
+     "MAE_CaCl2": [
+      0.24823654610123044,
+      0.22667876821709182,
+      0.2262389400389075,
+      0.22939377975967126,
+      0.22077097128437817
+     ],
+     "MAE_MgSO4": [
+      0.3672706437614159,
+      0.33178147351207077,
+      0.37468891463053255,
+      0.3562678831548364,
+      0.34856449047934096
+     ],
+     "R2_el7": [
+      0.5114681262060884,
+      0.5585212248821115,
+      0.5094320340792066,
+      0.5398024254247253,
+      0.5391784995413419
+     ],
+     "MAE_el7": [
+      0.5514351583362929,
+      0.505126800810756,
+      0.5496701902144369,
+      0.5290027079360241,
+      0.5284427396764946
+     ],
+     "R2_C": [
+      0.7581329334127692,
+      0.708453826678134,
+      0.7022002813918808,
+      0.6600046137552249,
+      0.7034270254810953
+     ],
+     "R2_Ca": [
+      0.5903297796201898,
+      0.6491348996053885,
+      0.6596918960160545,
+      0.6548633738353089,
+      0.6757956377902716
+     ],
+     "R2_Cl": [
+      0.5924024802968941,
+      0.645164654832657,
+      0.6610364259509405,
+      0.6585587300146709,
+      0.6681341501838123
+     ],
+     "R2_Mg": [
+      0.29536971818162805,
+      0.40227950088223663,
+      0.2765460284516297,
+      0.3729431279834854,
+      0.34906372931159424
+     ],
+     "R2_Na": [
+      0.7502882603825265,
+      0.7081860598573453,
+      0.7130052056355347,
+      0.6619136693519939,
+      0.6981069492038703
+     ],
+     "R2_O": [
+      0.2866095710214155,
+      0.40544799143868804,
+      0.2679173896503395,
+      0.39401567055500364,
+      0.3319282922925101
+     ],
+     "R2_S": [
+      0.3071441405271962,
+      0.39098164088033127,
+      0.28562701145806624,
+      0.3763177924773903,
+      0.3477937125262386
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7488126649076516,
+     "within_one_class": 1.0,
+     "MAE_mgL": 51.3669700366655
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5921999470295922,
+     "R2_NaHCO3": 0.7191995430429949,
+     "R2_CaCl2": 0.6713131284097673,
+     "R2_MgSO4": 0.3860871696360144,
+     "R2_CaMg": 0.5287001490228909,
+     "MAE_mean3": 0.27261565230662294,
+     "MAE_NaHCO3": 0.25234189951954544,
+     "MAE_CaCl2": 0.22066006927817358,
+     "MAE_MgSO4": 0.3448449881221497,
+     "R2_el7": 0.5601314553724396,
+     "MAE_el7": 0.5177476444875254,
+     "R2_C": 0.7192592008757184,
+     "R2_Ca": 0.6716897525118242,
+     "R2_Cl": 0.6708745095575634,
+     "R2_Mg": 0.385022047883811,
+     "R2_Na": 0.7190860687492053,
+     "R2_O": 0.3679525178281545,
+     "R2_S": 0.3870360902008009
+    },
+    "kind": "control",
+    "id": "conconly_init",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.03950029422345869,
+      "ci95": [
+       0.012762368309938479,
+       0.0695278857857875
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.03614127308409065,
+      "ci95": [
+       0.010917560756578555,
+       0.063645741771345
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.04413315996400291,
+      "ci95": [
+       0.006263385314973672,
+       0.08585565978730489
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.020157499324266248,
+      "ci95": [
+       0.0010833355115614175,
+       0.04235705730692795
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.03172162414477642,
+      "ci95": [
+       -0.0210422769101773,
+       0.08949905701211529
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.05654469578322935,
+      "ci95": [
+       0.000500275127712464,
+       0.12065537068322772
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   },
+   "No SEM branch": {
+    "label": "No SEM branch",
+    "runs": [
+     "sess_nosem_s0",
+     "sess_nosem_s1",
+     "sess_nosem_s2"
+    ],
+    "n_seeds": 3,
+    "mean": {
+     "R2_mean3": 0.5717701033407856,
+     "R2_NaHCO3": 0.6992425917824794,
+     "R2_CaCl2": 0.6281525870228694,
+     "R2_MgSO4": 0.38791513121700794,
+     "R2_CaMg": 0.5080338591199386,
+     "MAE_mean3": 0.2810702215835377,
+     "MAE_NaHCO3": 0.2643773050662605,
+     "MAE_CaCl2": 0.24572405753789917,
+     "MAE_MgSO4": 0.3331093021464537,
+     "R2_el7": 0.544803355851004,
+     "MAE_el7": 0.5157202517122071,
+     "R2_C": 0.6999326228179085,
+     "R2_Ca": 0.6256108215630293,
+     "R2_Cl": 0.6300763891155047,
+     "R2_Mg": 0.3834223399383087,
+     "R2_Na": 0.6980945576712084,
+     "R2_O": 0.38452550690283244,
+     "R2_S": 0.3919612529482355
+    },
+    "seeds": {
+     "R2_mean3": [
+      0.5807824674725302,
+      0.5787302564124723,
+      0.5557975861373543
+     ],
+     "R2_NaHCO3": [
+      0.7793727485743159,
+      0.6738664723004089,
+      0.6444885544727136
+     ],
+     "R2_CaCl2": [
+      0.6281449784557416,
+      0.6471923339684627,
+      0.609120448644404
+     ],
+     "R2_MgSO4": [
+      0.33482967538753317,
+      0.4151319629685456,
+      0.41378375529494515
+     ],
+     "R2_CaMg": [
+      0.48148732692163737,
+      0.5311621484685041,
+      0.5114521019696745
+     ],
+     "MAE_mean3": [
+      0.27460966228442746,
+      0.28039019999791365,
+      0.2882108024682722
+     ],
+     "MAE_NaHCO3": [
+      0.23119440934274316,
+      0.278744102350011,
+      0.28319340350602734
+     ],
+     "MAE_CaCl2": [
+      0.24138913313442925,
+      0.24467694193203404,
+      0.25110609754723423
+     ],
+     "MAE_MgSO4": [
+      0.3512454443761101,
+      0.3177495557116959,
+      0.330332906351555
+     ],
+     "R2_el7": [
+      0.5524921728693395,
+      0.5481835411940067,
+      0.5337343534896658
+     ],
+     "MAE_el7": [
+      0.5143794013089699,
+      0.5086428511043877,
+      0.5241385027232639
+     ],
+     "R2_C": [
+      0.7838266025675282,
+      0.6744702554470992,
+      0.6415010104390984
+     ],
+     "R2_Ca": [
+      0.6260965540670352,
+      0.6444140378236338,
+      0.6063218727984186
+     ],
+     "R2_Cl": [
+      0.6298615791417349,
+      0.64939190205265,
+      0.6109756861521292
+     ],
+     "R2_Mg": [
+      0.3331273129411928,
+      0.4092450552632636,
+      0.4078946516104698
+     ],
+     "R2_Na": [
+      0.7743988708165939,
+      0.6729427115347448,
+      0.6469420906622867
+     ],
+     "R2_O": [
+      0.3842448012194729,
+      0.36615226249135624,
+      0.4031794569976682
+     ],
+     "R2_S": [
+      0.33588948933181795,
+      0.42066856374529926,
+      0.4193257057675893
+     ]
+    },
+    "hardness": {
+     "accuracy": 0.7783641160949868,
+     "within_one_class": 1.0,
+     "MAE_mgL": 46.47132932036198
+    },
+    "seed_ensemble": {
+     "R2_mean3": 0.5847210559045424,
+     "R2_NaHCO3": 0.7067165191468525,
+     "R2_CaCl2": 0.6380925105490678,
+     "R2_MgSO4": 0.4093541380177067,
+     "R2_CaMg": 0.5237233242833872,
+     "MAE_mean3": 0.27690320412842134,
+     "MAE_NaHCO3": 0.26199049114027667,
+     "MAE_CaCl2": 0.24217798000589844,
+     "MAE_MgSO4": 0.32654114123908895,
+     "R2_el7": 0.5582249746600588,
+     "MAE_el7": 0.5091453222027825,
+     "R2_C": 0.7081797114611341,
+     "R2_Ca": 0.6364347201849059,
+     "R2_Cl": 0.6395359884229759,
+     "R2_Mg": 0.40606909018166737,
+     "R2_Na": 0.7051542146948881,
+     "R2_O": 0.3997118038208709,
+     "R2_S": 0.41248929385396893
+    },
+    "kind": "control",
+    "id": "nosem",
+    "ours_minus_this": {
+     "R2_el7": {
+      "delta": 0.026377400399149376,
+      "ci95": [
+       0.005904019154961216,
+       0.050742668224487184
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_mean3": {
+      "delta": 0.028691325750132224,
+      "ci95": [
+       0.008194907837654114,
+       0.0531329756775152
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaMg": {
+      "delta": 0.029328105406521532,
+      "ci95": [
+       -0.001235260285817335,
+       0.06318879667869653
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_NaHCO3": {
+      "delta": 0.02741776643735372,
+      "ci95": [
+       0.007707036937152376,
+       0.04925452549006837
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_CaCl2": {
+      "delta": 0.04929608643909267,
+      "ci95": [
+       0.012724243095209763,
+       0.08840418740123211
+      ],
+      "n_nonfinite": 0
+     },
+     "R2_MgSO4": {
+      "delta": 0.009360124373950507,
+      "ci95": [
+       -0.03727391189161671,
+       0.05454285999889207
+      ],
+      "n_nonfinite": 0
+     }
+    }
+   }
+  },
+  "strongest_by_R2_el7": "tf_efficientnetv2_s"
+ },
+ "warnings": [],
+ "signature": "ab72fe93f97f775bd558c6f9b7d6d552ce02fb792f059ef36ef88127064cd766",
+ "created": "2026-11-30T00:17:52+08:00"
+}

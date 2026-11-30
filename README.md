@@ -190,6 +190,25 @@ One fold of the full model trains in about 25 minutes on one RTX 5090 (60 epochs
 predicts one image in under 20 ms. Training on a GPU is not bit-for-bit deterministic, so a retrained run differs
 slightly from the reported one (by about ±0.01 in R² per seed).
 
+## Revision
+
+Code and result files of the revised version of the study are in [`revision/`](revision/); start with
+[`revision/README.md`](revision/README.md). The written protocol of the revision experiments and its amendment log are
+not public during peer review; `revision/PROTOCOL.sha256` lists the SHA-256 values of the file, so that it can be
+checked if it is released. The text above describes the first version, whose files are unchanged. Its numbers and those
+of the revision should not be mixed.
+
+**Sample composition.** “Data” above leaves out a constant background. Besides the four salts, the preparation workbook
+assigns to each sample a background solution at one tenth of the sample volume, with five minor components: Na₂SO₄
+(0.35 mM), NaH₂PO₄ (0.033 mM), KF (0.04 mM), Fe(NO₃)₃ (0.005 mM) and CuSO₄ (0.00024 mM). An earlier stock sheet of the
+same laboratory treats these figures as the intended levels in a sample and makes the stock tenfold stronger, so they
+are used here as nominal levels in a sample. Nothing documents how the stock for this sample set was made; were it not a
+concentrate, the background would be ten times weaker. Stock strengths and any chemical analysis are undocumented too.
+The workbook's recipe tables put MgCl₂ at 0.25 mM. `data/element_concentrations.csv` and all targets hold only what the
+four design salts contribute. The nominal background would add 0.733 mM Na, 0.350 mM S and 1.578 mM O to each sample
+(plus K, P, F, Fe, N and Cu); targets, per-salt and per-element R² and absolute errors, and hardness values stay as
+they are. More in [`revision/README.md`](revision/README.md#sample-composition).
+
 ## License
 
 Code: MIT (see `LICENSE`). Data: CC BY 4.0 (figshare record above). The accompanying paper is under review; its

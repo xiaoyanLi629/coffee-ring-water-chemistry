@@ -1,0 +1,3182 @@
+{
+ "split": "data/splits/cv5_seed2026.json",
+ "part": "test",
+ "batch_size": 8,
+ "rule": "within each batch of the dataset order, droplet j receives the maps of droplet j-1 (maps.roll(1, 0))",
+ "total": {
+  "n": 625,
+  "same_recipe": 445,
+  "same_NaHCO3": 585,
+  "same_table": 585,
+  "self_donor": 0
+ },
+ "per_fold": [
+  {
+   "fold": 0,
+   "n": 125,
+   "same_recipe": 89,
+   "same_NaHCO3": 117,
+   "same_table": 117,
+   "self_donor": 0
+  },
+  {
+   "fold": 1,
+   "n": 125,
+   "same_recipe": 89,
+   "same_NaHCO3": 117,
+   "same_table": 117,
+   "self_donor": 0
+  },
+  {
+   "fold": 2,
+   "n": 125,
+   "same_recipe": 89,
+   "same_NaHCO3": 117,
+   "same_table": 117,
+   "self_donor": 0
+  },
+  {
+   "fold": 3,
+   "n": 125,
+   "same_recipe": 89,
+   "same_NaHCO3": 117,
+   "same_table": 117,
+   "self_donor": 0
+  },
+  {
+   "fold": 4,
+   "n": 125,
+   "same_recipe": 89,
+   "same_NaHCO3": 117,
+   "same_table": 117,
+   "self_donor": 0
+  }
+ ],
+ "pairs": [
+  {
+   "fold": 0,
+   "recipient": "T1_S5_1_rep",
+   "donor": "T1_S16_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S5_2_rep",
+   "donor": "T1_S5_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S5_3_rep",
+   "donor": "T1_S5_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S5_4_rep",
+   "donor": "T1_S5_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S5_5_rep",
+   "donor": "T1_S5_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S16_1_rep",
+   "donor": "T1_S5_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S16_2_rep",
+   "donor": "T1_S16_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S16_3_rep",
+   "donor": "T1_S16_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S16_4_rep",
+   "donor": "T1_S21_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S16_5_rep",
+   "donor": "T1_S16_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S20_1_rep",
+   "donor": "T1_S16_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S20_2_rep",
+   "donor": "T1_S20_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S20_3_rep",
+   "donor": "T1_S20_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S20_4_rep",
+   "donor": "T1_S20_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S20_5_rep",
+   "donor": "T1_S20_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S21_1_rep",
+   "donor": "T1_S20_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S21_2_rep",
+   "donor": "T1_S22_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S21_3_rep",
+   "donor": "T1_S21_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S21_4_rep",
+   "donor": "T1_S21_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S21_5_rep",
+   "donor": "T1_S21_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S22_1_rep",
+   "donor": "T1_S21_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S22_2_rep",
+   "donor": "T1_S22_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S22_3_rep",
+   "donor": "T1_S22_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S22_4_rep",
+   "donor": "T1_S22_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T1_S22_5_rep",
+   "donor": "T2_S4_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S3_1_rep",
+   "donor": "T1_S22_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S3_2_rep",
+   "donor": "T2_S3_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S3_3_rep",
+   "donor": "T2_S3_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S3_4_rep",
+   "donor": "T2_S3_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S3_5_rep",
+   "donor": "T2_S3_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S4_1_rep",
+   "donor": "T2_S3_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S4_2_rep",
+   "donor": "T2_S4_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S4_3_rep",
+   "donor": "T2_S9_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S4_4_rep",
+   "donor": "T2_S4_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S4_5_rep",
+   "donor": "T2_S4_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S9_1_rep",
+   "donor": "T2_S4_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S9_2_rep",
+   "donor": "T2_S9_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S9_3_rep",
+   "donor": "T2_S9_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S9_4_rep",
+   "donor": "T2_S9_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S9_5_rep",
+   "donor": "T2_S9_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S14_1_rep",
+   "donor": "T2_S15_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S14_2_rep",
+   "donor": "T2_S14_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S14_3_rep",
+   "donor": "T2_S14_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S14_4_rep",
+   "donor": "T2_S14_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S14_5_rep",
+   "donor": "T2_S14_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S15_1_rep",
+   "donor": "T2_S14_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S15_2_rep",
+   "donor": "T2_S15_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S15_3_rep",
+   "donor": "T2_S15_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S15_4_rep",
+   "donor": "T3_S8_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T2_S15_5_rep",
+   "donor": "T2_S15_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S2_1_rep",
+   "donor": "T2_S15_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S2_2_rep",
+   "donor": "T3_S2_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S2_3_rep",
+   "donor": "T3_S2_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S2_4_rep",
+   "donor": "T3_S2_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S2_5_rep",
+   "donor": "T3_S2_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S8_1_rep",
+   "donor": "T3_S2_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S8_2_rep",
+   "donor": "T3_S13_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S8_3_rep",
+   "donor": "T3_S8_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S8_4_rep",
+   "donor": "T3_S8_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S8_5_rep",
+   "donor": "T3_S8_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S13_1_rep",
+   "donor": "T3_S8_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S13_2_rep",
+   "donor": "T3_S13_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S13_3_rep",
+   "donor": "T3_S13_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S13_4_rep",
+   "donor": "T3_S13_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S13_5_rep",
+   "donor": "T3_S23_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S17_1_rep",
+   "donor": "T3_S13_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S17_2_rep",
+   "donor": "T3_S17_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S17_3_rep",
+   "donor": "T3_S17_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S17_4_rep",
+   "donor": "T3_S17_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S17_5_rep",
+   "donor": "T3_S17_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S23_1_rep",
+   "donor": "T3_S17_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S23_2_rep",
+   "donor": "T3_S23_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S23_3_rep",
+   "donor": "T4_S1_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S23_4_rep",
+   "donor": "T3_S23_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T3_S23_5_rep",
+   "donor": "T3_S23_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S1_1_rep",
+   "donor": "T3_S23_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S1_2_rep",
+   "donor": "T4_S1_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S1_3_rep",
+   "donor": "T4_S1_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S1_4_rep",
+   "donor": "T4_S1_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S1_5_rep",
+   "donor": "T4_S1_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S17_1_rep",
+   "donor": "T4_S18_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S17_2_rep",
+   "donor": "T4_S17_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S17_3_rep",
+   "donor": "T4_S17_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S17_4_rep",
+   "donor": "T4_S17_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S17_5_rep",
+   "donor": "T4_S17_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S18_1_rep",
+   "donor": "T4_S17_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S18_2_rep",
+   "donor": "T4_S18_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S18_3_rep",
+   "donor": "T4_S18_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S18_4_rep",
+   "donor": "T4_S25_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S18_5_rep",
+   "donor": "T4_S18_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S24_1_rep",
+   "donor": "T4_S18_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S24_2_rep",
+   "donor": "T4_S24_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S24_3_rep",
+   "donor": "T4_S24_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S24_4_rep",
+   "donor": "T4_S24_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S24_5_rep",
+   "donor": "T4_S24_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S25_1_rep",
+   "donor": "T4_S24_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S25_2_rep",
+   "donor": "T5_S2_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S25_3_rep",
+   "donor": "T4_S25_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S25_4_rep",
+   "donor": "T4_S25_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T4_S25_5_rep",
+   "donor": "T4_S25_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S2_1_rep",
+   "donor": "T4_S25_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S2_2_rep",
+   "donor": "T5_S2_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S2_3_rep",
+   "donor": "T5_S2_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S2_4_rep",
+   "donor": "T5_S2_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S2_5_rep",
+   "donor": "T5_S8_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S6_1_rep",
+   "donor": "T5_S2_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S6_2_rep",
+   "donor": "T5_S6_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S6_3_rep",
+   "donor": "T5_S6_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S6_4_rep",
+   "donor": "T5_S6_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S6_5_rep",
+   "donor": "T5_S6_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S8_1_rep",
+   "donor": "T5_S6_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S8_2_rep",
+   "donor": "T5_S8_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S8_3_rep",
+   "donor": "T5_S12_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S8_4_rep",
+   "donor": "T5_S8_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S8_5_rep",
+   "donor": "T5_S8_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S12_1_rep",
+   "donor": "T5_S8_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S12_2_rep",
+   "donor": "T5_S12_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S12_3_rep",
+   "donor": "T5_S12_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S12_4_rep",
+   "donor": "T5_S12_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S12_5_rep",
+   "donor": "T5_S12_4_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S14_1_rep",
+   "donor": "T5_S14_5_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S14_2_rep",
+   "donor": "T5_S14_1_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S14_3_rep",
+   "donor": "T5_S14_2_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S14_4_rep",
+   "donor": "T5_S14_3_rep"
+  },
+  {
+   "fold": 0,
+   "recipient": "T5_S14_5_rep",
+   "donor": "T5_S14_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S3_1_rep",
+   "donor": "T1_S12_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S3_2_rep",
+   "donor": "T1_S3_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S3_3_rep",
+   "donor": "T1_S3_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S3_4_rep",
+   "donor": "T1_S3_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S3_5_rep",
+   "donor": "T1_S3_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S12_1_rep",
+   "donor": "T1_S3_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S12_2_rep",
+   "donor": "T1_S12_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S12_3_rep",
+   "donor": "T1_S12_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S12_4_rep",
+   "donor": "T1_S19_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S12_5_rep",
+   "donor": "T1_S12_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S14_1_rep",
+   "donor": "T1_S12_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S14_2_rep",
+   "donor": "T1_S14_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S14_3_rep",
+   "donor": "T1_S14_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S14_4_rep",
+   "donor": "T1_S14_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S14_5_rep",
+   "donor": "T1_S14_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S19_1_rep",
+   "donor": "T1_S14_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S19_2_rep",
+   "donor": "T1_S23_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S19_3_rep",
+   "donor": "T1_S19_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S19_4_rep",
+   "donor": "T1_S19_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S19_5_rep",
+   "donor": "T1_S19_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S23_1_rep",
+   "donor": "T1_S19_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S23_2_rep",
+   "donor": "T1_S23_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S23_3_rep",
+   "donor": "T1_S23_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S23_4_rep",
+   "donor": "T1_S23_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T1_S23_5_rep",
+   "donor": "T2_S17_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S13_1_rep",
+   "donor": "T1_S23_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S13_2_rep",
+   "donor": "T2_S13_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S13_3_rep",
+   "donor": "T2_S13_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S13_4_rep",
+   "donor": "T2_S13_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S13_5_rep",
+   "donor": "T2_S13_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S17_1_rep",
+   "donor": "T2_S13_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S17_2_rep",
+   "donor": "T2_S17_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S17_3_rep",
+   "donor": "T2_S18_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S17_4_rep",
+   "donor": "T2_S17_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S17_5_rep",
+   "donor": "T2_S17_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S18_1_rep",
+   "donor": "T2_S17_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S18_2_rep",
+   "donor": "T2_S18_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S18_3_rep",
+   "donor": "T2_S18_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S18_4_rep",
+   "donor": "T2_S18_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S18_5_rep",
+   "donor": "T2_S18_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S21_1_rep",
+   "donor": "T2_S23_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S21_2_rep",
+   "donor": "T2_S21_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S21_3_rep",
+   "donor": "T2_S21_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S21_4_rep",
+   "donor": "T2_S21_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S21_5_rep",
+   "donor": "T2_S21_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S23_1_rep",
+   "donor": "T2_S21_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S23_2_rep",
+   "donor": "T2_S23_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S23_3_rep",
+   "donor": "T2_S23_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S23_4_rep",
+   "donor": "T3_S3_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T2_S23_5_rep",
+   "donor": "T2_S23_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S1_1_rep",
+   "donor": "T2_S23_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S1_2_rep",
+   "donor": "T3_S1_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S1_3_rep",
+   "donor": "T3_S1_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S1_4_rep",
+   "donor": "T3_S1_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S1_5_rep",
+   "donor": "T3_S1_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S3_1_rep",
+   "donor": "T3_S1_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S3_2_rep",
+   "donor": "T3_S4_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S3_3_rep",
+   "donor": "T3_S3_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S3_4_rep",
+   "donor": "T3_S3_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S3_5_rep",
+   "donor": "T3_S3_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S4_1_rep",
+   "donor": "T3_S3_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S4_2_rep",
+   "donor": "T3_S4_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S4_3_rep",
+   "donor": "T3_S4_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S4_4_rep",
+   "donor": "T3_S4_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S4_5_rep",
+   "donor": "T3_S25_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S10_1_rep",
+   "donor": "T3_S4_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S10_2_rep",
+   "donor": "T3_S10_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S10_3_rep",
+   "donor": "T3_S10_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S10_4_rep",
+   "donor": "T3_S10_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S10_5_rep",
+   "donor": "T3_S10_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S25_1_rep",
+   "donor": "T3_S10_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S25_2_rep",
+   "donor": "T3_S25_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S25_3_rep",
+   "donor": "T4_S2_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S25_4_rep",
+   "donor": "T3_S25_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T3_S25_5_rep",
+   "donor": "T3_S25_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S2_1_rep",
+   "donor": "T3_S25_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S2_2_rep",
+   "donor": "T4_S2_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S2_3_rep",
+   "donor": "T4_S2_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S2_4_rep",
+   "donor": "T4_S2_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S2_5_rep",
+   "donor": "T4_S2_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S7_1_rep",
+   "donor": "T4_S10_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S7_2_rep",
+   "donor": "T4_S7_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S7_3_rep",
+   "donor": "T4_S7_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S7_4_rep",
+   "donor": "T4_S7_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S7_5_rep",
+   "donor": "T4_S7_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S10_1_rep",
+   "donor": "T4_S7_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S10_2_rep",
+   "donor": "T4_S10_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S10_3_rep",
+   "donor": "T4_S10_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S10_4_rep",
+   "donor": "T4_S23_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S10_5_rep",
+   "donor": "T4_S10_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S11_1_rep",
+   "donor": "T4_S10_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S11_2_rep",
+   "donor": "T4_S11_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S11_3_rep",
+   "donor": "T4_S11_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S11_4_rep",
+   "donor": "T4_S11_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S11_5_rep",
+   "donor": "T4_S11_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S23_1_rep",
+   "donor": "T4_S11_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S23_2_rep",
+   "donor": "T5_S1_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S23_3_rep",
+   "donor": "T4_S23_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S23_4_rep",
+   "donor": "T4_S23_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T4_S23_5_rep",
+   "donor": "T4_S23_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S1_1_rep",
+   "donor": "T4_S23_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S1_2_rep",
+   "donor": "T5_S1_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S1_3_rep",
+   "donor": "T5_S1_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S1_4_rep",
+   "donor": "T5_S1_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S1_5_rep",
+   "donor": "T5_S16_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S3_1_rep",
+   "donor": "T5_S1_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S3_2_rep",
+   "donor": "T5_S3_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S3_3_rep",
+   "donor": "T5_S3_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S3_4_rep",
+   "donor": "T5_S3_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S3_5_rep",
+   "donor": "T5_S3_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S16_1_rep",
+   "donor": "T5_S3_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S16_2_rep",
+   "donor": "T5_S16_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S16_3_rep",
+   "donor": "T5_S18_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S16_4_rep",
+   "donor": "T5_S16_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S16_5_rep",
+   "donor": "T5_S16_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S18_1_rep",
+   "donor": "T5_S16_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S18_2_rep",
+   "donor": "T5_S18_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S18_3_rep",
+   "donor": "T5_S18_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S18_4_rep",
+   "donor": "T5_S18_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S18_5_rep",
+   "donor": "T5_S18_4_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S25_1_rep",
+   "donor": "T5_S25_5_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S25_2_rep",
+   "donor": "T5_S25_1_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S25_3_rep",
+   "donor": "T5_S25_2_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S25_4_rep",
+   "donor": "T5_S25_3_rep"
+  },
+  {
+   "fold": 1,
+   "recipient": "T5_S25_5_rep",
+   "donor": "T5_S25_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S7_1_rep",
+   "donor": "T1_S9_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S7_2_rep",
+   "donor": "T1_S7_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S7_3_rep",
+   "donor": "T1_S7_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S7_4_rep",
+   "donor": "T1_S7_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S7_5_rep",
+   "donor": "T1_S7_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S9_1_rep",
+   "donor": "T1_S7_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S9_2_rep",
+   "donor": "T1_S9_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S9_3_rep",
+   "donor": "T1_S9_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S9_4_rep",
+   "donor": "T1_S17_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S9_5_rep",
+   "donor": "T1_S9_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S10_1_rep",
+   "donor": "T1_S9_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S10_2_rep",
+   "donor": "T1_S10_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S10_3_rep",
+   "donor": "T1_S10_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S10_4_rep",
+   "donor": "T1_S10_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S10_5_rep",
+   "donor": "T1_S10_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S17_1_rep",
+   "donor": "T1_S10_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S17_2_rep",
+   "donor": "T1_S18_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S17_3_rep",
+   "donor": "T1_S17_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S17_4_rep",
+   "donor": "T1_S17_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S17_5_rep",
+   "donor": "T1_S17_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S18_1_rep",
+   "donor": "T1_S17_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S18_2_rep",
+   "donor": "T1_S18_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S18_3_rep",
+   "donor": "T1_S18_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S18_4_rep",
+   "donor": "T1_S18_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T1_S18_5_rep",
+   "donor": "T2_S2_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S1_1_rep",
+   "donor": "T1_S18_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S1_2_rep",
+   "donor": "T2_S1_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S1_3_rep",
+   "donor": "T2_S1_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S1_4_rep",
+   "donor": "T2_S1_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S1_5_rep",
+   "donor": "T2_S1_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S2_1_rep",
+   "donor": "T2_S1_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S2_2_rep",
+   "donor": "T2_S2_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S2_3_rep",
+   "donor": "T2_S7_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S2_4_rep",
+   "donor": "T2_S2_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S2_5_rep",
+   "donor": "T2_S2_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S7_1_rep",
+   "donor": "T2_S2_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S7_2_rep",
+   "donor": "T2_S7_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S7_3_rep",
+   "donor": "T2_S7_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S7_4_rep",
+   "donor": "T2_S7_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S7_5_rep",
+   "donor": "T2_S7_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S8_1_rep",
+   "donor": "T2_S25_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S8_2_rep",
+   "donor": "T2_S8_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S8_3_rep",
+   "donor": "T2_S8_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S8_4_rep",
+   "donor": "T2_S8_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S8_5_rep",
+   "donor": "T2_S8_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S25_1_rep",
+   "donor": "T2_S8_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S25_2_rep",
+   "donor": "T2_S25_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S25_3_rep",
+   "donor": "T2_S25_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S25_4_rep",
+   "donor": "T3_S14_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T2_S25_5_rep",
+   "donor": "T2_S25_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S5_1_rep",
+   "donor": "T2_S25_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S5_2_rep",
+   "donor": "T3_S5_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S5_3_rep",
+   "donor": "T3_S5_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S5_4_rep",
+   "donor": "T3_S5_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S5_5_rep",
+   "donor": "T3_S5_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S14_1_rep",
+   "donor": "T3_S5_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S14_2_rep",
+   "donor": "T3_S16_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S14_3_rep",
+   "donor": "T3_S14_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S14_4_rep",
+   "donor": "T3_S14_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S14_5_rep",
+   "donor": "T3_S14_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S16_1_rep",
+   "donor": "T3_S14_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S16_2_rep",
+   "donor": "T3_S16_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S16_3_rep",
+   "donor": "T3_S16_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S16_4_rep",
+   "donor": "T3_S16_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S16_5_rep",
+   "donor": "T3_S22_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S20_1_rep",
+   "donor": "T3_S16_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S20_2_rep",
+   "donor": "T3_S20_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S20_3_rep",
+   "donor": "T3_S20_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S20_4_rep",
+   "donor": "T3_S20_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S20_5_rep",
+   "donor": "T3_S20_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S22_1_rep",
+   "donor": "T3_S20_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S22_2_rep",
+   "donor": "T3_S22_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S22_3_rep",
+   "donor": "T4_S5_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S22_4_rep",
+   "donor": "T3_S22_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T3_S22_5_rep",
+   "donor": "T3_S22_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S5_1_rep",
+   "donor": "T3_S22_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S5_2_rep",
+   "donor": "T4_S5_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S5_3_rep",
+   "donor": "T4_S5_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S5_4_rep",
+   "donor": "T4_S5_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S5_5_rep",
+   "donor": "T4_S5_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S13_1_rep",
+   "donor": "T4_S16_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S13_2_rep",
+   "donor": "T4_S13_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S13_3_rep",
+   "donor": "T4_S13_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S13_4_rep",
+   "donor": "T4_S13_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S13_5_rep",
+   "donor": "T4_S13_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S16_1_rep",
+   "donor": "T4_S13_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S16_2_rep",
+   "donor": "T4_S16_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S16_3_rep",
+   "donor": "T4_S16_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S16_4_rep",
+   "donor": "T4_S22_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S16_5_rep",
+   "donor": "T4_S16_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S21_1_rep",
+   "donor": "T4_S16_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S21_2_rep",
+   "donor": "T4_S21_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S21_3_rep",
+   "donor": "T4_S21_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S21_4_rep",
+   "donor": "T4_S21_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S21_5_rep",
+   "donor": "T4_S21_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S22_1_rep",
+   "donor": "T4_S21_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S22_2_rep",
+   "donor": "T5_S9_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S22_3_rep",
+   "donor": "T4_S22_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S22_4_rep",
+   "donor": "T4_S22_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T4_S22_5_rep",
+   "donor": "T4_S22_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S9_1_rep",
+   "donor": "T4_S22_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S9_2_rep",
+   "donor": "T5_S9_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S9_3_rep",
+   "donor": "T5_S9_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S9_4_rep",
+   "donor": "T5_S9_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S9_5_rep",
+   "donor": "T5_S20_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S17_1_rep",
+   "donor": "T5_S9_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S17_2_rep",
+   "donor": "T5_S17_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S17_3_rep",
+   "donor": "T5_S17_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S17_4_rep",
+   "donor": "T5_S17_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S17_5_rep",
+   "donor": "T5_S17_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S20_1_rep",
+   "donor": "T5_S17_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S20_2_rep",
+   "donor": "T5_S20_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S20_3_rep",
+   "donor": "T5_S21_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S20_4_rep",
+   "donor": "T5_S20_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S20_5_rep",
+   "donor": "T5_S20_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S21_1_rep",
+   "donor": "T5_S20_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S21_2_rep",
+   "donor": "T5_S21_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S21_3_rep",
+   "donor": "T5_S21_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S21_4_rep",
+   "donor": "T5_S21_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S21_5_rep",
+   "donor": "T5_S21_4_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S24_1_rep",
+   "donor": "T5_S24_5_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S24_2_rep",
+   "donor": "T5_S24_1_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S24_3_rep",
+   "donor": "T5_S24_2_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S24_4_rep",
+   "donor": "T5_S24_3_rep"
+  },
+  {
+   "fold": 2,
+   "recipient": "T5_S24_5_rep",
+   "donor": "T5_S24_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S2_1_rep",
+   "donor": "T1_S6_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S2_2_rep",
+   "donor": "T1_S2_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S2_3_rep",
+   "donor": "T1_S2_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S2_4_rep",
+   "donor": "T1_S2_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S2_5_rep",
+   "donor": "T1_S2_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S6_1_rep",
+   "donor": "T1_S2_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S6_2_rep",
+   "donor": "T1_S6_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S6_3_rep",
+   "donor": "T1_S6_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S6_4_rep",
+   "donor": "T1_S11_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S6_5_rep",
+   "donor": "T1_S6_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S8_1_rep",
+   "donor": "T1_S6_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S8_2_rep",
+   "donor": "T1_S8_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S8_3_rep",
+   "donor": "T1_S8_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S8_4_rep",
+   "donor": "T1_S8_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S8_5_rep",
+   "donor": "T1_S8_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S11_1_rep",
+   "donor": "T1_S8_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S11_2_rep",
+   "donor": "T1_S15_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S11_3_rep",
+   "donor": "T1_S11_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S11_4_rep",
+   "donor": "T1_S11_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S11_5_rep",
+   "donor": "T1_S11_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S15_1_rep",
+   "donor": "T1_S11_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S15_2_rep",
+   "donor": "T1_S15_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S15_3_rep",
+   "donor": "T1_S15_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S15_4_rep",
+   "donor": "T1_S15_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T1_S15_5_rep",
+   "donor": "T2_S10_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S6_1_rep",
+   "donor": "T1_S15_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S6_2_rep",
+   "donor": "T2_S6_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S6_3_rep",
+   "donor": "T2_S6_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S6_4_rep",
+   "donor": "T2_S6_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S6_5_rep",
+   "donor": "T2_S6_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S10_1_rep",
+   "donor": "T2_S6_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S10_2_rep",
+   "donor": "T2_S10_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S10_3_rep",
+   "donor": "T2_S11_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S10_4_rep",
+   "donor": "T2_S10_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S10_5_rep",
+   "donor": "T2_S10_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S11_1_rep",
+   "donor": "T2_S10_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S11_2_rep",
+   "donor": "T2_S11_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S11_3_rep",
+   "donor": "T2_S11_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S11_4_rep",
+   "donor": "T2_S11_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S11_5_rep",
+   "donor": "T2_S11_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S16_1_rep",
+   "donor": "T2_S20_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S16_2_rep",
+   "donor": "T2_S16_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S16_3_rep",
+   "donor": "T2_S16_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S16_4_rep",
+   "donor": "T2_S16_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S16_5_rep",
+   "donor": "T2_S16_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S20_1_rep",
+   "donor": "T2_S16_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S20_2_rep",
+   "donor": "T2_S20_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S20_3_rep",
+   "donor": "T2_S20_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S20_4_rep",
+   "donor": "T3_S15_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T2_S20_5_rep",
+   "donor": "T2_S20_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S6_1_rep",
+   "donor": "T2_S20_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S6_2_rep",
+   "donor": "T3_S6_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S6_3_rep",
+   "donor": "T3_S6_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S6_4_rep",
+   "donor": "T3_S6_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S6_5_rep",
+   "donor": "T3_S6_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S15_1_rep",
+   "donor": "T3_S6_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S15_2_rep",
+   "donor": "T3_S18_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S15_3_rep",
+   "donor": "T3_S15_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S15_4_rep",
+   "donor": "T3_S15_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S15_5_rep",
+   "donor": "T3_S15_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S18_1_rep",
+   "donor": "T3_S15_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S18_2_rep",
+   "donor": "T3_S18_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S18_3_rep",
+   "donor": "T3_S18_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S18_4_rep",
+   "donor": "T3_S18_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S18_5_rep",
+   "donor": "T3_S24_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S21_1_rep",
+   "donor": "T3_S18_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S21_2_rep",
+   "donor": "T3_S21_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S21_3_rep",
+   "donor": "T3_S21_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S21_4_rep",
+   "donor": "T3_S21_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S21_5_rep",
+   "donor": "T3_S21_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S24_1_rep",
+   "donor": "T3_S21_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S24_2_rep",
+   "donor": "T3_S24_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S24_3_rep",
+   "donor": "T4_S6_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S24_4_rep",
+   "donor": "T3_S24_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T3_S24_5_rep",
+   "donor": "T3_S24_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S6_1_rep",
+   "donor": "T3_S24_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S6_2_rep",
+   "donor": "T4_S6_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S6_3_rep",
+   "donor": "T4_S6_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S6_4_rep",
+   "donor": "T4_S6_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S6_5_rep",
+   "donor": "T4_S6_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S8_1_rep",
+   "donor": "T4_S9_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S8_2_rep",
+   "donor": "T4_S8_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S8_3_rep",
+   "donor": "T4_S8_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S8_4_rep",
+   "donor": "T4_S8_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S8_5_rep",
+   "donor": "T4_S8_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S9_1_rep",
+   "donor": "T4_S8_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S9_2_rep",
+   "donor": "T4_S9_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S9_3_rep",
+   "donor": "T4_S9_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S9_4_rep",
+   "donor": "T4_S20_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S9_5_rep",
+   "donor": "T4_S9_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S14_1_rep",
+   "donor": "T4_S9_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S14_2_rep",
+   "donor": "T4_S14_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S14_3_rep",
+   "donor": "T4_S14_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S14_4_rep",
+   "donor": "T4_S14_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S14_5_rep",
+   "donor": "T4_S14_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S20_1_rep",
+   "donor": "T4_S14_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S20_2_rep",
+   "donor": "T5_S4_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S20_3_rep",
+   "donor": "T4_S20_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S20_4_rep",
+   "donor": "T4_S20_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T4_S20_5_rep",
+   "donor": "T4_S20_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S4_1_rep",
+   "donor": "T4_S20_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S4_2_rep",
+   "donor": "T5_S4_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S4_3_rep",
+   "donor": "T5_S4_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S4_4_rep",
+   "donor": "T5_S4_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S4_5_rep",
+   "donor": "T5_S15_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S10_1_rep",
+   "donor": "T5_S4_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S10_2_rep",
+   "donor": "T5_S10_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S10_3_rep",
+   "donor": "T5_S10_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S10_4_rep",
+   "donor": "T5_S10_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S10_5_rep",
+   "donor": "T5_S10_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S15_1_rep",
+   "donor": "T5_S10_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S15_2_rep",
+   "donor": "T5_S15_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S15_3_rep",
+   "donor": "T5_S22_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S15_4_rep",
+   "donor": "T5_S15_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S15_5_rep",
+   "donor": "T5_S15_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S22_1_rep",
+   "donor": "T5_S15_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S22_2_rep",
+   "donor": "T5_S22_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S22_3_rep",
+   "donor": "T5_S22_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S22_4_rep",
+   "donor": "T5_S22_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S22_5_rep",
+   "donor": "T5_S22_4_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S23_1_rep",
+   "donor": "T5_S23_5_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S23_2_rep",
+   "donor": "T5_S23_1_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S23_3_rep",
+   "donor": "T5_S23_2_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S23_4_rep",
+   "donor": "T5_S23_3_rep"
+  },
+  {
+   "fold": 3,
+   "recipient": "T5_S23_5_rep",
+   "donor": "T5_S23_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S1_1_rep",
+   "donor": "T1_S4_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S1_2_rep",
+   "donor": "T1_S1_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S1_3_rep",
+   "donor": "T1_S1_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S1_4_rep",
+   "donor": "T1_S1_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S1_5_rep",
+   "donor": "T1_S1_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S4_1_rep",
+   "donor": "T1_S1_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S4_2_rep",
+   "donor": "T1_S4_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S4_3_rep",
+   "donor": "T1_S4_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S4_4_rep",
+   "donor": "T1_S24_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S4_5_rep",
+   "donor": "T1_S4_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S13_1_rep",
+   "donor": "T1_S4_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S13_2_rep",
+   "donor": "T1_S13_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S13_3_rep",
+   "donor": "T1_S13_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S13_4_rep",
+   "donor": "T1_S13_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S13_5_rep",
+   "donor": "T1_S13_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S24_1_rep",
+   "donor": "T1_S13_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S24_2_rep",
+   "donor": "T1_S25_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S24_3_rep",
+   "donor": "T1_S24_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S24_4_rep",
+   "donor": "T1_S24_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S24_5_rep",
+   "donor": "T1_S24_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S25_1_rep",
+   "donor": "T1_S24_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S25_2_rep",
+   "donor": "T1_S25_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S25_3_rep",
+   "donor": "T1_S25_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S25_4_rep",
+   "donor": "T1_S25_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T1_S25_5_rep",
+   "donor": "T2_S12_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S5_1_rep",
+   "donor": "T1_S25_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S5_2_rep",
+   "donor": "T2_S5_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S5_3_rep",
+   "donor": "T2_S5_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S5_4_rep",
+   "donor": "T2_S5_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S5_5_rep",
+   "donor": "T2_S5_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S12_1_rep",
+   "donor": "T2_S5_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S12_2_rep",
+   "donor": "T2_S12_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S12_3_rep",
+   "donor": "T2_S19_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S12_4_rep",
+   "donor": "T2_S12_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S12_5_rep",
+   "donor": "T2_S12_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S19_1_rep",
+   "donor": "T2_S12_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S19_2_rep",
+   "donor": "T2_S19_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S19_3_rep",
+   "donor": "T2_S19_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S19_4_rep",
+   "donor": "T2_S19_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S19_5_rep",
+   "donor": "T2_S19_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S22_1_rep",
+   "donor": "T2_S24_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S22_2_rep",
+   "donor": "T2_S22_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S22_3_rep",
+   "donor": "T2_S22_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S22_4_rep",
+   "donor": "T2_S22_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S22_5_rep",
+   "donor": "T2_S22_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S24_1_rep",
+   "donor": "T2_S22_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S24_2_rep",
+   "donor": "T2_S24_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S24_3_rep",
+   "donor": "T2_S24_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S24_4_rep",
+   "donor": "T3_S9_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T2_S24_5_rep",
+   "donor": "T2_S24_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S7_1_rep",
+   "donor": "T2_S24_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S7_2_rep",
+   "donor": "T3_S7_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S7_3_rep",
+   "donor": "T3_S7_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S7_4_rep",
+   "donor": "T3_S7_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S7_5_rep",
+   "donor": "T3_S7_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S9_1_rep",
+   "donor": "T3_S7_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S9_2_rep",
+   "donor": "T3_S11_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S9_3_rep",
+   "donor": "T3_S9_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S9_4_rep",
+   "donor": "T3_S9_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S9_5_rep",
+   "donor": "T3_S9_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S11_1_rep",
+   "donor": "T3_S9_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S11_2_rep",
+   "donor": "T3_S11_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S11_3_rep",
+   "donor": "T3_S11_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S11_4_rep",
+   "donor": "T3_S11_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S11_5_rep",
+   "donor": "T3_S19_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S12_1_rep",
+   "donor": "T3_S11_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S12_2_rep",
+   "donor": "T3_S12_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S12_3_rep",
+   "donor": "T3_S12_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S12_4_rep",
+   "donor": "T3_S12_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S12_5_rep",
+   "donor": "T3_S12_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S19_1_rep",
+   "donor": "T3_S12_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S19_2_rep",
+   "donor": "T3_S19_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S19_3_rep",
+   "donor": "T4_S3_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S19_4_rep",
+   "donor": "T3_S19_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T3_S19_5_rep",
+   "donor": "T3_S19_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S3_1_rep",
+   "donor": "T3_S19_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S3_2_rep",
+   "donor": "T4_S3_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S3_3_rep",
+   "donor": "T4_S3_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S3_4_rep",
+   "donor": "T4_S3_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S3_5_rep",
+   "donor": "T4_S3_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S4_1_rep",
+   "donor": "T4_S12_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S4_2_rep",
+   "donor": "T4_S4_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S4_3_rep",
+   "donor": "T4_S4_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S4_4_rep",
+   "donor": "T4_S4_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S4_5_rep",
+   "donor": "T4_S4_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S12_1_rep",
+   "donor": "T4_S4_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S12_2_rep",
+   "donor": "T4_S12_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S12_3_rep",
+   "donor": "T4_S12_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S12_4_rep",
+   "donor": "T4_S19_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S12_5_rep",
+   "donor": "T4_S12_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S15_1_rep",
+   "donor": "T4_S12_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S15_2_rep",
+   "donor": "T4_S15_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S15_3_rep",
+   "donor": "T4_S15_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S15_4_rep",
+   "donor": "T4_S15_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S15_5_rep",
+   "donor": "T4_S15_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S19_1_rep",
+   "donor": "T4_S15_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S19_2_rep",
+   "donor": "T5_S5_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S19_3_rep",
+   "donor": "T4_S19_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S19_4_rep",
+   "donor": "T4_S19_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T4_S19_5_rep",
+   "donor": "T4_S19_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S5_1_rep",
+   "donor": "T4_S19_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S5_2_rep",
+   "donor": "T5_S5_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S5_3_rep",
+   "donor": "T5_S5_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S5_4_rep",
+   "donor": "T5_S5_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S5_5_rep",
+   "donor": "T5_S11_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S7_1_rep",
+   "donor": "T5_S5_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S7_2_rep",
+   "donor": "T5_S7_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S7_3_rep",
+   "donor": "T5_S7_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S7_4_rep",
+   "donor": "T5_S7_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S7_5_rep",
+   "donor": "T5_S7_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S11_1_rep",
+   "donor": "T5_S7_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S11_2_rep",
+   "donor": "T5_S11_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S11_3_rep",
+   "donor": "T5_S13_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S11_4_rep",
+   "donor": "T5_S11_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S11_5_rep",
+   "donor": "T5_S11_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S13_1_rep",
+   "donor": "T5_S11_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S13_2_rep",
+   "donor": "T5_S13_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S13_3_rep",
+   "donor": "T5_S13_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S13_4_rep",
+   "donor": "T5_S13_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S13_5_rep",
+   "donor": "T5_S13_4_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S19_1_rep",
+   "donor": "T5_S19_5_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S19_2_rep",
+   "donor": "T5_S19_1_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S19_3_rep",
+   "donor": "T5_S19_2_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S19_4_rep",
+   "donor": "T5_S19_3_rep"
+  },
+  {
+   "fold": 4,
+   "recipient": "T5_S19_5_rep",
+   "donor": "T5_S19_4_rep"
+  }
+ ]
+}

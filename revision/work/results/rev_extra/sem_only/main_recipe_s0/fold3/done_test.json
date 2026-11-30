@@ -1,0 +1,22 @@
+{
+ "fold": 3,
+ "part": "test",
+ "n": 125,
+ "limit": 0,
+ "checkpoint": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/cv5/main_recipe_s0/fold3/best.pt",
+ "checkpoint_sha256": "27a9ebdff81f7c24bef8b6307a1fa3f6f95dc4279cfefdaaa9a75fe3a7b405bc",
+ "stored": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/cv5/main_recipe_s0/fold3/pred_test.npz",
+ "files_opened_by_this_process": {
+  "release raw sem.jpg": 625,
+  "project data sem.jpg": 625,
+  "split file": 1,
+  "release MD5SUMS": 1
+ },
+ "epoch": 21,
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "opencv": "5.0.0",
+ "seconds": 22.9,
+ "script_sha256": "223a71522d2f7a2de58a63a6397a1ec707416fc2bd7e05c9c2d62cb786250cc3",
+ "created": "2026-11-29T22:31:12+08:00"
+}

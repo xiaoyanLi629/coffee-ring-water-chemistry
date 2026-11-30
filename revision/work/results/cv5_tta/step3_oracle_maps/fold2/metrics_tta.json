@@ -1,0 +1,68 @@
+{
+ "run": "step3_oracle_maps",
+ "kind": "reader",
+ "fold": 2,
+ "part": "test",
+ "split": "data/splits/cv5_seed2026.json",
+ "n": 125,
+ "limit": 0,
+ "tta": 8,
+ "precision": "float32",
+ "epoch": 107,
+ "reproduction": {
+  "reference": "stored pred_point of the first submission",
+  "source": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5/step3_oracle_maps/fold2/pred_test.npz",
+  "mean_abs_diff_std": 0.00024381808179896325,
+  "max_abs_diff_std": 0.0012894909596070647,
+  "max_abs_diff_mM": 0.0031528472900390625,
+  "tol_mean": 0.02,
+  "tol_max": 0.5,
+  "pass": true
+ },
+ "tta_metrics": {
+  "R2_salt": {
+   "NaHCO3": 0.8339046878157526,
+   "CaCl2": 0.7402178606916685,
+   "MgSO4": 0.7682194763435907
+  },
+  "MAE_salt": {
+   "NaHCO3": 0.18086560833454132,
+   "CaCl2": 0.1886153665781021,
+   "MgSO4": 0.21779840087890626
+  },
+  "R2_el7": 0.7845808028308936,
+  "hardness_acc": 0.784
+ },
+ "identity_metrics": {
+  "R2_salt": {
+   "NaHCO3": 0.8249974577079742,
+   "CaCl2": 0.7284467735461511,
+   "MgSO4": 0.7646143956481799
+  },
+  "MAE_salt": {
+   "NaHCO3": 0.1859868599176407,
+   "CaCl2": 0.19360667860507966,
+   "MgSO4": 0.21830040210485457
+  },
+  "R2_el7": 0.7768594765547283,
+  "hardness_acc": 0.784
+ },
+ "train_sd_mM": [
+  0.5967825651168823,
+  0.538040280342102,
+  1.076080560684204,
+  0.5816396474838257,
+  0.5967825651168823,
+  2.8041813373565674,
+  0.5816396474838257
+ ],
+ "checkpoint": "/autodl-fs/data/completed/coffee-ring-water-chemistry/results/cv5/step3_oracle_maps/fold2/best.pt",
+ "checkpoint_sha256": "5d6cb82069389bc90649b2282c88aa08a869ee376e06f3dd848f058bc1ae64bd",
+ "stage1_checkpoint": null,
+ "stage1_checkpoint_sha256": null,
+ "stage1_cache_check": null,
+ "device": "cpu",
+ "torch": "2.14.0+cu130",
+ "script_sha256": "1eef510dc712e07b364f4668d7dceb169353082b16a7ff723316aef99d45f83d",
+ "created": "2026-11-29T20:56:31+08:00"
+}

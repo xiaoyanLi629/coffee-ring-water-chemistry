@@ -1,0 +1,18 @@
+{
+ "run": "main_session_s1",
+ "fold": 1,
+ "part": "test",
+ "n": 73,
+ "whole_fold": true,
+ "mean_abs_diff_sd": 0.00180136039853096,
+ "max_abs_diff_sd": 0.009437852539122105,
+ "max_abs_diff_mM": 0.015334129333496094,
+ "tol_mean": 0.02,
+ "tol_max": 0.5,
+ "identity_drop_iou": 0.986257892468931,
+ "device": "cuda",
+ "stored_drop_iou": 0.9862561234056133,
+ "iou_diff": 1.7690633177247506e-06,
+ "tol_iou": 0.002,
+ "passed": true
+}

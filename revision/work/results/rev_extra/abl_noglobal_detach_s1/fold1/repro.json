@@ -1,0 +1,18 @@
+{
+ "run": "abl_noglobal_detach_s1",
+ "fold": 1,
+ "part": "test",
+ "n": 125,
+ "whole_fold": true,
+ "mean_abs_diff_sd": 0.0011271792463958263,
+ "max_abs_diff_sd": 0.004750647582113743,
+ "max_abs_diff_mM": 0.011033058166503906,
+ "tol_mean": 0.02,
+ "tol_max": 0.5,
+ "identity_drop_iou": 0.9864296787466349,
+ "device": "cuda",
+ "stored_drop_iou": 0.9864246873855591,
+ "iou_diff": 4.991361075790124e-06,
+ "tol_iou": 0.002,
+ "passed": true
+}

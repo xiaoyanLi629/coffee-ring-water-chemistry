@@ -1,0 +1,515 @@
+{
+ "macros": {
+  "ParamsM": {
+   "value": 48.976058,
+   "tex": "49.0",
+   "source": {
+    "definition": "parameters of one main model (millions)",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "ParamsUnet": {
+   "value": 24.437239,
+   "tex": "24.4",
+   "source": {
+    "definition": "parameters of its U-Net (millions)",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "ParamsSem": {
+   "value": 23.508032,
+   "tex": "23.5",
+   "source": {
+    "definition": "parameters of the SEM-branch backbone (millions)",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "InferMs": {
+   "value": 16.288273502141237,
+   "tex": "16",
+   "source": {
+    "definition": "median ms per image, one model, one forward pass at 896, batch 1, NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "InferMsTta": {
+   "value": 130.02272904850543,
+   "tex": "130",
+   "source": {
+    "definition": "median ms per image, one model with 8-fold augmentation (as evaluated)",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "InferEnsS": {
+   "value": 0.1159224429866299,
+   "tex": "0.12",
+   "source": {
+    "definition": "median s per image, 7-run ensemble run one member after another, without augmentation",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "InferEnsSTta": {
+   "value": 0.9169194139540195,
+   "tex": "0.92",
+   "source": {
+    "definition": "median s per image, 7-run ensemble run one member after another, with 8-fold augmentation (as evaluated)",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "BaseParams": {
+   "value": [
+    6.961031,
+    49.460071
+   ],
+   "tex": "7--49",
+   "source": {
+    "definition": "range of the parameters (millions) of the 11 SEM-only baselines",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "BaseMs": {
+   "value": [
+    3.0646040104329586,
+    10.084017994813621
+   ],
+   "tex": "3--10",
+   "source": {
+    "definition": "range of the median ms per image (one forward pass) of the 11 baselines",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "TrainMin": {
+   "value": 77.65,
+   "tex": "78",
+   "source": {
+    "definition": "median minutes per fold of the main model from train.log; median 4.0 jobs shared the card",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "EpochSec": {
+   "value": 79.5,
+   "tex": "80",
+   "source": {
+    "definition": "median seconds per epoch of the main model; median 4.0 jobs shared the card",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  },
+  "TrainShared": {
+   "value": 3.981294964028777,
+   "tex": "4.0",
+   "source": {
+    "definition": "median number of training jobs on the same card while a fold of the main model trained",
+    "section": "cost",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval_extra/cost_rev.json"
+    ]
+   }
+  }
+ },
+ "data": {
+  "timing": {
+   "main_single": {
+    "params": {
+     "total": 48976058,
+     "unet": 24437239,
+     "sem_backbone": 23508032,
+     "sem_projection": 524544,
+     "other": 506243
+    },
+    "ms": {
+     "median": 16.288273502141237,
+     "q25": 15.86336299078539,
+     "q75": 17.05304579809308,
+     "mean": 16.438425804954022,
+     "n": 100
+    }
+   },
+   "main_tta8": {
+    "params": {
+     "total": 48976058,
+     "unet": 24437239,
+     "sem_backbone": 23508032,
+     "sem_projection": 524544,
+     "other": 506243
+    },
+    "ms": {
+     "median": 130.02272904850543,
+     "q25": 127.03851069090888,
+     "q75": 133.58994788723066,
+     "mean": 130.93219014117494,
+     "n": 100
+    }
+   },
+   "ensemble7_tta8": {
+    "params": {
+     "total": 342832406,
+     "members": 7,
+     "per_member": {
+      "total": 48976058,
+      "unet": 24437239,
+      "sem_backbone": 23508032,
+      "sem_projection": 524544,
+      "other": 506243
+     }
+    },
+    "ms": {
+     "median": 916.9194139540195,
+     "q25": 898.886630195193,
+     "q75": 933.0570671590976,
+     "mean": 916.8625895329751,
+     "n": 100
+    }
+   },
+   "ensemble7_single": {
+    "params": {
+     "total": 342832406,
+     "members": 7,
+     "per_member": {
+      "total": 48976058,
+      "unet": 24437239,
+      "sem_backbone": 23508032,
+      "sem_projection": 524544,
+      "other": 506243
+     }
+    },
+    "ms": {
+     "median": 115.9224429866299,
+     "q25": 112.92724561644718,
+     "q75": 119.85692521557212,
+     "mean": 116.71108852140605,
+     "n": 100
+    }
+   },
+   "base_resnet50_single": {
+    "params": {
+     "total": 23522375
+    },
+    "ms": {
+     "median": 3.640692913904786,
+     "q25": 3.614455519709736,
+     "q75": 4.334336088504642,
+     "mean": 4.039534297771752,
+     "n": 100
+    }
+   },
+   "base_resnet50_tta8": {
+    "params": {
+     "total": 23522375
+    },
+    "ms": {
+     "median": 24.203840410336852,
+     "q25": 23.849237826652825,
+     "q75": 26.501987827941775,
+     "mean": 26.31401547929272,
+     "n": 100
+    }
+   },
+   "base_resnet101_single": {
+    "params": {
+     "total": 42514503
+    },
+    "ms": {
+     "median": 7.381687639281154,
+     "q25": 6.685582280624658,
+     "q75": 8.557445253245533,
+     "mean": 8.06529903318733,
+     "n": 100
+    }
+   },
+   "base_resnet101_tta8": {
+    "params": {
+     "total": 42514503
+    },
+    "ms": {
+     "median": 46.06729745864868,
+     "q25": 45.4936355818063,
+     "q75": 49.958928662817925,
+     "mean": 47.574164199177176,
+     "n": 100
+    }
+   },
+   "base_densenet121_single": {
+    "params": {
+     "total": 6961031
+    },
+    "ms": {
+     "median": 8.495537098497152,
+     "q25": 8.475874667055905,
+     "q75": 8.649724535644054,
+     "mean": 8.641681014560163,
+     "n": 100
+    }
+   },
+   "base_densenet121_tta8": {
+    "params": {
+     "total": 6961031
+    },
+    "ms": {
+     "median": 59.63805050123483,
+     "q25": 58.83498874027282,
+     "q75": 60.98571087932214,
+     "mean": 61.15050308173522,
+     "n": 100
+    }
+   },
+   "base_regnety_032_single": {
+    "params": {
+     "total": 17933929
+    },
+    "ms": {
+     "median": 7.517643040046096,
+     "q25": 7.495188037864864,
+     "q75": 7.600258220918477,
+     "mean": 7.619810302276164,
+     "n": 100
+    }
+   },
+   "base_regnety_032_tta8": {
+    "params": {
+     "total": 17933929
+    },
+    "ms": {
+     "median": 48.75847254879773,
+     "q25": 48.16762369591743,
+     "q75": 51.90185486571863,
+     "mean": 50.19089593319222,
+     "n": 100
+    }
+   },
+   "base_efficientnet_b4_single": {
+    "params": {
+     "total": 17561167
+    },
+    "ms": {
+     "median": 9.132378152571619,
+     "q25": 9.106900310143828,
+     "q75": 9.322159050498158,
+     "mean": 9.245173095259815,
+     "n": 100
+    }
+   },
+   "base_efficientnet_b4_tta8": {
+    "params": {
+     "total": 17561167
+    },
+    "ms": {
+     "median": 58.8894619140774,
+     "q25": 58.35291853873059,
+     "q75": 62.20492481952533,
+     "mean": 60.60173242352903,
+     "n": 100
+    }
+   },
+   "base_tf_efficientnetv2_s_single": {
+    "params": {
+     "total": 20186455
+    },
+    "ms": {
+     "median": 10.084017994813621,
+     "q25": 10.036236140877008,
+     "q75": 10.405399661976844,
+     "mean": 10.291535104624927,
+     "n": 100
+    }
+   },
+   "base_tf_efficientnetv2_s_tta8": {
+    "params": {
+     "total": 20186455
+    },
+    "ms": {
+     "median": 64.22524235676974,
+     "q25": 63.97701217792928,
+     "q75": 66.3250099751167,
+     "mean": 65.96248267916963,
+     "n": 100
+    }
+   },
+   "base_convnext_tiny_single": {
+    "params": {
+     "total": 27825511
+    },
+    "ms": {
+     "median": 3.9257954340428114,
+     "q25": 3.8255234831012785,
+     "q75": 3.977330110501498,
+     "mean": 3.9051159052178264,
+     "n": 100
+    }
+   },
+   "base_convnext_tiny_tta8": {
+    "params": {
+     "total": 27825511
+    },
+    "ms": {
+     "median": 20.155568490736187,
+     "q25": 20.011087239254266,
+     "q75": 22.17439841479063,
+     "mean": 20.939064007252455,
+     "n": 100
+    }
+   },
+   "base_convnext_small_single": {
+    "params": {
+     "total": 49460071
+    },
+    "ms": {
+     "median": 6.303754518739879,
+     "q25": 6.2792234239168465,
+     "q75": 6.327837880235165,
+     "mean": 6.357755581848323,
+     "n": 100
+    }
+   },
+   "base_convnext_small_tta8": {
+    "params": {
+     "total": 49460071
+    },
+    "ms": {
+     "median": 36.9279544102028,
+     "q25": 36.31699405377731,
+     "q75": 39.59198918892071,
+     "mean": 38.05803262395784,
+     "n": 100
+    }
+   },
+   "base_vit_small_patch16_224_single": {
+    "params": {
+     "total": 21894151
+    },
+    "ms": {
+     "median": 3.0646040104329586,
+     "q25": 3.0341617530211806,
+     "q75": 3.0785294948145747,
+     "mean": 3.0624845041893423,
+     "n": 100
+    }
+   },
+   "base_vit_small_patch16_224_tta8": {
+    "params": {
+     "total": 21894151
+    },
+    "ms": {
+     "median": 17.25524151697755,
+     "q25": 17.15842034900561,
+     "q75": 18.895220244303346,
+     "mean": 18.232262204401195,
+     "n": 100
+    }
+   },
+   "base_vit_small_patch14_dinov2_single": {
+    "params": {
+     "total": 21926407
+    },
+    "ms": {
+     "median": 3.2646055333316326,
+     "q25": 3.2379168551415205,
+     "q75": 3.287759202066809,
+     "mean": 3.303193710744381,
+     "n": 100
+    }
+   },
+   "base_vit_small_patch14_dinov2_tta8": {
+    "params": {
+     "total": 21926407
+    },
+    "ms": {
+     "median": 18.819038989022374,
+     "q25": 18.75191868748516,
+     "q75": 19.20566096669063,
+     "mean": 19.585515207145363,
+     "n": 100
+    }
+   },
+   "base_swin_tiny_patch4_window7_224_single": {
+    "params": {
+     "total": 27524737
+    },
+    "ms": {
+     "median": 5.858028423972428,
+     "q25": 5.832848197314888,
+     "q75": 5.885938415303826,
+     "mean": 6.023127844091505,
+     "n": 100
+    }
+   },
+   "base_swin_tiny_patch4_window7_224_tta8": {
+    "params": {
+     "total": 27524737
+    },
+    "ms": {
+     "median": 43.522579479031265,
+     "q25": 40.85055226460099,
+     "q75": 45.632664405275136,
+     "mean": 43.65520126186311,
+     "n": 100
+    }
+   },
+   "staged_single": {
+    "params": {
+     "total": 49608990,
+     "stage1_unet": 24437239,
+     "stage2": 25171751,
+     "stage2_sem_backbone": 23508032
+    },
+    "ms": {
+     "median": 5.4542404832318425,
+     "q25": 5.335475725587457,
+     "q75": 6.071146752219647,
+     "mean": 5.803799445275217,
+     "n": 100
+    }
+   },
+   "staged_tta8": {
+    "params": {
+     "total": 49608990,
+     "stage1_unet": 24437239,
+     "stage2": 25171751,
+     "stage2_sem_backbone": 23508032
+    },
+    "ms": {
+     "median": 42.21067647449672,
+     "q25": 41.915648558642715,
+     "q75": 44.46915345033631,
+     "mean": 43.18333630915731,
+     "n": 100
+    }
+   }
+  }
+ },
+ "warnings": [],
+ "signature": "18fc2b15249e3010cfc34214116014498f093f29409939817d37e9b9edee06de",
+ "created": "2026-11-30T00:18:48+08:00"
+}

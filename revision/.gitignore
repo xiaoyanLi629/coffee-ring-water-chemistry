@@ -1,0 +1,13 @@
+# The repository-level .gitignore excludes *.npz and cache/ (training outputs and caches). The files below are small
+# evaluation inputs of the revision and one development split, so they are tracked.
+!work/results/**/*.npz
+!first_submission/results/**/*.npz
+!cache/
+cache/*
+!cache/splits/
+cache/splits/*
+!cache/splits/session_dev5.json
+# local outputs of re-running the scripts
+droplet_mask/masks*/
+droplet_mask/review/
+droplet_mask/e2e_targets_v2/

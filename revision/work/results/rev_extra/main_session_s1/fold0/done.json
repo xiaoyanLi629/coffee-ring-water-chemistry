@@ -1,0 +1,95 @@
+{
+ "run": "main_session_s1",
+ "fold": 0,
+ "part": "test",
+ "whole_fold": true,
+ "n_droplets": 86,
+ "n_pairs": 1200,
+ "signature": {
+  "run": "main_session_s1",
+  "fold": 0,
+  "part": "test",
+  "ids": 86,
+  "ids_sha": "fc527c9bd32d367f46cea8e2ca858d73f19302f996ed5ce3ee258563d4ec06d6",
+  "donors_sha256": "9b1dd1d72c451c676612d62bb2c6743ed2bcdbcd54522e66c5e2e7854c48ca0f",
+  "checkpoint_sha256": "c858258e7181896b56b6efe904c557372717f015d732903a8e36dc8c9e046d2e",
+  "code": {
+   "iv_common.py": "2c7365d3610fba95544190369b99f71a7ca2284ca6df62dd49ec813afe7fda17",
+   "iv_model.py": "11763a42eb1954cd8045c4a375115383db9b6ef04b1a40245ccf47e32445df27",
+   "iv_run.py": "f971610002083a1635c1e83e7c1600590628c2d12e8b701aa8710a23d8e1b1be",
+   "src/e2e/model.py": "db25d8d0c7062b0d9fb780d488ae05515b0c7255f5e561fdb16cb53bf86728ee",
+   "src/e2e/train.py": "ba38fd133cc273566f293b273636294c5421aa2a72f93fb22a58321a30d71117"
+  },
+  "plan": {
+   "group": "main_session",
+   "tag": "session",
+   "seed": 1,
+   "node": [],
+   "head": [
+    "X_C",
+    "X_B",
+    "X_glob",
+    "X_sem",
+    "X_cnn",
+    "X_tok",
+    "X_stats",
+    "X_ring",
+    "X_full"
+   ],
+   "xm": [
+    "R5",
+    "SR"
+   ],
+   "xm_unaligned": [],
+   "maps224": false
+  },
+  "torch": "2.14.0+cu130",
+  "device": "cuda"
+ },
+ "repro": {
+  "run": "main_session_s1",
+  "fold": 0,
+  "part": "test",
+  "n": 86,
+  "whole_fold": true,
+  "mean_abs_diff_sd": 0.001007059938274324,
+  "max_abs_diff_sd": 0.005814538337290287,
+  "max_abs_diff_mM": 0.009267330169677734,
+  "tol_mean": 0.02,
+  "tol_max": 0.5,
+  "identity_drop_iou": 0.9849981212246862,
+  "device": "cuda",
+  "stored_drop_iou": 0.9850119892940965,
+  "iou_diff": 1.386806941028329e-05,
+  "tol_iou": 0.002,
+  "passed": true
+ },
+ "conditions": [
+  "orig"
+ ],
+ "head_conditions": [
+  "X_C",
+  "X_B",
+  "X_glob",
+  "X_sem",
+  "X_cnn",
+  "X_tok",
+  "X_stats",
+  "X_ring",
+  "X_full"
+ ],
+ "xm_sets": [
+  "R5",
+  "SR"
+ ],
+ "xm_unaligned_sets": [],
+ "full_swap_max_abs_diff": 4.76837158203125e-07,
+ "R_donor_vs_X_ring": null,
+ "droplets_without_reference_instance": 0,
+ "mean_seeds_orig": 209.55959302325581,
+ "seconds": 137.12879014015198,
+ "epoch": 57,
+ "torch": "2.14.0+cu130",
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "finished": "2026-11-29 22:22:20"
+}

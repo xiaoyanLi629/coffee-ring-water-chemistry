@@ -1,0 +1,2288 @@
+{
+ "macros": {
+  "DropIoU": {
+   "value": 0.9852920074653625,
+   "tex": "0.99",
+   "source": {
+    "definition": "droplet IoU of the main model against the training mask; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "MapRwhole": {
+   "value": 0.8792721295356751,
+   "tex": "0.879",
+   "source": {
+    "definition": "per-image Pearson r of the predicted maps, sigma 4, whole image (own 896 reference pooled to 224); metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "MapRin": {
+   "value": 0.7572287511825562,
+   "tex": "0.76",
+   "source": {
+    "definition": "per-image Pearson r inside the reference droplet, sigma 4, mean over elements; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "MapRraw": {
+   "value": 0.4505523836612701,
+   "tex": "0.451",
+   "source": {
+    "definition": "per-image Pearson r without smoothing, whole image; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "SeedP": {
+   "value": 0.8666509814362904,
+   "tex": "0.87",
+   "source": {
+    "definition": "seed precision of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "SeedR": {
+   "value": 0.4121661730864254,
+   "tex": "0.41",
+   "source": {
+    "definition": "seed recall of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "CellP": {
+   "value": 0.596935922191373,
+   "tex": "0.60",
+   "source": {
+    "definition": "seed precision with Cellpose seeds; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ]
+   }
+  },
+  "CellR": {
+   "value": 0.3844577195712913,
+   "tex": "0.38",
+   "source": {
+    "definition": "seed recall with Cellpose seeds; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ]
+   }
+  },
+  "AreaR": {
+   "value": 0.580072,
+   "tex": "0.58",
+   "source": {
+    "definition": "correlation of grown area with reference instance area; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "IoUgrown": {
+   "value": 0.256796,
+   "tex": "0.26",
+   "source": {
+    "definition": "IoU of grown regions with the matched reference instance; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "IoUdisk": {
+   "value": 0.31102799999999997,
+   "tex": "0.31",
+   "source": {
+    "definition": "IoU of a disk of the same area as each grown region (same model; the first submission took the fixed-disk ablation here, now IoUfixed); metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "IoUfixed": {
+   "value": 0.27150666666666673,
+   "tex": "0.27",
+   "source": {
+    "definition": "IoU of the regions of the fixed-disk ablation (radius 2.5 px at 448); metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "CompRgrown": {
+   "value": 0.506308,
+   "tex": "0.51",
+   "source": {
+    "definition": "composition correlation of the grown regions; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "CompRdisk": {
+   "value": 0.4851599999999999,
+   "tex": "0.49",
+   "source": {
+    "definition": "composition correlation read from a disk of radius 2.5 (same model; the first submission took the fixed-disk ablation here, now CompRfixed); metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "CompRfixed": {
+   "value": 0.4895133333333333,
+   "tex": "0.49",
+   "source": {
+    "definition": "composition correlation of the regions of the fixed-disk ablation; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "PhaseBacc": {
+   "value": 0.7953219695404145,
+   "tex": "0.80",
+   "source": {
+    "definition": "phase balanced accuracy of the main model; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "PhaseProto": {
+   "value": 0.7375793915126017,
+   "tex": "0.74",
+   "source": {
+    "definition": "balanced accuracy of the nearest-prototype rule on the same regions; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ]
+   }
+  },
+  "AblConcIoU": {
+   "value": 0.2875365677416325,
+   "tex": "0.29",
+   "source": {
+    "definition": "droplet IoU of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ]
+   }
+  },
+  "AblConcMapR": {
+   "value": -0.009060077741742134,
+   "tex": "$-$0.01",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ]
+   }
+  },
+  "AblConcSeedP": {
+   "value": 0.500782087545438,
+   "tex": "0.50",
+   "source": {
+    "definition": "seed precision of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ]
+   }
+  },
+  "AblConcArea": {
+   "value": -0.021246666666666664,
+   "tex": "$-$0.02",
+   "source": {
+    "definition": "area correlation of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ]
+   }
+  },
+  "AblConcPhase": {
+   "value": 0.32288867535312404,
+   "tex": "0.32",
+   "source": {
+    "definition": "phase balanced accuracy of the ablation 'No step losses, no init (abl_conconly)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ]
+   }
+  },
+  "AblNoMapIoU": {
+   "value": 0.9814532290458681,
+   "tex": "0.98",
+   "source": {
+    "definition": "droplet IoU of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ]
+   }
+  },
+  "AblNoMapSeedP": {
+   "value": 0.8368204397637959,
+   "tex": "0.84",
+   "source": {
+    "definition": "seed precision of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ]
+   }
+  },
+  "AblNoMapArea": {
+   "value": 0.5354733333333334,
+   "tex": "0.54",
+   "source": {
+    "definition": "area correlation of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ]
+   }
+  },
+  "AblNoMapPhase": {
+   "value": 0.7842586803678216,
+   "tex": "0.78",
+   "source": {
+    "definition": "phase balanced accuracy of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ]
+   }
+  },
+  "AblNoCryMapR": {
+   "value": 0.8824110587437947,
+   "tex": "0.882",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No crystal branch (abl_nocrystal)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nocrystal_s0",
+     "abl_nocrystal_s1",
+     "abl_nocrystal_s2"
+    ]
+   }
+  },
+  "AblNoCrySeedP": {
+   "value": 0.9045661373616727,
+   "tex": "0.90",
+   "source": {
+    "definition": "seed precision of the ablation 'No crystal branch (abl_nocrystal)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nocrystal_s0",
+     "abl_nocrystal_s1",
+     "abl_nocrystal_s2"
+    ]
+   }
+  },
+  "AblDiskMapR": {
+   "value": 0.8800890564918517,
+   "tex": "0.880",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "AblDiskSeedP": {
+   "value": 0.9010880548339414,
+   "tex": "0.90",
+   "source": {
+    "definition": "seed precision of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "AblDiskArea": {
+   "value": -0.05874666666666667,
+   "tex": "$-$0.06",
+   "source": {
+    "definition": "area correlation of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "AblDiskPhase": {
+   "value": 0.7603932339107414,
+   "tex": "0.76",
+   "source": {
+    "definition": "phase balanced accuracy of the ablation 'Fixed disks (abl_fixeddisk)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ]
+   }
+  },
+  "AblCellMapR": {
+   "value": 0.8750613292058308,
+   "tex": "0.875",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ]
+   }
+  },
+  "AblCellSeedP": {
+   "value": 0.596935922191373,
+   "tex": "0.60",
+   "source": {
+    "definition": "seed precision of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ]
+   }
+  },
+  "AblCellArea": {
+   "value": 0.63596,
+   "tex": "0.64",
+   "source": {
+    "definition": "area correlation of the ablation 'Cellpose seeds (abl_cellpose)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ]
+   }
+  },
+  "AblNoRadMapR": {
+   "value": 0.878938122590383,
+   "tex": "0.879",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_noradial_s0",
+     "abl_noradial_s1",
+     "abl_noradial_s2"
+    ]
+   }
+  },
+  "AblNoRadArea": {
+   "value": 0.5776933333333334,
+   "tex": "0.58",
+   "source": {
+    "definition": "area correlation of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_noradial_s0",
+     "abl_noradial_s1",
+     "abl_noradial_s2"
+    ]
+   }
+  },
+  "AblNoRadPhase": {
+   "value": 0.7947335790249928,
+   "tex": "0.79",
+   "source": {
+    "definition": "phase balanced accuracy of the ablation 'No radial prior (abl_noradial)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_noradial_s0",
+     "abl_noradial_s1",
+     "abl_noradial_s2"
+    ]
+   }
+  },
+  "AblConcInitIoU": {
+   "value": 0.33366082087432347,
+   "tex": "0.33",
+   "source": {
+    "definition": "droplet IoU of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ]
+   }
+  },
+  "AblConcInitPhase": {
+   "value": 0.5119923943602861,
+   "tex": "0.51",
+   "source": {
+    "definition": "phase balanced accuracy of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ]
+   }
+  },
+  "AblConcInitSeedP": {
+   "value": 0.5841470651429645,
+   "tex": "0.58",
+   "source": {
+    "definition": "seed precision of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ]
+   }
+  },
+  "AblConcInitArea": {
+   "value": 0.038686666666666675,
+   "tex": "0.04",
+   "source": {
+    "definition": "area correlation of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ]
+   }
+  },
+  "AblConcInitMapR": {
+   "value": 0.7910907944043477,
+   "tex": "0.79",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No step losses (abl_conconly_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ]
+   }
+  },
+  "AblNoInitMapR": {
+   "value": 0.8368174950281779,
+   "tex": "0.84",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No EDS init (abl_noinit)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_noinit_s0",
+     "abl_noinit_s1",
+     "abl_noinit_s2"
+    ]
+   }
+  },
+  "AblNoInitMapRin": {
+   "value": 0.6640891273816427,
+   "tex": "0.66",
+   "source": {
+    "definition": "map correlation inside the droplet of the ablation 'No EDS init (abl_noinit)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_noinit_s0",
+     "abl_noinit_s1",
+     "abl_noinit_s2"
+    ]
+   }
+  },
+  "AblNoMapInitMapR": {
+   "value": 0.7946087956428527,
+   "tex": "0.79",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No map loss (abl_nomap_init)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_init_s0",
+     "abl_nomap_init_s1",
+     "abl_nomap_init_s2"
+    ]
+   }
+  },
+  "AblNoMapR": {
+   "value": -0.4697404662768046,
+   "tex": "$-$0.47",
+   "source": {
+    "definition": "map correlation (sigma 4, whole image) of the ablation 'No map loss, no init (abl_nomap)'; metrics.json of the test folds, mean over folds, then over seeds",
+    "section": "steps",
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ]
+   }
+  }
+ },
+ "data": {
+  "metrics": {
+   "full": {
+    "runs": [
+     "main_recipe_s0",
+     "main_recipe_s1",
+     "main_recipe_s2",
+     "main_recipe_s3",
+     "main_recipe_s4"
+    ],
+    "mean": {
+     "drop_iou": 0.9852920074653625,
+     "r_s4": 0.8792721295356751,
+     "r_s0": 0.4505523836612701,
+     "r_in4": 0.7572287511825562,
+     "seed_P": 0.8666509814362904,
+     "seed_R": 0.4121661730864254,
+     "iou_grown": 0.256796,
+     "iou_disk_same_area": 0.31102799999999997,
+     "area_r": 0.580072,
+     "comp_r_grown": 0.506308,
+     "comp_r_disk25": 0.4851599999999999,
+     "phase_bacc": 0.7953219695404145,
+     "phase_proto": 0.7375793915126017,
+     "n_seeds": 192.2512
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9856396415710449,
+      "r_s4": 0.8792414903640747,
+      "r_s0": 0.45064658522605894,
+      "r_in4": 0.7573347210884094,
+      "seed_P": 0.859417798789225,
+      "seed_R": 0.41745442556757084,
+      "iou_grown": 0.25504000000000004,
+      "iou_disk_same_area": 0.31035999999999997,
+      "area_r": 0.58124,
+      "comp_r_grown": 0.50664,
+      "comp_r_disk25": 0.48536,
+      "phase_bacc": 0.7933504281755002,
+      "phase_proto": 0.7340201608303809,
+      "n_seeds": 198.6432
+     },
+     {
+      "drop_iou": 0.9853704426765443,
+      "r_s4": 0.8793911576271057,
+      "r_s0": 0.45066031217575075,
+      "r_in4": 0.7568796038627624,
+      "seed_P": 0.8677763469534086,
+      "seed_R": 0.4112313622317306,
+      "iou_grown": 0.25868,
+      "iou_disk_same_area": 0.31266000000000005,
+      "area_r": 0.58094,
+      "comp_r_grown": 0.5081,
+      "comp_r_disk25": 0.48599999999999993,
+      "phase_bacc": 0.7987532115283387,
+      "phase_proto": 0.7422994071794472,
+      "n_seeds": 190.48320000000004
+     },
+     {
+      "drop_iou": 0.9844366026878356,
+      "r_s4": 0.8787892460823059,
+      "r_s0": 0.4502075672149658,
+      "r_in4": 0.7574485182762146,
+      "seed_P": 0.872922567502013,
+      "seed_R": 0.4070862508819105,
+      "iou_grown": 0.25623999999999997,
+      "iou_disk_same_area": 0.31048,
+      "area_r": 0.57534,
+      "comp_r_grown": 0.5065,
+      "comp_r_disk25": 0.48629999999999995,
+      "phase_bacc": 0.7958766193468014,
+      "phase_proto": 0.734381704225469,
+      "n_seeds": 185.816
+     },
+     {
+      "drop_iou": 0.9854385145187378,
+      "r_s4": 0.8796271443367004,
+      "r_s0": 0.4507640838623047,
+      "r_in4": 0.7577977061271668,
+      "seed_P": 0.8655812892807522,
+      "seed_R": 0.4124162476960251,
+      "iou_grown": 0.25833999999999996,
+      "iou_disk_same_area": 0.31194,
+      "area_r": 0.58492,
+      "comp_r_grown": 0.50258,
+      "comp_r_disk25": 0.48144,
+      "phase_bacc": 0.792628904794175,
+      "phase_proto": 0.7350413089970564,
+      "n_seeds": 193.5392
+     },
+     {
+      "drop_iou": 0.9855748358726502,
+      "r_s4": 0.8793116092681885,
+      "r_s0": 0.4504833698272705,
+      "r_in4": 0.7566832065582275,
+      "seed_P": 0.867556904656054,
+      "seed_R": 0.41264257905488977,
+      "iou_grown": 0.25568,
+      "iou_disk_same_area": 0.3097,
+      "area_r": 0.57792,
+      "comp_r_grown": 0.5077200000000001,
+      "comp_r_disk25": 0.4867,
+      "phase_bacc": 0.7960006838572569,
+      "phase_proto": 0.7421543763306544,
+      "n_seeds": 192.77439999999999
+     }
+    ]
+   },
+   "noinit": {
+    "runs": [
+     "abl_noinit_s0",
+     "abl_noinit_s1",
+     "abl_noinit_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.984065166314443,
+     "r_s4": 0.8368174950281779,
+     "r_s0": 0.3956644058227539,
+     "r_in4": 0.6640891273816427,
+     "seed_P": 0.8222990701722194,
+     "seed_R": 0.4394600149741014,
+     "iou_grown": 0.22818000000000002,
+     "iou_disk_same_area": 0.2869,
+     "area_r": 0.5687333333333333,
+     "comp_r_grown": 0.44189999999999996,
+     "comp_r_disk25": 0.42228,
+     "phase_bacc": 0.7968214468580244,
+     "phase_proto": 0.6405524113897124,
+     "n_seeds": 241.53119999999998
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9836986314773559,
+      "r_s4": 0.8357996582984925,
+      "r_s0": 0.39261622428894044,
+      "r_in4": 0.6596051335334778,
+      "seed_P": 0.8243411079143144,
+      "seed_R": 0.4369227558498386,
+      "iou_grown": 0.22564,
+      "iou_disk_same_area": 0.28464,
+      "area_r": 0.5656399999999999,
+      "comp_r_grown": 0.43757999999999997,
+      "comp_r_disk25": 0.41736000000000006,
+      "phase_bacc": 0.7863766517773915,
+      "phase_proto": 0.6689888587198958,
+      "n_seeds": 239.5136
+     },
+     {
+      "drop_iou": 0.984452742290497,
+      "r_s4": 0.8364704966545105,
+      "r_s0": 0.3989527404308319,
+      "r_in4": 0.6636562943458557,
+      "seed_P": 0.8170751918994714,
+      "seed_R": 0.4452399736167115,
+      "iou_grown": 0.22044000000000002,
+      "iou_disk_same_area": 0.28268,
+      "area_r": 0.5666,
+      "comp_r_grown": 0.43658,
+      "comp_r_disk25": 0.41791999999999996,
+      "phase_bacc": 0.8032458107077449,
+      "phase_proto": 0.603705369063406,
+      "n_seeds": 253.21280000000002
+     },
+     {
+      "drop_iou": 0.9840441251754761,
+      "r_s4": 0.8381823301315308,
+      "r_s0": 0.39542425274848936,
+      "r_in4": 0.6690059542655945,
+      "seed_P": 0.8254809107028723,
+      "seed_R": 0.43621731545575404,
+      "iou_grown": 0.23846000000000003,
+      "iou_disk_same_area": 0.29338,
+      "area_r": 0.5739599999999999,
+      "comp_r_grown": 0.45153999999999994,
+      "comp_r_disk25": 0.43156,
+      "phase_bacc": 0.8008418780889368,
+      "phase_proto": 0.6489630063858353,
+      "n_seeds": 231.86719999999997
+     }
+    ]
+   },
+   "conconly_init": {
+    "runs": [
+     "abl_conconly_init_s0",
+     "abl_conconly_init_s1",
+     "abl_conconly_init_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.33366082087432347,
+     "r_s4": 0.7910907944043477,
+     "r_s0": 0.4173577944437663,
+     "r_in4": 0.6199076135953266,
+     "seed_P": 0.5841470651429645,
+     "seed_R": 0.2520347847939172,
+     "iou_grown": 0.15125999999999998,
+     "iou_disk_same_area": 0.19502666666666668,
+     "area_r": 0.038686666666666675,
+     "comp_r_grown": 0.27632,
+     "comp_r_disk25": 0.2754666666666667,
+     "phase_bacc": 0.5119923943602861,
+     "phase_proto": 0.5438787414540744,
+     "n_seeds": 267.3050666666666
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.29894180123209957,
+      "r_s4": 0.8040363550186157,
+      "r_s0": 0.4217162787914276,
+      "r_in4": 0.6250388145446777,
+      "seed_P": 0.5945628520923093,
+      "seed_R": 0.2685233100737608,
+      "iou_grown": 0.19251999999999997,
+      "iou_disk_same_area": 0.23136,
+      "area_r": 0.20472,
+      "comp_r_grown": 0.31727999999999995,
+      "comp_r_disk25": 0.27858,
+      "phase_bacc": 0.5183776858356407,
+      "phase_proto": 0.5369290100570783,
+      "n_seeds": 285.592
+     },
+     {
+      "drop_iou": 0.32951326985433693,
+      "r_s4": 0.7705905675888062,
+      "r_s0": 0.4105199933052063,
+      "r_in4": 0.6146660566329956,
+      "seed_P": 0.5146203406403126,
+      "seed_R": 0.19818943561869226,
+      "iou_grown": 0.11204,
+      "iou_disk_same_area": 0.15750000000000003,
+      "area_r": -0.058299999999999984,
+      "comp_r_grown": 0.21592000000000003,
+      "comp_r_disk25": 0.2414,
+      "phase_bacc": 0.47613931585835373,
+      "phase_proto": 0.4803766622832698,
+      "n_seeds": 250.67039999999997
+     },
+     {
+      "drop_iou": 0.37252739153653386,
+      "r_s4": 0.7986454606056214,
+      "r_s0": 0.41983711123466494,
+      "r_in4": 0.6200179696083069,
+      "seed_P": 0.6432580026962716,
+      "seed_R": 0.2893916086892987,
+      "iou_grown": 0.14922,
+      "iou_disk_same_area": 0.19622,
+      "area_r": -0.030359999999999998,
+      "comp_r_grown": 0.29576,
+      "comp_r_disk25": 0.30642,
+      "phase_bacc": 0.5414601813868639,
+      "phase_proto": 0.614330552021875,
+      "n_seeds": 265.6528
+     }
+    ]
+   },
+   "conconly": {
+    "runs": [
+     "abl_conconly_s0",
+     "abl_conconly_s1",
+     "abl_conconly_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.2875365677416325,
+     "r_s4": -0.009060077741742134,
+     "r_s0": -0.010925772289435068,
+     "r_in4": 0.01065390451500813,
+     "seed_P": 0.500782087545438,
+     "seed_R": 0.3152522711814541,
+     "iou_grown": 0.08855333333333333,
+     "iou_disk_same_area": 0.18934666666666666,
+     "area_r": -0.021246666666666664,
+     "comp_r_grown": 0.016,
+     "comp_r_disk25": 0.001753333333333333,
+     "phase_bacc": 0.32288867535312404,
+     "phase_proto": 0.3361825803458854,
+     "n_seeds": 450.8197333333333
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.3288905243426562,
+      "r_s4": 0.005339593067765236,
+      "r_s0": -0.0009153298567980527,
+      "r_in4": 0.00649813748896122,
+      "seed_P": 0.5223636047165428,
+      "seed_R": 0.3546065560796733,
+      "iou_grown": 0.08474,
+      "iou_disk_same_area": 0.18539999999999998,
+      "area_r": -0.0336,
+      "comp_r_grown": -0.002299999999999999,
+      "comp_r_disk25": -0.00806,
+      "phase_bacc": 0.3351789280934504,
+      "phase_proto": 0.3292790435798093,
+      "n_seeds": 505.6016000000001
+     },
+     {
+      "drop_iou": 0.2782919428095222,
+      "r_s4": -0.028407399356365205,
+      "r_s0": -0.013385770283639431,
+      "r_in4": 0.010628541372716427,
+      "seed_P": 0.4990211821426412,
+      "seed_R": 0.31310487247130786,
+      "iou_grown": 0.09378,
+      "iou_disk_same_area": 0.19548,
+      "area_r": -0.031079999999999997,
+      "comp_r_grown": 0.035019999999999996,
+      "comp_r_disk25": 0.0012999999999999995,
+      "phase_bacc": 0.322973255495913,
+      "phase_proto": 0.3487637089471217,
+      "n_seeds": 441.79359999999997
+     },
+     {
+      "drop_iou": 0.2554272360727191,
+      "r_s4": -0.004112426936626434,
+      "r_s0": -0.01847621672786772,
+      "r_in4": 0.014835034683346748,
+      "seed_P": 0.4809614757771299,
+      "seed_R": 0.2780453849933813,
+      "iou_grown": 0.08714,
+      "iou_disk_same_area": 0.18715999999999997,
+      "area_r": 0.0009400000000000019,
+      "comp_r_grown": 0.015279999999999998,
+      "comp_r_disk25": 0.01202,
+      "phase_bacc": 0.3105138424700088,
+      "phase_proto": 0.3305049885107252,
+      "n_seeds": 405.06399999999996
+     }
+    ]
+   },
+   "nomap_init": {
+    "runs": [
+     "abl_nomap_init_s0",
+     "abl_nomap_init_s1",
+     "abl_nomap_init_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9855351484616598,
+     "r_s4": 0.7946087956428527,
+     "r_s0": 0.41767752567927047,
+     "r_in4": 0.682245397567749,
+     "seed_P": 0.849321527133258,
+     "seed_R": 0.42538629862023297,
+     "iou_grown": 0.25732,
+     "iou_disk_same_area": 0.3096,
+     "area_r": 0.5832866666666666,
+     "comp_r_grown": 0.47054666666666667,
+     "comp_r_disk25": 0.45469333333333334,
+     "phase_bacc": 0.7977797601476121,
+     "phase_proto": 0.7662246400402299,
+     "n_seeds": 206.53599999999997
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9859174861907958,
+      "r_s4": 0.8074867844581604,
+      "r_s0": 0.4190653502941132,
+      "r_in4": 0.6787670850753784,
+      "seed_P": 0.8389409117620337,
+      "seed_R": 0.43475181995211054,
+      "iou_grown": 0.25646,
+      "iou_disk_same_area": 0.30801999999999996,
+      "area_r": 0.5905199999999999,
+      "comp_r_grown": 0.46946000000000004,
+      "comp_r_disk25": 0.45427999999999996,
+      "phase_bacc": 0.7954864249009835,
+      "phase_proto": 0.7710067171480655,
+      "n_seeds": 216.05599999999998
+     },
+     {
+      "drop_iou": 0.9858548280715942,
+      "r_s4": 0.7822196841239929,
+      "r_s0": 0.41570032835006715,
+      "r_in4": 0.6821667432785035,
+      "seed_P": 0.8470182805649298,
+      "seed_R": 0.42592228537515464,
+      "iou_grown": 0.25646,
+      "iou_disk_same_area": 0.31006,
+      "area_r": 0.5823999999999999,
+      "comp_r_grown": 0.47285999999999995,
+      "comp_r_disk25": 0.4559,
+      "phase_bacc": 0.8006964510896563,
+      "phase_proto": 0.7737899953098986,
+      "n_seeds": 206.87040000000002
+     },
+     {
+      "drop_iou": 0.9848331311225891,
+      "r_s4": 0.794119918346405,
+      "r_s0": 0.41826689839363096,
+      "r_in4": 0.6858023643493653,
+      "seed_P": 0.8620053890728103,
+      "seed_R": 0.4154847905334337,
+      "iou_grown": 0.25904,
+      "iou_disk_same_area": 0.31072,
+      "area_r": 0.57694,
+      "comp_r_grown": 0.4693199999999999,
+      "comp_r_disk25": 0.45389999999999997,
+      "phase_bacc": 0.7971564044521963,
+      "phase_proto": 0.7538772076627259,
+      "n_seeds": 196.6816
+     }
+    ]
+   },
+   "nomap": {
+    "runs": [
+     "abl_nomap_s0",
+     "abl_nomap_s1",
+     "abl_nomap_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9814532290458681,
+     "r_s4": -0.4697404662768046,
+     "r_s0": -0.22124469975630445,
+     "r_in4": -0.14942883191009362,
+     "seed_P": 0.8368204397637959,
+     "seed_R": 0.4106956934496066,
+     "iou_grown": 0.22688,
+     "iou_disk_same_area": 0.29068666666666665,
+     "area_r": 0.5354733333333334,
+     "comp_r_grown": 0.3176333333333333,
+     "comp_r_disk25": 0.29008666666666666,
+     "phase_bacc": 0.7842586803678216,
+     "phase_proto": 0.3333422245932249,
+     "n_seeds": 214.0352
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9829948744773865,
+      "r_s4": -0.49424074292182923,
+      "r_s0": -0.22300746142864228,
+      "r_in4": -0.17543213218450546,
+      "seed_P": 0.8317513259981281,
+      "seed_R": 0.41905831665976406,
+      "iou_grown": 0.23144,
+      "iou_disk_same_area": 0.29418,
+      "area_r": 0.5499799999999999,
+      "comp_r_grown": 0.31234,
+      "comp_r_disk25": 0.28014,
+      "phase_bacc": 0.796346793970943,
+      "phase_proto": 0.3333333333333333,
+      "n_seeds": 220.1216
+     },
+     {
+      "drop_iou": 0.9772458794593811,
+      "r_s4": -0.4188596487045288,
+      "r_s0": -0.20586196780204774,
+      "r_in4": -0.13350773677229882,
+      "seed_P": 0.8536561961665686,
+      "seed_R": 0.3791724945877125,
+      "iou_grown": 0.21786000000000003,
+      "iou_disk_same_area": 0.28672,
+      "area_r": 0.4936,
+      "comp_r_grown": 0.28712,
+      "comp_r_disk25": 0.26470000000000005,
+      "phase_bacc": 0.7562732391205788,
+      "phase_proto": 0.3333333333333333,
+      "n_seeds": 191.95839999999998
+     },
+     {
+      "drop_iou": 0.9841189332008362,
+      "r_s4": -0.4961210072040558,
+      "r_s0": -0.23486467003822326,
+      "r_in4": -0.1393466267734766,
+      "seed_P": 0.825053797126691,
+      "seed_R": 0.4338562691013432,
+      "iou_grown": 0.23134000000000002,
+      "iou_disk_same_area": 0.29116,
+      "area_r": 0.56284,
+      "comp_r_grown": 0.35344,
+      "comp_r_disk25": 0.32542,
+      "phase_bacc": 0.8001560080119434,
+      "phase_proto": 0.3333600071130079,
+      "n_seeds": 230.0256
+     }
+    ]
+   },
+   "nosem": {
+    "runs": [
+     "abl_nosem_s0",
+     "abl_nosem_s1",
+     "abl_nosem_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9855240903218587,
+     "r_s4": 0.8786158601442974,
+     "r_s0": 0.45035475889841714,
+     "r_in4": 0.7558202783266704,
+     "seed_P": 0.8650224339974608,
+     "seed_R": 0.41372965902603775,
+     "iou_grown": 0.25684666666666667,
+     "iou_disk_same_area": 0.31156,
+     "area_r": 0.5787733333333333,
+     "comp_r_grown": 0.5049133333333333,
+     "comp_r_disk25": 0.4838733333333334,
+     "phase_bacc": 0.7924602293138213,
+     "phase_proto": 0.7382052048513744,
+     "n_seeds": 193.11946666666665
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9855646643638611,
+      "r_s4": 0.8788284301757813,
+      "r_s0": 0.4503984272480011,
+      "r_in4": 0.7559129476547242,
+      "seed_P": 0.8615078349689499,
+      "seed_R": 0.4165906053584,
+      "iou_grown": 0.25594,
+      "iou_disk_same_area": 0.31118,
+      "area_r": 0.5803,
+      "comp_r_grown": 0.50356,
+      "comp_r_disk25": 0.48296,
+      "phase_bacc": 0.790076353049863,
+      "phase_proto": 0.7390140254940775,
+      "n_seeds": 197.12640000000002
+     },
+     {
+      "drop_iou": 0.9853623836517335,
+      "r_s4": 0.8789482831954956,
+      "r_s0": 0.4504247784614563,
+      "r_in4": 0.7567587971687317,
+      "seed_P": 0.8677120998384575,
+      "seed_R": 0.4106855402109623,
+      "iou_grown": 0.26116,
+      "iou_disk_same_area": 0.31446,
+      "area_r": 0.57492,
+      "comp_r_grown": 0.504,
+      "comp_r_disk25": 0.48301999999999995,
+      "phase_bacc": 0.7955564428937061,
+      "phase_proto": 0.7412699699645948,
+      "n_seeds": 188.7024
+     },
+     {
+      "drop_iou": 0.9856452229499816,
+      "r_s4": 0.878070867061615,
+      "r_s0": 0.4502410709857941,
+      "r_in4": 0.7547890901565552,
+      "seed_P": 0.865847367184975,
+      "seed_R": 0.41391283150875113,
+      "iou_grown": 0.25344,
+      "iou_disk_same_area": 0.30904,
+      "area_r": 0.5811,
+      "comp_r_grown": 0.50718,
+      "comp_r_disk25": 0.48564000000000007,
+      "phase_bacc": 0.7917478919978947,
+      "phase_proto": 0.7343316190954512,
+      "n_seeds": 193.5296
+     }
+    ]
+   },
+   "nostats": {
+    "runs": [
+     "abl_nostats_s0",
+     "abl_nostats_s1",
+     "abl_nostats_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9850720088005066,
+     "r_s4": 0.8791284720102945,
+     "r_s0": 0.45045911471048994,
+     "r_in4": 0.7574023207028707,
+     "seed_P": 0.8712393565362695,
+     "seed_R": 0.40930212534021004,
+     "iou_grown": 0.25786,
+     "iou_disk_same_area": 0.31258,
+     "area_r": 0.5738599999999999,
+     "comp_r_grown": 0.504,
+     "comp_r_disk25": 0.48334666666666665,
+     "phase_bacc": 0.793268528480337,
+     "phase_proto": 0.7332540474754987,
+     "n_seeds": 189.4544
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9852106829643249,
+      "r_s4": 0.8790035605430603,
+      "r_s0": 0.45030537247657776,
+      "r_in4": 0.7568050503730774,
+      "seed_P": 0.8659116021995464,
+      "seed_R": 0.4138405514369989,
+      "iou_grown": 0.25724,
+      "iou_disk_same_area": 0.31102,
+      "area_r": 0.56826,
+      "comp_r_grown": 0.50064,
+      "comp_r_disk25": 0.47984,
+      "phase_bacc": 0.789613416163659,
+      "phase_proto": 0.7311361924481222,
+      "n_seeds": 195.74720000000002
+     },
+     {
+      "drop_iou": 0.9845225739479065,
+      "r_s4": 0.8793664336204529,
+      "r_s0": 0.4505377411842346,
+      "r_in4": 0.7584970712661743,
+      "seed_P": 0.878065745533209,
+      "seed_R": 0.4033615040087515,
+      "iou_grown": 0.2594,
+      "iou_disk_same_area": 0.31472,
+      "area_r": 0.57076,
+      "comp_r_grown": 0.50884,
+      "comp_r_disk25": 0.4885,
+      "phase_bacc": 0.7988749367867507,
+      "phase_proto": 0.7340196112163884,
+      "n_seeds": 182.7808
+     },
+     {
+      "drop_iou": 0.9854827694892883,
+      "r_s4": 0.8790154218673706,
+      "r_s0": 0.4505342304706573,
+      "r_in4": 0.7569048404693604,
+      "seed_P": 0.8697407218760528,
+      "seed_R": 0.41070432057487966,
+      "iou_grown": 0.25694,
+      "iou_disk_same_area": 0.312,
+      "area_r": 0.5825600000000001,
+      "comp_r_grown": 0.50252,
+      "comp_r_disk25": 0.4817,
+      "phase_bacc": 0.7913172324906012,
+      "phase_proto": 0.7346063387619852,
+      "n_seeds": 189.8352
+     }
+    ]
+   },
+   "noconcept": {
+    "runs": [
+     "abl_noconcept_s0",
+     "abl_noconcept_s1",
+     "abl_noconcept_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9850191576004029,
+     "r_s4": 0.8790101448694866,
+     "r_s0": 0.45044911106427515,
+     "r_in4": 0.7576536774635315,
+     "seed_P": 0.8707246219094479,
+     "seed_R": 0.41093595882356304,
+     "iou_grown": 0.25815333333333335,
+     "iou_disk_same_area": 0.3111266666666666,
+     "area_r": 0.5715,
+     "comp_r_grown": 0.5067200000000001,
+     "comp_r_disk25": 0.48584666666666676,
+     "phase_bacc": 0.7987038339805883,
+     "phase_proto": 0.7381360999404132,
+     "n_seeds": 189.67200000000003
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9846886974334718,
+      "r_s4": 0.8788798570632934,
+      "r_s0": 0.45016491413116455,
+      "r_in4": 0.7572542428970337,
+      "seed_P": 0.8779690257637591,
+      "seed_R": 0.4051511842341931,
+      "iou_grown": 0.25814000000000004,
+      "iou_disk_same_area": 0.31168,
+      "area_r": 0.56348,
+      "comp_r_grown": 0.50356,
+      "comp_r_disk25": 0.48310000000000003,
+      "phase_bacc": 0.799305525915339,
+      "phase_proto": 0.7403949426347218,
+      "n_seeds": 184.61440000000002
+     },
+     {
+      "drop_iou": 0.9848138105392457,
+      "r_s4": 0.8789875030517578,
+      "r_s0": 0.45048739910125735,
+      "r_in4": 0.758251178264618,
+      "seed_P": 0.878902652650211,
+      "seed_R": 0.4029819577527328,
+      "iou_grown": 0.26266,
+      "iou_disk_same_area": 0.31427999999999995,
+      "area_r": 0.56824,
+      "comp_r_grown": 0.5117200000000001,
+      "comp_r_disk25": 0.4912000000000001,
+      "phase_bacc": 0.801170872329112,
+      "phase_proto": 0.7339959596138184,
+      "n_seeds": 181.2384
+     },
+     {
+      "drop_iou": 0.9855549648284911,
+      "r_s4": 0.8791630744934082,
+      "r_s0": 0.45069501996040345,
+      "r_in4": 0.7574556112289429,
+      "seed_P": 0.8553021873143735,
+      "seed_R": 0.42467473448376303,
+      "iou_grown": 0.25366,
+      "iou_disk_same_area": 0.30741999999999997,
+      "area_r": 0.58278,
+      "comp_r_grown": 0.50488,
+      "comp_r_disk25": 0.48324,
+      "phase_bacc": 0.7956351036973138,
+      "phase_proto": 0.7400173975726992,
+      "n_seeds": 203.16320000000002
+     }
+    ]
+   },
+   "meanpool": {
+    "runs": [
+     "abl_meanpool_s0",
+     "abl_meanpool_s1",
+     "abl_meanpool_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9856369547843933,
+     "r_s4": 0.8791658083597819,
+     "r_s0": 0.45061225295066837,
+     "r_in4": 0.7573530753453572,
+     "seed_P": 0.866478524883119,
+     "seed_R": 0.41349121580972686,
+     "iou_grown": 0.25792666666666664,
+     "iou_disk_same_area": 0.31173333333333336,
+     "area_r": 0.5823266666666667,
+     "comp_r_grown": 0.5060266666666666,
+     "comp_r_disk25": 0.4849733333333333,
+     "phase_bacc": 0.7950585654036472,
+     "phase_proto": 0.7351599008475911,
+     "n_seeds": 192.30506666666668
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.985846823501587,
+      "r_s4": 0.8792879700660705,
+      "r_s0": 0.4507099509239197,
+      "r_in4": 0.7576783776283265,
+      "seed_P": 0.8627995331176985,
+      "seed_R": 0.41630776456057494,
+      "iou_grown": 0.25595999999999997,
+      "iou_disk_same_area": 0.31082,
+      "area_r": 0.582,
+      "comp_r_grown": 0.50534,
+      "comp_r_disk25": 0.48432000000000003,
+      "phase_bacc": 0.7938851727695,
+      "phase_proto": 0.7368013163929069,
+      "n_seeds": 195.7792
+     },
+     {
+      "drop_iou": 0.9858039332389831,
+      "r_s4": 0.8795371413230896,
+      "r_s0": 0.4508558452129364,
+      "r_in4": 0.7579761147499084,
+      "seed_P": 0.8653066701984894,
+      "seed_R": 0.41539978081662526,
+      "iou_grown": 0.25962,
+      "iou_disk_same_area": 0.31296,
+      "area_r": 0.58598,
+      "comp_r_grown": 0.5081199999999999,
+      "comp_r_disk25": 0.4867,
+      "phase_bacc": 0.7969800164305213,
+      "phase_proto": 0.7398398927398493,
+      "n_seeds": 192.8016
+     },
+     {
+      "drop_iou": 0.9852601076126097,
+      "r_s4": 0.8786723136901855,
+      "r_s0": 0.45027096271514894,
+      "r_in4": 0.7564047336578369,
+      "seed_P": 0.8713293713331692,
+      "seed_R": 0.40876610205198033,
+      "iou_grown": 0.2582,
+      "iou_disk_same_area": 0.31142,
+      "area_r": 0.579,
+      "comp_r_grown": 0.50462,
+      "comp_r_disk25": 0.48390000000000005,
+      "phase_bacc": 0.79431050701092,
+      "phase_proto": 0.7288384934100168,
+      "n_seeds": 188.33440000000002
+     }
+    ]
+   },
+   "noglobal": {
+    "runs": [
+     "abl_noglobal_s0",
+     "abl_noglobal_s1",
+     "abl_noglobal_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9854323479334512,
+     "r_s4": 0.8779746452967325,
+     "r_s0": 0.44991221229235334,
+     "r_in4": 0.7532756129900614,
+     "seed_P": 0.8631556763895132,
+     "seed_R": 0.4142886940803135,
+     "iou_grown": 0.2588,
+     "iou_disk_same_area": 0.31256,
+     "area_r": 0.5799466666666667,
+     "comp_r_grown": 0.5036533333333334,
+     "comp_r_disk25": 0.48269333333333336,
+     "phase_bacc": 0.7923775093383986,
+     "phase_proto": 0.7384857439926998,
+     "n_seeds": 193.00906666666666
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9858314789772035,
+      "r_s4": 0.8779311776161194,
+      "r_s0": 0.44995981454849243,
+      "r_in4": 0.7531355142593383,
+      "seed_P": 0.8601782858398481,
+      "seed_R": 0.41556917136761545,
+      "iou_grown": 0.25799999999999995,
+      "iou_disk_same_area": 0.31162,
+      "area_r": 0.5795600000000001,
+      "comp_r_grown": 0.50648,
+      "comp_r_disk25": 0.48574,
+      "phase_bacc": 0.7935449246689407,
+      "phase_proto": 0.7463977740815505,
+      "n_seeds": 195.2672
+     },
+     {
+      "drop_iou": 0.9855508195877075,
+      "r_s4": 0.878412401676178,
+      "r_s0": 0.45007300972938535,
+      "r_in4": 0.7544185876846313,
+      "seed_P": 0.8636745285176561,
+      "seed_R": 0.4136941281877299,
+      "iou_grown": 0.26258,
+      "iou_disk_same_area": 0.3149,
+      "area_r": 0.5891,
+      "comp_r_grown": 0.50112,
+      "comp_r_disk25": 0.48,
+      "phase_bacc": 0.7926004085970422,
+      "phase_proto": 0.7366240946077218,
+      "n_seeds": 190.5296
+     },
+     {
+      "drop_iou": 0.984914745235443,
+      "r_s4": 0.8775803565979003,
+      "r_s0": 0.44970381259918213,
+      "r_in4": 0.7522727370262146,
+      "seed_P": 0.8656142148110355,
+      "seed_R": 0.4136027826855952,
+      "iou_grown": 0.25582000000000005,
+      "iou_disk_same_area": 0.31116,
+      "area_r": 0.57118,
+      "comp_r_grown": 0.50336,
+      "comp_r_disk25": 0.48234000000000005,
+      "phase_bacc": 0.7909871947492124,
+      "phase_proto": 0.7324353632888271,
+      "n_seeds": 193.2304
+     }
+    ]
+   },
+   "noglobal_detach": {
+    "runs": [
+     "abl_noglobal_detach_s0",
+     "abl_noglobal_detach_s1",
+     "abl_noglobal_detach_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9851824498494466,
+     "r_s4": 0.8790471116701761,
+     "r_s0": 0.4503786623477935,
+     "r_in4": 0.7584382772445678,
+     "seed_P": 0.8781010475787469,
+     "seed_R": 0.40442792036775943,
+     "iou_grown": 0.25984,
+     "iou_disk_same_area": 0.3124333333333333,
+     "area_r": 0.5693933333333333,
+     "comp_r_grown": 0.5069066666666666,
+     "comp_r_disk25": 0.48613333333333325,
+     "phase_bacc": 0.7919518341405624,
+     "phase_proto": 0.7338742889931821,
+     "n_seeds": 184.0208
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9857635505676271,
+      "r_s4": 0.8795614004135132,
+      "r_s0": 0.4506785750389099,
+      "r_in4": 0.75888911485672,
+      "seed_P": 0.8730269880247061,
+      "seed_R": 0.4081189072698986,
+      "iou_grown": 0.25942000000000004,
+      "iou_disk_same_area": 0.3116,
+      "area_r": 0.5743400000000001,
+      "comp_r_grown": 0.5078199999999999,
+      "comp_r_disk25": 0.48724,
+      "phase_bacc": 0.7918194106661118,
+      "phase_proto": 0.7438715189623866,
+      "n_seeds": 187.5024
+     },
+     {
+      "drop_iou": 0.9850942471504212,
+      "r_s4": 0.8791204810142517,
+      "r_s0": 0.45033078789711,
+      "r_in4": 0.7585885286331177,
+      "seed_P": 0.8834074005619004,
+      "seed_R": 0.39984668281415214,
+      "iou_grown": 0.26084,
+      "iou_disk_same_area": 0.3142,
+      "area_r": 0.5668,
+      "comp_r_grown": 0.50552,
+      "comp_r_disk25": 0.48545999999999995,
+      "phase_bacc": 0.7910908936865438,
+      "phase_proto": 0.7296244972385718,
+      "n_seeds": 180.75039999999998
+     },
+     {
+      "drop_iou": 0.9846895518302917,
+      "r_s4": 0.8784594535827637,
+      "r_s0": 0.4501266241073608,
+      "r_in4": 0.7578371882438659,
+      "seed_P": 0.8778687541496343,
+      "seed_R": 0.4053181710192275,
+      "iou_grown": 0.25926,
+      "iou_disk_same_area": 0.3115,
+      "area_r": 0.56704,
+      "comp_r_grown": 0.50738,
+      "comp_r_disk25": 0.4856999999999999,
+      "phase_bacc": 0.7929451980690315,
+      "phase_proto": 0.728126850778588,
+      "n_seeds": 183.8096
+     }
+    ]
+   },
+   "nocrystal": {
+    "runs": [
+     "abl_nocrystal_s0",
+     "abl_nocrystal_s1",
+     "abl_nocrystal_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9866873728116353,
+     "r_s4": 0.8824110587437947,
+     "r_s0": 0.453487894932429,
+     "r_in4": 0.7636529167493186,
+     "seed_P": 0.9045661373616727,
+     "seed_R": 0.38031455879808157,
+     "iou_grown": null,
+     "iou_disk_same_area": null,
+     "area_r": null,
+     "comp_r_grown": null,
+     "comp_r_disk25": null,
+     "phase_bacc": null,
+     "phase_proto": null,
+     "n_seeds": 169.25493333333333
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9864454781532288,
+      "r_s4": 0.8822927832603454,
+      "r_s0": 0.45334632396698,
+      "r_in4": 0.7632909059524536,
+      "seed_P": 0.906309841529926,
+      "seed_R": 0.37677641570834386,
+      "iou_grown": null,
+      "iou_disk_same_area": null,
+      "area_r": null,
+      "comp_r_grown": null,
+      "comp_r_disk25": null,
+      "phase_bacc": null,
+      "phase_proto": null,
+      "n_seeds": 168.96959999999999
+     },
+     {
+      "drop_iou": 0.9871625249862671,
+      "r_s4": 0.8827709197998047,
+      "r_s0": 0.4538116157054901,
+      "r_in4": 0.7643454551696778,
+      "seed_P": 0.9023772528381372,
+      "seed_R": 0.3845509898530904,
+      "iou_grown": null,
+      "iou_disk_same_area": null,
+      "area_r": null,
+      "comp_r_grown": null,
+      "comp_r_disk25": null,
+      "phase_bacc": null,
+      "phase_proto": null,
+      "n_seeds": 170.752
+     },
+     {
+      "drop_iou": 0.98645411529541,
+      "r_s4": 0.8821694731712342,
+      "r_s0": 0.4533057451248169,
+      "r_in4": 0.763322389125824,
+      "seed_P": 0.905011317716955,
+      "seed_R": 0.37961627083281047,
+      "iou_grown": null,
+      "iou_disk_same_area": null,
+      "area_r": null,
+      "comp_r_grown": null,
+      "comp_r_disk25": null,
+      "phase_bacc": null,
+      "phase_proto": null,
+      "n_seeds": 168.0432
+     }
+    ]
+   },
+   "fixeddisk": {
+    "runs": [
+     "abl_fixeddisk_s0",
+     "abl_fixeddisk_s1",
+     "abl_fixeddisk_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9851447065989175,
+     "r_s4": 0.8800890564918517,
+     "r_s0": 0.4516130367914835,
+     "r_in4": 0.759475044409434,
+     "seed_P": 0.9010880548339414,
+     "seed_R": 0.3715591446804903,
+     "iou_grown": 0.27150666666666673,
+     "iou_disk_same_area": 0.2661533333333334,
+     "area_r": -0.05874666666666667,
+     "comp_r_grown": 0.4895133333333333,
+     "comp_r_disk25": 0.4895133333333333,
+     "phase_bacc": 0.7603932339107414,
+     "phase_proto": 0.6902726067318281,
+     "n_seeds": 161.72106666666664
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9859485245704651,
+      "r_s4": 0.880266010761261,
+      "r_s0": 0.4517910838127136,
+      "r_in4": 0.7601996541023255,
+      "seed_P": 0.8986414029552406,
+      "seed_R": 0.37446073186373385,
+      "iou_grown": 0.27192000000000005,
+      "iou_disk_same_area": 0.26646000000000003,
+      "area_r": -0.0529,
+      "comp_r_grown": 0.4929400000000001,
+      "comp_r_disk25": 0.4929400000000001,
+      "phase_bacc": 0.762828383106826,
+      "phase_proto": 0.6977364760727216,
+      "n_seeds": 163.776
+     },
+     {
+      "drop_iou": 0.9855867762565612,
+      "r_s4": 0.8804291129112244,
+      "r_s0": 0.45156784653663634,
+      "r_in4": 0.758670699596405,
+      "seed_P": 0.9022224345623477,
+      "seed_R": 0.3716740232619058,
+      "iou_grown": 0.27244,
+      "iou_disk_same_area": 0.26698000000000005,
+      "area_r": -0.06364,
+      "comp_r_grown": 0.48632,
+      "comp_r_disk25": 0.48632,
+      "phase_bacc": 0.7626445543771797,
+      "phase_proto": 0.685553671024787,
+      "n_seeds": 160.4928
+     },
+     {
+      "drop_iou": 0.9838988189697264,
+      "r_s4": 0.87957204580307,
+      "r_s0": 0.4514801800251007,
+      "r_in4": 0.7595547795295715,
+      "seed_P": 0.9024003269842357,
+      "seed_R": 0.3685426789158312,
+      "iou_grown": 0.27016,
+      "iou_disk_same_area": 0.26502000000000003,
+      "area_r": -0.05970000000000001,
+      "comp_r_grown": 0.48928000000000005,
+      "comp_r_disk25": 0.48928000000000005,
+      "phase_bacc": 0.7557067642482187,
+      "phase_proto": 0.6875276730979758,
+      "n_seeds": 160.8944
+     }
+    ]
+   },
+   "iters1": {
+    "runs": [
+     "abl_iters1_s0",
+     "abl_iters1_s1",
+     "abl_iters1_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9853142991383871,
+     "r_s4": 0.8790193875630697,
+     "r_s0": 0.4501736183961233,
+     "r_in4": 0.7564895510673523,
+     "seed_P": 0.8757450412633917,
+     "seed_R": 0.4064220109410844,
+     "iou_grown": 0.25528666666666666,
+     "iou_disk_same_area": 0.30968,
+     "area_r": 0.57534,
+     "comp_r_grown": 0.5065866666666667,
+     "comp_r_disk25": 0.48688000000000003,
+     "phase_bacc": 0.7958869680798317,
+     "phase_proto": 0.7407200336947456,
+     "n_seeds": 186.34879999999998
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9854048363685607,
+      "r_s4": 0.8789119362831116,
+      "r_s0": 0.4501203954219818,
+      "r_in4": 0.7566774964332581,
+      "seed_P": 0.8785937103167335,
+      "seed_R": 0.40347209548488544,
+      "iou_grown": 0.25632,
+      "iou_disk_same_area": 0.31008,
+      "area_r": 0.5693999999999999,
+      "comp_r_grown": 0.5062800000000001,
+      "comp_r_disk25": 0.48742,
+      "phase_bacc": 0.7943215963642467,
+      "phase_proto": 0.7405060126180383,
+      "n_seeds": 183.9808
+     },
+     {
+      "drop_iou": 0.9851444415092467,
+      "r_s4": 0.8787975192070008,
+      "r_s0": 0.4501198172569275,
+      "r_in4": 0.756283950805664,
+      "seed_P": 0.8785173269498759,
+      "seed_R": 0.40202304211404705,
+      "iou_grown": 0.25994,
+      "iou_disk_same_area": 0.31314,
+      "area_r": 0.5773400000000001,
+      "comp_r_grown": 0.50918,
+      "comp_r_disk25": 0.48982000000000003,
+      "phase_bacc": 0.7989969393551151,
+      "phase_proto": 0.7407346615253629,
+      "n_seeds": 180.9232
+     },
+     {
+      "drop_iou": 0.9853936195373535,
+      "r_s4": 0.8793487071990966,
+      "r_s0": 0.4502806425094604,
+      "r_in4": 0.7565072059631348,
+      "seed_P": 0.8701240865235658,
+      "seed_R": 0.41377089522432053,
+      "iou_grown": 0.2496,
+      "iou_disk_same_area": 0.30582000000000004,
+      "area_r": 0.57928,
+      "comp_r_grown": 0.5043000000000001,
+      "comp_r_disk25": 0.48340000000000005,
+      "phase_bacc": 0.7943423685201336,
+      "phase_proto": 0.7409194269408356,
+      "n_seeds": 194.1424
+     }
+    ]
+   },
+   "cellpose": {
+    "runs": [
+     "abl_cellpose_s0",
+     "abl_cellpose_s1",
+     "abl_cellpose_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9852035230954487,
+     "r_s4": 0.8750613292058308,
+     "r_s0": 0.4466127673784892,
+     "r_in4": 0.7459936579068502,
+     "seed_P": 0.596935922191373,
+     "seed_R": 0.3844577195712913,
+     "iou_grown": 0.28632,
+     "iou_disk_same_area": 0.2691333333333333,
+     "area_r": 0.63596,
+     "comp_r_grown": 0.45225333333333334,
+     "comp_r_disk25": 0.42177333333333333,
+     "phase_bacc": 0.7989897166208108,
+     "phase_proto": 0.7820417312592954,
+     "n_seeds": 447.3472
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9851652694702148,
+      "r_s4": 0.8752450585365296,
+      "r_s0": 0.4464670538902283,
+      "r_in4": 0.7467199802398682,
+      "seed_P": 0.596935922191373,
+      "seed_R": 0.3844577195712913,
+      "iou_grown": 0.288,
+      "iou_disk_same_area": 0.27082,
+      "area_r": 0.63316,
+      "comp_r_grown": 0.45196000000000003,
+      "comp_r_disk25": 0.42275999999999997,
+      "phase_bacc": 0.8007547629119445,
+      "phase_proto": 0.7837720469707288,
+      "n_seeds": 447.3472
+     },
+     {
+      "drop_iou": 0.985179389667511,
+      "r_s4": 0.8752102971076965,
+      "r_s0": 0.4466948747634888,
+      "r_in4": 0.7451191782951355,
+      "seed_P": 0.596935922191373,
+      "seed_R": 0.3844577195712913,
+      "iou_grown": 0.28576,
+      "iou_disk_same_area": 0.26858,
+      "area_r": 0.63574,
+      "comp_r_grown": 0.4507,
+      "comp_r_disk25": 0.41979999999999995,
+      "phase_bacc": 0.7964828047136167,
+      "phase_proto": 0.7806721694312477,
+      "n_seeds": 447.3472
+     },
+     {
+      "drop_iou": 0.9852659101486205,
+      "r_s4": 0.8747286319732666,
+      "r_s0": 0.4466763734817505,
+      "r_in4": 0.7461418151855469,
+      "seed_P": 0.596935922191373,
+      "seed_R": 0.3844577195712913,
+      "iou_grown": 0.2852,
+      "iou_disk_same_area": 0.26799999999999996,
+      "area_r": 0.63898,
+      "comp_r_grown": 0.45409999999999995,
+      "comp_r_disk25": 0.42275999999999997,
+      "phase_bacc": 0.7997315822368709,
+      "phase_proto": 0.78168097737591,
+      "n_seeds": 447.3472
+     }
+    ]
+   },
+   "noradial": {
+    "runs": [
+     "abl_noradial_s0",
+     "abl_noradial_s1",
+     "abl_noradial_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9855954804102581,
+     "r_s4": 0.878938122590383,
+     "r_s0": 0.4504210392634074,
+     "r_in4": 0.7569085200627645,
+     "seed_P": 0.866282803614463,
+     "seed_R": 0.41304654631657955,
+     "iou_grown": 0.25748,
+     "iou_disk_same_area": 0.31124666666666667,
+     "area_r": 0.5776933333333334,
+     "comp_r_grown": 0.50532,
+     "comp_r_disk25": 0.4844866666666667,
+     "phase_bacc": 0.7947335790249928,
+     "phase_proto": 0.7378775348693214,
+     "n_seeds": 192.9637333333333
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9857410001754762,
+      "r_s4": 0.878760576248169,
+      "r_s0": 0.4504000902175903,
+      "r_in4": 0.7570569396018982,
+      "seed_P": 0.8654597907592889,
+      "seed_R": 0.4120118880256993,
+      "iou_grown": 0.25786000000000003,
+      "iou_disk_same_area": 0.3114,
+      "area_r": 0.5781000000000001,
+      "comp_r_grown": 0.50284,
+      "comp_r_disk25": 0.48247999999999996,
+      "phase_bacc": 0.7916127509946457,
+      "phase_proto": 0.7375464967890992,
+      "n_seeds": 192.94239999999996
+     },
+     {
+      "drop_iou": 0.9855690755844118,
+      "r_s4": 0.8796856522560119,
+      "r_s0": 0.4506647825241089,
+      "r_in4": 0.7575778126716614,
+      "seed_P": 0.8701024293964018,
+      "seed_R": 0.41089372545685504,
+      "iou_grown": 0.25984000000000007,
+      "iou_disk_same_area": 0.31304,
+      "area_r": 0.5841000000000001,
+      "comp_r_grown": 0.50664,
+      "comp_r_disk25": 0.48544,
+      "phase_bacc": 0.8022393435749479,
+      "phase_proto": 0.7452498906779367,
+      "n_seeds": 189.456
+     },
+     {
+      "drop_iou": 0.9854763654708861,
+      "r_s4": 0.8783681392669678,
+      "r_s0": 0.45019824504852296,
+      "r_in4": 0.7560908079147339,
+      "seed_P": 0.8632861906876983,
+      "seed_R": 0.4162340254671843,
+      "iou_grown": 0.25474,
+      "iou_disk_same_area": 0.3093,
+      "area_r": 0.57088,
+      "comp_r_grown": 0.50648,
+      "comp_r_disk25": 0.48554,
+      "phase_bacc": 0.7903486425053848,
+      "phase_proto": 0.7308362171409286,
+      "n_seeds": 196.4928
+     }
+    ]
+   },
+   "r6": {
+    "runs": [
+     "abl_r6_s0",
+     "abl_r6_s1",
+     "abl_r6_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9851957843144734,
+     "r_s4": 0.8768459359804789,
+     "r_s0": 0.4485401074091593,
+     "r_in4": 0.7527172525723774,
+     "seed_P": 0.7482622674560107,
+     "seed_R": 0.5428926766182443,
+     "iou_grown": 0.30522666666666665,
+     "iou_disk_same_area": 0.31928666666666666,
+     "area_r": 0.66186,
+     "comp_r_grown": 0.4950866666666667,
+     "comp_r_disk25": 0.47655999999999993,
+     "phase_bacc": 0.8041477329617637,
+     "phase_proto": 0.7592365676716532,
+     "n_seeds": 366.59999999999997
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9854476819992065,
+      "r_s4": 0.8770976066589355,
+      "r_s0": 0.44884646534919737,
+      "r_in4": 0.7538081169128418,
+      "seed_P": 0.747652418174517,
+      "seed_R": 0.5428398378910997,
+      "iou_grown": 0.30726,
+      "iou_disk_same_area": 0.31900000000000006,
+      "area_r": 0.66824,
+      "comp_r_grown": 0.49846,
+      "comp_r_disk25": 0.47969999999999996,
+      "phase_bacc": 0.8025479390555391,
+      "phase_proto": 0.7588252108803832,
+      "n_seeds": 364.8288
+     },
+     {
+      "drop_iou": 0.9852662340164183,
+      "r_s4": 0.8771949291229248,
+      "r_s0": 0.4486130952835083,
+      "r_in4": 0.7513959050178528,
+      "seed_P": 0.7494609350307713,
+      "seed_R": 0.5438017151582346,
+      "iou_grown": 0.30462,
+      "iou_disk_same_area": 0.31965999999999994,
+      "area_r": 0.65956,
+      "comp_r_grown": 0.4946400000000001,
+      "comp_r_disk25": 0.47646,
+      "phase_bacc": 0.805078454581755,
+      "phase_proto": 0.7626665048655232,
+      "n_seeds": 365.7984
+     },
+     {
+      "drop_iou": 0.9848734369277953,
+      "r_s4": 0.8762452721595764,
+      "r_s0": 0.44816076159477236,
+      "r_in4": 0.752947735786438,
+      "seed_P": 0.7476734491627439,
+      "seed_R": 0.5420364768053986,
+      "iou_grown": 0.30379999999999996,
+      "iou_disk_same_area": 0.31920000000000004,
+      "area_r": 0.65778,
+      "comp_r_grown": 0.49216,
+      "comp_r_disk25": 0.47352000000000005,
+      "phase_bacc": 0.8048168052479969,
+      "phase_proto": 0.7562179872690529,
+      "n_seeds": 369.1728
+     }
+    ]
+   },
+   "r15": {
+    "runs": [
+     "abl_r15_s0",
+     "abl_r15_s1",
+     "abl_r15_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9853289021492003,
+     "r_s4": 0.8793718218803406,
+     "r_s0": 0.45046856403350827,
+     "r_in4": 0.7580954194068908,
+     "seed_P": 0.8918283639262011,
+     "seed_R": 0.38574342099943854,
+     "iou_grown": 0.2170466666666667,
+     "iou_disk_same_area": 0.2969,
+     "area_r": 0.5259866666666667,
+     "comp_r_grown": 0.5088933333333334,
+     "comp_r_disk25": 0.48756666666666665,
+     "phase_bacc": 0.7807416888609313,
+     "phase_proto": 0.7298258086119681,
+     "n_seeds": 165.09866666666665
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9856924445152284,
+      "r_s4": 0.8797288656234741,
+      "r_s0": 0.4506398797035217,
+      "r_in4": 0.7587703466415405,
+      "seed_P": 0.8933387347539558,
+      "seed_R": 0.3867375864012535,
+      "iou_grown": 0.21827999999999997,
+      "iou_disk_same_area": 0.29769999999999996,
+      "area_r": 0.52612,
+      "comp_r_grown": 0.50686,
+      "comp_r_disk25": 0.48617999999999995,
+      "phase_bacc": 0.7879422604649197,
+      "phase_proto": 0.7393294653364156,
+      "n_seeds": 165.1088
+     },
+     {
+      "drop_iou": 0.9850333801269532,
+      "r_s4": 0.879392397403717,
+      "r_s0": 0.4504238247871399,
+      "r_in4": 0.7585295557975769,
+      "seed_P": 0.890391023539882,
+      "seed_R": 0.3867415691585293,
+      "iou_grown": 0.21726,
+      "iou_disk_same_area": 0.29716,
+      "area_r": 0.53332,
+      "comp_r_grown": 0.5101800000000001,
+      "comp_r_disk25": 0.48866,
+      "phase_bacc": 0.7782312428087276,
+      "phase_proto": 0.7285085605282765,
+      "n_seeds": 165.60639999999998
+     },
+     {
+      "drop_iou": 0.9852608818054198,
+      "r_s4": 0.8789942026138305,
+      "r_s0": 0.45034198760986327,
+      "r_in4": 0.7569863557815552,
+      "seed_P": 0.8917553334847659,
+      "seed_R": 0.38375110743853275,
+      "iou_grown": 0.2156,
+      "iou_disk_same_area": 0.29584,
+      "area_r": 0.51852,
+      "comp_r_grown": 0.50964,
+      "comp_r_disk25": 0.48786000000000007,
+      "phase_bacc": 0.7760515633091467,
+      "phase_proto": 0.7216393999712121,
+      "n_seeds": 164.58079999999998
+     }
+    ]
+   },
+   "r20": {
+    "runs": [
+     "abl_r20_s0",
+     "abl_r20_s1",
+     "abl_r20_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9853862159411113,
+     "r_s4": 0.8787535468737285,
+     "r_s0": 0.4500581443309784,
+     "r_in4": 0.75691264073054,
+     "seed_P": 0.8999570031032387,
+     "seed_R": 0.37722775443560524,
+     "iou_grown": 0.19149333333333332,
+     "iou_disk_same_area": 0.2864466666666666,
+     "area_r": 0.4756466666666667,
+     "comp_r_grown": 0.5068533333333334,
+     "comp_r_disk25": 0.48704666666666663,
+     "phase_bacc": 0.7797588535436312,
+     "phase_proto": 0.7296209444553202,
+     "n_seeds": 158.26826666666665
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.985722297000885,
+      "r_s4": 0.8793236494064331,
+      "r_s0": 0.45043399930000305,
+      "r_in4": 0.758298146724701,
+      "seed_P": 0.8951941195478781,
+      "seed_R": 0.38263649587895954,
+      "iou_grown": 0.18958000000000003,
+      "iou_disk_same_area": 0.28506,
+      "area_r": 0.47664,
+      "comp_r_grown": 0.50482,
+      "comp_r_disk25": 0.48548,
+      "phase_bacc": 0.7807290338273891,
+      "phase_proto": 0.7338007295487461,
+      "n_seeds": 163.344
+     },
+     {
+      "drop_iou": 0.9853084916114808,
+      "r_s4": 0.8791068911552429,
+      "r_s0": 0.45008331537246704,
+      "r_in4": 0.7575340509414673,
+      "seed_P": 0.8998178243172091,
+      "seed_R": 0.3757163901167345,
+      "iou_grown": 0.19332,
+      "iou_disk_same_area": 0.28824,
+      "area_r": 0.48002,
+      "comp_r_grown": 0.5064,
+      "comp_r_disk25": 0.48651999999999995,
+      "phase_bacc": 0.7787140678521272,
+      "phase_proto": 0.7287635196265605,
+      "n_seeds": 156.8912
+     },
+     {
+      "drop_iou": 0.9851278592109681,
+      "r_s4": 0.8778301000595092,
+      "r_s0": 0.44965711832046507,
+      "r_in4": 0.7549057245254517,
+      "seed_P": 0.904859065444629,
+      "seed_R": 0.3733303773111216,
+      "iou_grown": 0.19158,
+      "iou_disk_same_area": 0.28603999999999996,
+      "area_r": 0.47028,
+      "comp_r_grown": 0.50934,
+      "comp_r_disk25": 0.48914,
+      "phase_bacc": 0.7798334589513775,
+      "phase_proto": 0.7262985841906537,
+      "n_seeds": 154.56959999999998
+     }
+    ]
+   },
+   "z3": {
+    "runs": [
+     "abl_z3_s0",
+     "abl_z3_s1",
+     "abl_z3_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9854824932734171,
+     "r_s4": 0.8787813544273376,
+     "r_s0": 0.4500981410344442,
+     "r_in4": 0.7561670978864035,
+     "seed_P": 0.9293453956491419,
+     "seed_R": 0.35614541671212113,
+     "iou_grown": 0.21529333333333334,
+     "iou_disk_same_area": 0.27542666666666665,
+     "area_r": 0.6130733333333334,
+     "comp_r_grown": 0.49666666666666665,
+     "comp_r_disk25": 0.48075333333333337,
+     "phase_bacc": 0.7484559253364558,
+     "phase_proto": 0.7393928517835052,
+     "n_seeds": 394.1018666666667
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.985423150920868,
+      "r_s4": 0.8787593007087707,
+      "r_s0": 0.4500676393508911,
+      "r_in4": 0.755868935585022,
+      "seed_P": 0.9324631165019259,
+      "seed_R": 0.34351407985456606,
+      "iou_grown": 0.21752,
+      "iou_disk_same_area": 0.27788,
+      "area_r": 0.60736,
+      "comp_r_grown": 0.5011,
+      "comp_r_disk25": 0.48498,
+      "phase_bacc": 0.7459578629184078,
+      "phase_proto": 0.7379067157564589,
+      "n_seeds": 373.488
+     },
+     {
+      "drop_iou": 0.9854615094184875,
+      "r_s4": 0.8787168383598327,
+      "r_s0": 0.4501404523849487,
+      "r_in4": 0.7562105298042298,
+      "seed_P": 0.9335589696826816,
+      "seed_R": 0.3366311684351733,
+      "iou_grown": 0.21911999999999998,
+      "iou_disk_same_area": 0.27984,
+      "area_r": 0.60774,
+      "comp_r_grown": 0.4984,
+      "comp_r_disk25": 0.48254,
+      "phase_bacc": 0.7557468402421106,
+      "phase_proto": 0.7426748601592127,
+      "n_seeds": 359.31360000000006
+     },
+     {
+      "drop_iou": 0.985562819480896,
+      "r_s4": 0.8788679242134094,
+      "r_s0": 0.45008633136749265,
+      "r_in4": 0.7564218282699585,
+      "seed_P": 0.9220141007628182,
+      "seed_R": 0.3882910018466238,
+      "iou_grown": 0.20924,
+      "iou_disk_same_area": 0.26856,
+      "area_r": 0.62412,
+      "comp_r_grown": 0.49049999999999994,
+      "comp_r_disk25": 0.47474000000000005,
+      "phase_bacc": 0.7436630728488488,
+      "phase_proto": 0.7375969794348445,
+      "n_seeds": 449.504
+     }
+    ]
+   },
+   "z5": {
+    "runs": [
+     "abl_z5_s0",
+     "abl_z5_s1",
+     "abl_z5_s2"
+    ],
+    "mean": {
+     "drop_iou": 0.9851867959022522,
+     "r_s4": 0.8794440189997355,
+     "r_s0": 0.4507317225138347,
+     "r_in4": 0.7577763080596923,
+     "seed_P": 0.8180429015838898,
+     "seed_R": 0.5683916435566558,
+     "iou_grown": 0.2718933333333334,
+     "iou_disk_same_area": 0.31566666666666665,
+     "area_r": 0.5537599999999999,
+     "comp_r_grown": 0.4981466666666667,
+     "comp_r_disk25": 0.47679999999999995,
+     "phase_bacc": 0.7947996957571443,
+     "phase_proto": 0.7392784812690861,
+     "n_seeds": 151.22506666666666
+    },
+    "per_run": [
+     {
+      "drop_iou": 0.9857743943214416,
+      "r_s4": 0.8798207640647888,
+      "r_s0": 0.45098706483840945,
+      "r_in4": 0.7589069843292237,
+      "seed_P": 0.8127475021811227,
+      "seed_R": 0.5716528615342699,
+      "iou_grown": 0.26972,
+      "iou_disk_same_area": 0.3149,
+      "area_r": 0.55934,
+      "comp_r_grown": 0.50312,
+      "comp_r_disk25": 0.48188,
+      "phase_bacc": 0.7991680144795076,
+      "phase_proto": 0.7499349415731458,
+      "n_seeds": 154.2928
+     },
+     {
+      "drop_iou": 0.9843256199836731,
+      "r_s4": 0.8791335344314575,
+      "r_s0": 0.4503813207149506,
+      "r_in4": 0.7567339897155761,
+      "seed_P": 0.8353970308801415,
+      "seed_R": 0.5587707887537336,
+      "iou_grown": 0.2746,
+      "iou_disk_same_area": 0.31727999999999995,
+      "area_r": 0.5527,
+      "comp_r_grown": 0.49905999999999995,
+      "comp_r_disk25": 0.47736,
+      "phase_bacc": 0.7930481864411174,
+      "phase_proto": 0.7328570787631368,
+      "n_seeds": 143.304
+     },
+     {
+      "drop_iou": 0.9854603734016418,
+      "r_s4": 0.8793777585029602,
+      "r_s0": 0.4508267819881439,
+      "r_in4": 0.7576879501342774,
+      "seed_P": 0.8059841716904051,
+      "seed_R": 0.5747512803819641,
+      "iou_grown": 0.27136000000000005,
+      "iou_disk_same_area": 0.31482,
+      "area_r": 0.54924,
+      "comp_r_grown": 0.49226000000000003,
+      "comp_r_disk25": 0.47115999999999997,
+      "phase_bacc": 0.7921828863508076,
+      "phase_proto": 0.7350434234709757,
+      "n_seeds": 156.0784
+     }
+    ]
+   }
+  }
+ },
+ "warnings": [],
+ "signature": "2e1174ccb59600854f2a1df1780599656b35adea00badd1db34ca6093cc88156",
+ "created": "2026-11-30T00:18:01+08:00"
+}

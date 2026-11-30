@@ -1,0 +1,26 @@
+{
+ "run": "dev_ours_C0_recipe_s4",
+ "fold": 4,
+ "part": "test",
+ "n": 125,
+ "limit": 0,
+ "checkpoint_sha256": "8f3924300f703806b078d9794c2006c23847eba77e5121b85acbcb24d306f68a",
+ "epoch": 34,
+ "args_assertions": {
+  "candidate": "C0",
+  "differs_from_main": [
+   "crystal_dir",
+   "init",
+   "out",
+   "size",
+   "skip_test"
+  ]
+ },
+ "tta": 8,
+ "size": 448,
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "seconds": 7.2,
+ "script_sha256": "1d604b9a1cbf5619dd13b618f0423ea2544a2f9dd7d3edda7ff01c35bf419817",
+ "created": "2026-11-29T22:43:53+08:00"
+}

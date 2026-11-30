@@ -1,0 +1,18 @@
+{
+ "run": "main_recipe_s1",
+ "fold": 0,
+ "part": "test",
+ "n": 125,
+ "whole_fold": true,
+ "mean_abs_diff_sd": 0.0009377719834446907,
+ "max_abs_diff_sd": 0.015064917504787445,
+ "max_abs_diff_mM": 0.019207000732421875,
+ "tol_mean": 0.02,
+ "tol_max": 0.5,
+ "identity_drop_iou": 0.9802134196429813,
+ "device": "cuda",
+ "stored_drop_iou": 0.9802068772315979,
+ "iou_diff": 6.5424113833145725e-06,
+ "tol_iou": 0.002,
+ "passed": true
+}

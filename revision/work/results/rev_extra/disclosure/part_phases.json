@@ -1,0 +1,2538 @@
+{
+ "full_data_fits": {
+  "all_data_new_masks": {
+   "centroids": [
+    [
+     0.8472999930381775,
+     4.728899955749512,
+     1.533400058746338,
+     0.711899995803833,
+     0.7626000046730042,
+     2.4495999813079834,
+     5.17080020904541
+    ],
+    [
+     1.2798000574111938,
+     1.2604999542236328,
+     3.039599895477295,
+     1.0448999404907227,
+     2.129300117492676,
+     1.408400058746338,
+     1.1094000339508057
+    ],
+    [
+     0.6154999732971191,
+     0.544700026512146,
+     0.6916000247001648,
+     0.9214000105857849,
+     0.7096999883651733,
+     0.864300012588501,
+     0.6622999906539917
+    ]
+   ],
+   "n": 62150,
+   "definition": "k-means on the fitting crystals of all 625 droplets, revision droplet masks (recorded by prep_phases.py); differs from the fold fits only in which droplets are used"
+  },
+  "all_data_first_submission": {
+   "centroids": [
+    [
+     0.8222000002861023,
+     3.0876998901367188,
+     1.2618999481201172,
+     0.8019999861717224,
+     0.7516999840736389,
+     1.88100004196167,
+     3.1438000202178955
+    ],
+    [
+     1.2617000341415405,
+     1.0368000268936157,
+     3.886899948120117,
+     1.0351999998092651,
+     2.7607998847961426,
+     1.3272000551223755,
+     0.9781000018119812
+    ],
+    [
+     0.6480000019073486,
+     0.5286999940872192,
+     0.729200005531311,
+     0.9258000254631042,
+     0.7368000149726868,
+     0.8733999729156494,
+     0.6642000079154968
+    ]
+   ],
+   "n": 51087,
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/crystal_phases_v2.json",
+   "definition": "the file used by the first submission: all 625 droplets, EDS Otsu masks"
+  }
+ },
+ "elements": [
+  "C",
+  "Ca",
+  "Cl",
+  "Mg",
+  "Na",
+  "O",
+  "S"
+ ],
+ "phases": [
+  "gypsum",
+  "halite",
+  "other"
+ ],
+ "folds": {
+  "recipe_fold0": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/recipe_fold0.json",
+   "centroids": [
+    [
+     0.8414000272750854,
+     4.751999855041504,
+     1.5025999546051025,
+     0.6963000297546387,
+     0.7382000088691711,
+     2.4072000980377197,
+     5.112800121307373
+    ],
+    [
+     1.2117999792099,
+     1.2928999662399292,
+     2.5673000812530518,
+     1.0484999418258667,
+     1.8804999589920044,
+     1.3657000064849854,
+     1.1655999422073364
+    ],
+    [
+     0.5896000266075134,
+     0.4968000054359436,
+     0.6998999714851379,
+     0.9294999837875366,
+     0.6947000026702881,
+     0.8870000243186951,
+     0.6650999784469604
+    ]
+   ],
+   "n_fit_crystals": 40354,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/cv5_seed2026.json fold 0; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.1553822313676847,
+    "all_data_first_submission": 0.6263121344954399
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.28011263073209974,
+      0.3007240547063556,
+      0.41916331456154465
+     ],
+     "changed_against_all_data_new_masks": 0.041576830249396624,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.13769911504424778,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 40354,
+     "share_fold_fit": [
+      0.25920602666402337,
+      0.31677157159141595,
+      0.42402240174456063
+     ],
+     "changed_against_all_data_new_masks": 0.04554690984784656,
+     "share_all_data_new_masks": [
+      0.26773058432869107,
+      0.2755860633394459,
+      0.456683352331863
+     ],
+     "changed_against_all_data_first_submission": 0.15222778411062102,
+     "share_all_data_first_submission": [
+      0.3685384348515637,
+      0.19485057243395945,
+      0.4366109927144769
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 14168,
+     "share_fold_fit": [
+      0.22939017504234896,
+      0.28514963297571994,
+      0.48546019198193113
+     ],
+     "changed_against_all_data_new_masks": 0.039384528514963296,
+     "share_all_data_new_masks": [
+      0.2353896103896104,
+      0.24957651044607565,
+      0.515033879164314
+     ],
+     "changed_against_all_data_first_submission": 0.12182382834556747,
+     "share_all_data_first_submission": [
+      0.30978260869565216,
+      0.1857707509881423,
+      0.5044466403162056
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.34740512542740104,
+      0.3640497872868637,
+      0.28854508728573525
+     ],
+     "changed_against_all_data_new_masks": 0.03539952830720968,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.12423124231242312,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 56171,
+     "share_fold_fit": [
+      0.37405422727029963,
+      0.3728258353954888,
+      0.2531199373342116
+     ],
+     "changed_against_all_data_new_masks": 0.03662032009399868,
+     "share_all_data_new_masks": [
+      0.3819230563814068,
+      0.34827580068006625,
+      0.26980114293852697
+     ],
+     "changed_against_all_data_first_submission": 0.12485090171084723,
+     "share_all_data_first_submission": [
+      0.47255701340549394,
+      0.2981075644015595,
+      0.22933542219294653
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 21023,
+     "share_fold_fit": [
+      0.25005945868810353,
+      0.37796698853636496,
+      0.37197355277553157
+     ],
+     "changed_against_all_data_new_masks": 0.03267849498168673,
+     "share_all_data_new_masks": [
+      0.255291823241212,
+      0.35632402606668884,
+      0.38838415069209914
+     ],
+     "changed_against_all_data_first_submission": 0.12938210531322836,
+     "share_all_data_first_submission": [
+      0.35399324549303146,
+      0.30366741188222424,
+      0.3423393426247443
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.13769911504424778
+  },
+  "recipe_fold1": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/recipe_fold1.json",
+   "centroids": [
+    [
+     0.8503000140190125,
+     4.853799819946289,
+     1.528499960899353,
+     0.6978999972343445,
+     0.7699999809265137,
+     2.4979000091552734,
+     5.382900238037109
+    ],
+    [
+     1.270400047302246,
+     1.204200029373169,
+     3.162100076675415,
+     1.0433000326156616,
+     2.2158000469207764,
+     1.388800024986267,
+     1.0937999486923218
+    ],
+    [
+     0.6212000250816345,
+     0.5853999853134155,
+     0.694599986076355,
+     0.9218999743461609,
+     0.696399986743927,
+     0.8755999803543091,
+     0.7019000053405762
+    ]
+   ],
+   "n_fit_crystals": 43938,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/cv5_seed2026.json fold 1; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.07471995010149302,
+    "all_data_first_submission": 0.712227305623601
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.28447304907481896,
+      0.2540144810941271,
+      0.46151246983105393
+     ],
+     "changed_against_all_data_new_masks": 0.016315366049879324,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.10791633145615447,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 43938,
+     "share_fold_fit": [
+      0.27354454003368384,
+      0.2457098638991306,
+      0.4807455960671856
+     ],
+     "changed_against_all_data_new_masks": 0.017342619145159086,
+     "share_all_data_new_masks": [
+      0.2777777777777778,
+      0.2555874186353498,
+      0.4666348035868724
+     ],
+     "changed_against_all_data_first_submission": 0.11234011561746096,
+     "share_all_data_first_submission": [
+      0.37109108288952614,
+      0.18080021848969002,
+      0.44810869862078384
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 10678,
+     "share_fold_fit": [
+      0.3425735156396329,
+      0.26119123431354185,
+      0.39623525004682525
+     ],
+     "changed_against_all_data_new_masks": 0.01460947743023038,
+     "share_all_data_new_masks": [
+      0.34463382655928076,
+      0.26784041955422366,
+      0.38752575388649557
+     ],
+     "changed_against_all_data_first_submission": 0.09992507960292189,
+     "share_all_data_first_submission": [
+      0.42648436036710996,
+      0.19507398389211464,
+      0.37844165574077543
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3483755938476816,
+      0.3375311734768724,
+      0.31409323267544603
+     ],
+     "changed_against_all_data_new_masks": 0.019352945823036212,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.10571335071148877,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 60597,
+     "share_fold_fit": [
+      0.3362377675462482,
+      0.33237619024044096,
+      0.3313860422133109
+     ],
+     "changed_against_all_data_new_masks": 0.019637935871412777,
+     "share_all_data_new_masks": [
+      0.3426077198541182,
+      0.33473604303843424,
+      0.32265623710744756
+     ],
+     "changed_against_all_data_first_submission": 0.10678746472597653,
+     "share_all_data_first_submission": [
+      0.4335198112117762,
+      0.2824562272059673,
+      0.28402396158225657
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 18198,
+     "share_fold_fit": [
+      0.41196834817012856,
+      0.3280030772612375,
+      0.26002857456863393
+     ],
+     "changed_against_all_data_new_masks": 0.019232882734366415,
+     "share_all_data_new_masks": [
+      0.4175733597098582,
+      0.330201121002308,
+      0.2522255192878338
+     ],
+     "changed_against_all_data_first_submission": 0.10165952302450819,
+     "share_all_data_first_submission": [
+      0.5065941312232114,
+      0.28629519727442576,
+      0.2071106715023629
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.10791633145615447
+  },
+  "recipe_fold2": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/recipe_fold2.json",
+   "centroids": [
+    [
+     0.8751000165939331,
+     4.616000175476074,
+     1.587499976158142,
+     0.7318000197410583,
+     0.7861999869346619,
+     2.450500011444092,
+     5.066500186920166
+    ],
+    [
+     1.3509999513626099,
+     1.2295000553131104,
+     3.851099967956543,
+     1.037600040435791,
+     2.602400064468384,
+     1.4148999452590942,
+     0.9932000041007996
+    ],
+    [
+     0.6452999711036682,
+     0.6011999845504761,
+     0.728600025177002,
+     0.926800012588501,
+     0.7060999870300293,
+     0.8844000101089478,
+     0.6881999969482422
+    ]
+   ],
+   "n_fit_crystals": 42185,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/cv5_seed2026.json fold 2; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.26697595090942783,
+    "all_data_first_submission": 0.6115847554988592
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.29966210780370073,
+      0.21343523732904263,
+      0.48690265486725665
+     ],
+     "changed_against_all_data_new_masks": 0.05419147224456959,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.08172164119066774,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 42185,
+     "share_fold_fit": [
+      0.30681521867962547,
+      0.20900794121133104,
+      0.4841768401090435
+     ],
+     "changed_against_all_data_new_masks": 0.05492473628066848,
+     "share_all_data_new_masks": [
+      0.2943463316344672,
+      0.25907313025957096,
+      0.4465805381059618
+     ],
+     "changed_against_all_data_first_submission": 0.08491169847102051,
+     "share_all_data_first_submission": [
+      0.38819485599146614,
+      0.18407016712101457,
+      0.42773497688751927
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 10172,
+     "share_fold_fit": [
+      0.34880062917813603,
+      0.23771136453008257,
+      0.41348800629178134
+     ],
+     "changed_against_all_data_new_masks": 0.04473063311049941,
+     "share_all_data_new_masks": [
+      0.34132913881242627,
+      0.27890287062524577,
+      0.37976799056232796
+     ],
+     "changed_against_all_data_first_submission": 0.06557215886747936,
+     "share_all_data_first_submission": [
+      0.4108336610302792,
+      0.21667322060558394,
+      0.37249311836413684
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.36430933116670616,
+      0.30832684473633726,
+      0.3273638240969566
+     ],
+     "changed_against_all_data_new_masks": 0.04300529243824548,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.08629269778936322,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 61595,
+     "share_fold_fit": [
+      0.3622696647455151,
+      0.30491111291500933,
+      0.3328192223394756
+     ],
+     "changed_against_all_data_new_masks": 0.04274697621560192,
+     "share_all_data_new_masks": [
+      0.3529182563519766,
+      0.3360012988067213,
+      0.31108044484130204
+     ],
+     "changed_against_all_data_first_submission": 0.0870849906648267,
+     "share_all_data_first_submission": [
+      0.4444354249533241,
+      0.2858673593635847,
+      0.2696972156830912
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 15316,
+     "share_fold_fit": [
+      0.37868895272917213,
+      0.33383389919038914,
+      0.2874771480804388
+     ],
+     "changed_against_all_data_new_masks": 0.044789762340036565,
+     "share_all_data_new_masks": [
+      0.367654740141029,
+      0.3684382345259859,
+      0.2639070253329851
+     ],
+     "changed_against_all_data_first_submission": 0.07750065291198746,
+     "share_all_data_first_submission": [
+      0.449399320971533,
+      0.31711935231130844,
+      0.23348132671715852
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.08172164119066774
+  },
+  "recipe_fold3": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/recipe_fold3.json",
+   "centroids": [
+    [
+     0.8549000024795532,
+     4.645999908447266,
+     1.554800033569336,
+     0.7247999906539917,
+     0.769599974155426,
+     2.444499969482422,
+     5.034800052642822
+    ],
+    [
+     1.3680000305175781,
+     1.1949000358581543,
+     3.561800003051758,
+     1.0710999965667725,
+     2.4235999584198,
+     1.4847999811172485,
+     1.1055999994277954
+    ],
+    [
+     0.6338000297546387,
+     0.5752999782562256,
+     0.7419999837875366,
+     0.9473000168800354,
+     0.7200999855995178,
+     0.9049999713897705,
+     0.6787999868392944
+    ]
+   ],
+   "n_fit_crystals": 41726,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/cv5_seed2026.json fold 3; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.17179896220928903,
+    "all_data_first_submission": 0.6015013742171367
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.296331456154465,
+      0.22712791633145615,
+      0.47654062751407883
+     ],
+     "changed_against_all_data_new_masks": 0.03802091713596138,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.08667739340305712,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 41726,
+     "share_fold_fit": [
+      0.29626611704932176,
+      0.25221684321526144,
+      0.4515170397354168
+     ],
+     "changed_against_all_data_new_masks": 0.038920577098212145,
+     "share_all_data_new_masks": [
+      0.28809375449360114,
+      0.2888366965441212,
+      0.4230695489622777
+     ],
+     "changed_against_all_data_first_submission": 0.08872166035565356,
+     "share_all_data_first_submission": [
+      0.3789723433830226,
+      0.2140631740401668,
+      0.4069644825768106
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 12354,
+     "share_fold_fit": [
+      0.2561113809292537,
+      0.20050186174518375,
+      0.5433867573255625
+     ],
+     "changed_against_all_data_new_masks": 0.03302574065080136,
+     "share_all_data_new_masks": [
+      0.24979763639307107,
+      0.23174680265501052,
+      0.5184555609519184
+     ],
+     "changed_against_all_data_first_submission": 0.07738384328962279,
+     "share_all_data_first_submission": [
+      0.32928606119475473,
+      0.1700663752630727,
+      0.5006475635421725
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3630228962840087,
+      0.3126375300450252,
+      0.32433957367096605
+     ],
+     "changed_against_all_data_new_masks": 0.030524617172777234,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.0914610063531828,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 63203,
+     "share_fold_fit": [
+      0.3389870733984146,
+      0.3501416072021898,
+      0.3108713193993956
+     ],
+     "changed_against_all_data_new_masks": 0.030394126861066722,
+     "share_all_data_new_masks": [
+      0.3306646836384349,
+      0.37710235273642073,
+      0.2922329636251444
+     ],
+     "changed_against_all_data_first_submission": 0.09078682973909466,
+     "share_all_data_first_submission": [
+      0.4196794455959369,
+      0.32778507349334685,
+      0.25253548091071626
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 16648,
+     "share_fold_fit": [
+      0.40797693416626624,
+      0.2396083613647285,
+      0.3524147044690053
+     ],
+     "changed_against_all_data_new_masks": 0.029372897645362807,
+     "share_all_data_new_masks": [
+      0.3998678519942335,
+      0.2662782316194137,
+      0.3338539163863527
+     ],
+     "changed_against_all_data_first_submission": 0.08901970206631427,
+     "share_all_data_first_submission": [
+      0.4900888995675156,
+      0.2175636713118693,
+      0.29234742912061507
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.08666130329847144
+  },
+  "recipe_fold4": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/recipe_fold4.json",
+   "centroids": [
+    [
+     0.8608999848365784,
+     4.519700050354004,
+     1.5712000131607056,
+     0.7253999710083008,
+     0.8149999976158142,
+     2.3620998859405518,
+     4.945099830627441
+    ],
+    [
+     1.3135000467300415,
+     1.2522000074386597,
+     3.488600015640259,
+     1.0389000177383423,
+     2.356800079345703,
+     1.4355000257492065,
+     1.0848000049591064
+    ],
+    [
+     0.6538000106811523,
+     0.5393000245094299,
+     0.6816999912261963,
+     0.9150000214576721,
+     0.7439000010490417,
+     0.8378000259399414,
+     0.6338000297546387
+    ]
+   ],
+   "n_fit_crystals": 41820,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/cv5_seed2026.json fold 4; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.14771684945477315,
+    "all_data_first_submission": 0.5729689543944649
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.3034432823813355,
+      0.2370555108608206,
+      0.45950120675784395
+     ],
+     "changed_against_all_data_new_masks": 0.029525341914722447,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.08489139179404666,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 41820,
+     "share_fold_fit": [
+      0.28811573409851743,
+      0.24010043041606888,
+      0.4717838354854137
+     ],
+     "changed_against_all_data_new_masks": 0.026829268292682926,
+     "share_all_data_new_masks": [
+      0.2749641319942611,
+      0.26422764227642276,
+      0.4608082257293161
+     ],
+     "changed_against_all_data_first_submission": 0.07376853180296508,
+     "share_all_data_first_submission": [
+      0.35121951219512193,
+      0.1979196556671449,
+      0.45086083213773315
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 14778,
+     "share_fold_fit": [
+      0.3158072810935174,
+      0.2546352686425768,
+      0.4295574502639058
+     ],
+     "changed_against_all_data_new_masks": 0.03870618486940046,
+     "share_all_data_new_masks": [
+      0.29293544457978077,
+      0.28806333739342266,
+      0.4190012180267966
+     ],
+     "changed_against_all_data_first_submission": 0.12159967519285424,
+     "share_all_data_first_submission": [
+      0.4252266883204764,
+      0.18717011774259035,
+      0.38760319393693327
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3711816017242741,
+      0.31944209350350383,
+      0.30937630477222205
+     ],
+     "changed_against_all_data_new_masks": 0.025683559587889458,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.08446460611395105,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 61704,
+     "share_fold_fit": [
+      0.3661999222092571,
+      0.3192337611824193,
+      0.3145663166083236
+     ],
+     "changed_against_all_data_new_masks": 0.02591404122909374,
+     "share_all_data_new_masks": [
+      0.3491669907947621,
+      0.3397996888370284,
+      0.3110333203682095
+     ],
+     "changed_against_all_data_first_submission": 0.08474329054842474,
+     "share_all_data_first_submission": [
+      0.4410897186568132,
+      0.28894399066511084,
+      0.269966290678076
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 17432,
+     "share_fold_fit": [
+      0.3701239100504819,
+      0.35555300596603945,
+      0.27432308398347865
+     ],
+     "changed_against_all_data_new_masks": 0.024782010096374485,
+     "share_all_data_new_masks": [
+      0.35400413033501604,
+      0.37563102340523175,
+      0.27036484625975216
+     ],
+     "changed_against_all_data_first_submission": 0.08507342817806333,
+     "share_all_data_first_submission": [
+      0.4447567691601652,
+      0.3211909132629647,
+      0.23405231757687012
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.08489139179404666
+  },
+  "session_fold0": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/session_fold0.json",
+   "centroids": [
+    [
+     0.8751000165939331,
+     4.933599948883057,
+     1.5793999433517456,
+     0.6845999956130981,
+     0.8418999910354614,
+     2.509399890899658,
+     5.5543999671936035
+    ],
+    [
+     1.2999999523162842,
+     1.2750999927520752,
+     3.18969988822937,
+     1.0621999502182007,
+     2.2170000076293945,
+     1.4503999948501587,
+     1.1023999452590942
+    ],
+    [
+     0.6434999704360962,
+     0.5425999760627747,
+     0.6966999769210815,
+     0.9222000241279602,
+     0.7591999769210815,
+     0.8562999963760376,
+     0.6575999855995178
+    ]
+   ],
+   "n_fit_crystals": 47276,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/session5.json fold 0; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.1039863439241131,
+    "all_data_first_submission": 0.7667790353944426
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.28432823813354785,
+      0.2540949316170555,
+      0.4615768302493966
+     ],
+     "changed_against_all_data_new_masks": 0.014545454545454545,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.10743362831858407,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 47276,
+     "share_fold_fit": [
+      0.28733395380319826,
+      0.26533547677468483,
+      0.4473305694221169
+     ],
+     "changed_against_all_data_new_masks": 0.013199086217108046,
+     "share_all_data_new_masks": [
+      0.2896607157965987,
+      0.27474828665707757,
+      0.43559099754632374
+     ],
+     "changed_against_all_data_first_submission": 0.09632794652677891,
+     "share_all_data_first_submission": [
+      0.3692782807344107,
+      0.20532616972671122,
+      0.4253955495388781
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 10608,
+     "share_fold_fit": [
+      0.298736802413273,
+      0.1795814479638009,
+      0.5216817496229261
+     ],
+     "changed_against_all_data_new_masks": 0.021587481146304675,
+     "share_all_data_new_masks": [
+      0.30948340874811464,
+      0.1870286576168929,
+      0.5034879336349924
+     ],
+     "changed_against_all_data_first_submission": 0.16864630467571645,
+     "share_all_data_first_submission": [
+      0.45484539969834087,
+      0.09030920060331825,
+      0.45484539969834087
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3498200119615875,
+      0.33322048816818445,
+      0.31695949987022803
+     ],
+     "changed_against_all_data_new_masks": 0.013834817247255042,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.10922283534761953,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 68157,
+     "share_fold_fit": [
+      0.3099754977478469,
+      0.3578209134791731,
+      0.33220358877298
+     ],
+     "changed_against_all_data_new_masks": 0.013821030855231304,
+     "share_all_data_new_masks": [
+      0.31424505186554574,
+      0.3652742931760494,
+      0.3204806549584049
+     ],
+     "changed_against_all_data_first_submission": 0.1105389028272958,
+     "share_all_data_first_submission": [
+      0.405886409319659,
+      0.31387825168361283,
+      0.28023533899672814
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 10542,
+     "share_fold_fit": [
+      0.5340542591538607,
+      0.1768165433504079,
+      0.28912919749573135
+     ],
+     "changed_against_all_data_new_masks": 0.014608233731739707,
+     "share_all_data_new_masks": [
+      0.542212103965092,
+      0.17975716182887497,
+      0.278030734206033
+     ],
+     "changed_against_all_data_first_submission": 0.1103206222728135,
+     "share_all_data_first_submission": [
+      0.6332764181369759,
+      0.1317586795674445,
+      0.2349649022955796
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.10743362831858407
+  },
+  "session_fold1": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/session_fold1.json",
+   "centroids": [
+    [
+     0.8694999814033508,
+     4.579100131988525,
+     1.5205999612808228,
+     0.7160999774932861,
+     0.7552000284194946,
+     2.401400089263916,
+     4.982600212097168
+    ],
+    [
+     1.333799958229065,
+     1.2674000263214111,
+     3.876499891281128,
+     1.0041999816894531,
+     2.540600061416626,
+     1.4168000221252441,
+     1.0053999423980713
+    ],
+    [
+     0.6535000205039978,
+     0.5975000262260437,
+     0.7206000089645386,
+     0.9276000261306763,
+     0.7172999978065491,
+     0.8795999884605408,
+     0.6934999823570251
+    ]
+   ],
+   "n_fit_crystals": 48171,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/session5.json fold 1; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.275332288650582,
+    "all_data_first_submission": 0.5848973153679877
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.30019308125502814,
+      0.2152373290426388,
+      0.48456958970233305
+     ],
+     "changed_against_all_data_new_masks": 0.05045856798069188,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.08120675784392599,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 48171,
+     "share_fold_fit": [
+      0.309667642357435,
+      0.2049365801000602,
+      0.48539577754250485
+     ],
+     "changed_against_all_data_new_masks": 0.04884681654937618,
+     "share_all_data_new_masks": [
+      0.29829150318656455,
+      0.2510223993689149,
+      0.45068609744452054
+     ],
+     "changed_against_all_data_first_submission": 0.08033879304976023,
+     "share_all_data_first_submission": [
+      0.3866226567852027,
+      0.18197670797782897,
+      0.4314006352369683
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 7610,
+     "share_fold_fit": [
+      0.30420499342969776,
+      0.24862023653088042,
+      0.4471747700394218
+     ],
+     "changed_against_all_data_new_masks": 0.07253613666228646,
+     "share_all_data_new_masks": [
+      0.28081471747700393,
+      0.31984231274638636,
+      0.3993429697766097
+     ],
+     "changed_against_all_data_first_submission": 0.10223390275952694,
+     "share_all_data_first_submission": [
+      0.40105124835742445,
+      0.20157687253613665,
+      0.3973718791064389
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3651331008722931,
+      0.30995181511448144,
+      0.32491508401322544
+     ],
+     "changed_against_all_data_new_masks": 0.03748716386246431,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.0864281119875419,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 65935,
+     "share_fold_fit": [
+      0.3982710244938197,
+      0.31286873435959656,
+      0.28886024114658376
+     ],
+     "changed_against_all_data_new_masks": 0.03342685978615303,
+     "share_all_data_new_masks": [
+      0.38871615985440205,
+      0.3387882005004929,
+      0.27249563964510504
+     ],
+     "changed_against_all_data_first_submission": 0.0805490255554713,
+     "share_all_data_first_submission": [
+      0.4730112990065974,
+      0.2951391521953439,
+      0.2318495487980587
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 13211,
+     "share_fold_fit": [
+      0.29846340171069563,
+      0.2594050412535009,
+      0.4421315570358035
+     ],
+     "changed_against_all_data_new_masks": 0.05200211944591628,
+     "share_all_data_new_masks": [
+      0.28468700325486335,
+      0.30398909999243057,
+      0.4113238967527061
+     ],
+     "changed_against_all_data_first_submission": 0.107864658239346,
+     "share_all_data_first_submission": [
+      0.3992884717281054,
+      0.2317008553478162,
+      0.3690106729240784
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.08120675784392599
+  },
+  "session_fold2": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/session_fold2.json",
+   "centroids": [
+    [
+     0.8335999846458435,
+     5.1722002029418945,
+     1.5786999464035034,
+     0.6920999884605408,
+     0.7444999814033508,
+     2.621500015258789,
+     5.736000061035156
+    ],
+    [
+     1.1921000480651855,
+     1.344499945640564,
+     2.1858999729156494,
+     1.0583000183105469,
+     1.5996999740600586,
+     1.3859000205993652,
+     1.1713999509811401
+    ],
+    [
+     0.5641000270843506,
+     0.46239998936653137,
+     0.6618000268936157,
+     0.9122999906539917,
+     0.6823999881744385,
+     0.8388000130653381,
+     0.6062999963760376
+    ]
+   ],
+   "n_fit_crystals": 52244,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/session5.json fold 2; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.28085930777662205,
+    "all_data_first_submission": 0.8245435537078454
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2627031375703942,
+      0.3536765888978278,
+      0.38362027353177797
+     ],
+     "changed_against_all_data_new_masks": 0.09572003218020918,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.1849396621078037,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 52244,
+     "share_fold_fit": [
+      0.2766442079473241,
+      0.3357323328994717,
+      0.3876234591532042
+     ],
+     "changed_against_all_data_new_masks": 0.09417349360692137,
+     "share_all_data_new_masks": [
+      0.30200597197764334,
+      0.24588469489319348,
+      0.4521093331291632
+     ],
+     "changed_against_all_data_first_submission": 0.18555240793201133,
+     "share_all_data_first_submission": [
+      0.39348059107265904,
+      0.1706798866855524,
+      0.4358395222417885
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 4937,
+     "share_fold_fit": [
+      0.11423941664978732,
+      0.5932752683816083,
+      0.2924853149686044
+     ],
+     "changed_against_all_data_new_masks": 0.09661737897508609,
+     "share_all_data_new_masks": [
+      0.13206400648166902,
+      0.5128620619809601,
+      0.3550739315373709
+     ],
+     "changed_against_all_data_first_submission": 0.18189183714806562,
+     "share_all_data_first_submission": [
+      0.2094389305246101,
+      0.43852542029572616,
+      0.3520356491796638
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.32157486712481803,
+      0.40543010934696505,
+      0.2729950235282169
+     ],
+     "changed_against_all_data_new_masks": 0.07895776205468477,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.16509247661283952,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 72115,
+     "share_fold_fit": [
+      0.3359911252860015,
+      0.3660264854745892,
+      0.2979823892394093
+     ],
+     "changed_against_all_data_new_masks": 0.08195243707966443,
+     "share_all_data_new_masks": [
+      0.3699230395895445,
+      0.29606877903348816,
+      0.33400818137696736
+     ],
+     "changed_against_all_data_first_submission": 0.170519309436317,
+     "share_all_data_first_submission": [
+      0.4651320807044304,
+      0.24502530680163628,
+      0.2898426124939333
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 12021,
+     "share_fold_fit": [
+      0.16645869727976043,
+      0.6625072789285417,
+      0.17103402379169785
+     ],
+     "changed_against_all_data_new_masks": 0.06846352216953665,
+     "share_all_data_new_masks": [
+      0.19623991348473505,
+      0.6167540138091673,
+      0.18700607270609768
+     ],
+     "changed_against_all_data_first_submission": 0.1438316279843607,
+     "share_all_data_first_submission": [
+      0.2624573662756842,
+      0.5714166874636054,
+      0.16612594626071042
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.18492357200321802
+  },
+  "session_fold3": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/session_fold3.json",
+   "centroids": [
+    [
+     0.8471999764442444,
+     4.605999946594238,
+     1.492300033569336,
+     0.7215999960899353,
+     0.7551000118255615,
+     2.4286999702453613,
+     5.011000156402588
+    ],
+    [
+     1.30649995803833,
+     1.2646000385284424,
+     3.2894999980926514,
+     1.0297000408172607,
+     2.2553000450134277,
+     1.4129999876022339,
+     1.0814000368118286
+    ],
+    [
+     0.6223000288009644,
+     0.5651999711990356,
+     0.6992999911308289,
+     0.91839998960495,
+     0.7046999931335449,
+     0.8693000078201294,
+     0.6729000210762024
+    ]
+   ],
+   "n_fit_crystals": 50360,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/session5.json fold 3; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.08221480168728434,
+    "all_data_first_submission": 0.5939309511345054
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2936444086886565,
+      0.24648431214802896,
+      0.45987127916331455
+     ],
+     "changed_against_all_data_new_masks": 0.01758648431214803,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.09623491552695093,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 50360,
+     "share_fold_fit": [
+      0.28339952343129465,
+      0.24513502779984114,
+      0.4714654487688642
+     ],
+     "changed_against_all_data_new_masks": 0.017573471008737095,
+     "share_all_data_new_masks": [
+      0.2777402700555997,
+      0.2615965051628276,
+      0.4606632247815727
+     ],
+     "changed_against_all_data_first_submission": 0.098868149324861,
+     "share_all_data_first_submission": [
+      0.37009531374106436,
+      0.18778792692613186,
+      0.4421167593328038
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 5546,
+     "share_fold_fit": [
+      0.3150018031013343,
+      0.2711864406779661,
+      0.4138117562206996
+     ],
+     "changed_against_all_data_new_masks": 0.013342949873782907,
+     "share_all_data_new_masks": [
+      0.3117562206996033,
+      0.2839884601514605,
+      0.40425531914893614
+     ],
+     "changed_against_all_data_first_submission": 0.06364947710061306,
+     "share_all_data_first_submission": [
+      0.3696357735304724,
+      0.23061666065632888,
+      0.3997475658131987
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.361149666542537,
+      0.3285599828475349,
+      0.3102903506099281
+     ],
+     "changed_against_all_data_new_masks": 0.014218490808761298,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.09422571289933082,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 76039,
+     "share_fold_fit": [
+      0.34378411078525495,
+      0.328055340022883,
+      0.32816054919186205
+     ],
+     "changed_against_all_data_new_masks": 0.014584621049724484,
+     "share_all_data_new_masks": [
+      0.33703757282447167,
+      0.33969410434119335,
+      0.323268322834335
+     ],
+     "changed_against_all_data_first_submission": 0.09776562027380686,
+     "share_all_data_first_submission": [
+      0.43106826759952127,
+      0.2883651810255264,
+      0.28056655137495234
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 4155,
+     "share_fold_fit": [
+      0.41203369434416365,
+      0.490734055354994,
+      0.09723225030084236
+     ],
+     "changed_against_all_data_new_masks": 0.008664259927797834,
+     "share_all_data_new_masks": [
+      0.40673886883273164,
+      0.4977135980746089,
+      0.09554753309265944
+     ],
+     "changed_against_all_data_first_submission": 0.061371841155234655,
+     "share_all_data_first_submission": [
+      0.4709987966305656,
+      0.45800240673886883,
+      0.07099879663056559
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.09623491552695093
+  },
+  "session_fold4": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/session_fold4.json",
+   "centroids": [
+    [
+     0.8543999791145325,
+     4.638899803161621,
+     1.6018999814987183,
+     0.7315999865531921,
+     0.7829999923706055,
+     2.428299903869629,
+     5.040299892425537
+    ],
+    [
+     1.3330999612808228,
+     1.2719000577926636,
+     3.2272000312805176,
+     1.0390000343322754,
+     2.2546000480651855,
+     1.4294999837875366,
+     1.0902999639511108
+    ],
+    [
+     0.6133999824523926,
+     0.551800012588501,
+     0.7052000164985657,
+     0.9333000183105469,
+     0.6947000026702881,
+     0.8774999976158142,
+     0.6657000184059143
+    ]
+   ],
+   "n_fit_crystals": 50823,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of data/splits/session5.json fold 4; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.06171869399073149,
+    "all_data_first_submission": 0.6032507984004005
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2930812550281577,
+      0.2481255028157683,
+      0.45879324215607403
+     ],
+     "changed_against_all_data_new_masks": 0.01576830249396621,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.09869670152855993,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 50823,
+     "share_fold_fit": [
+      0.3143261908978219,
+      0.2584066269208823,
+      0.4272671821812959
+     ],
+     "changed_against_all_data_new_masks": 0.015937666017354347,
+     "share_all_data_new_masks": [
+      0.30893493103516123,
+      0.27347854317926923,
+      0.41758652578556954
+     ],
+     "changed_against_all_data_first_submission": 0.10034826751667553,
+     "share_all_data_first_submission": [
+      0.4014324223284733,
+      0.19865021742124628,
+      0.3999173602502804
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 6926,
+     "share_fold_fit": [
+      0.11218596592549812,
+      0.15131388969101936,
+      0.7365001443834825
+     ],
+     "changed_against_all_data_new_masks": 0.013860814322841466,
+     "share_all_data_new_masks": [
+      0.10900952930984695,
+      0.1648859370488016,
+      0.7261045336413514
+     ],
+     "changed_against_all_data_first_submission": 0.08778515737799596,
+     "share_all_data_first_submission": [
+      0.18293387236500144,
+      0.1035229569737222,
+      0.7135431706612764
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3595924032634822,
+      0.32773621314194795,
+      0.3126713835945699
+     ],
+     "changed_against_all_data_new_masks": 0.014083076610582619,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.09774648205197649,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 71499,
+     "share_fold_fit": [
+      0.3440887285136855,
+      0.33446621631071766,
+      0.32144505517559685
+     ],
+     "changed_against_all_data_new_masks": 0.014727478705995887,
+     "share_all_data_new_masks": [
+      0.33889984475307344,
+      0.347137722205905,
+      0.31396243304102156
+     ],
+     "changed_against_all_data_first_submission": 0.10197345417418426,
+     "share_all_data_first_submission": [
+      0.4342158631589253,
+      0.29337473251374147,
+      0.27240940432733324
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 8322,
+     "share_fold_fit": [
+      0.6093487142513819,
+      0.2993270848353761,
+      0.091324200913242
+     ],
+     "changed_against_all_data_new_masks": 0.008771929824561403,
+     "share_all_data_new_masks": [
+      0.6049026676279741,
+      0.30773852439317473,
+      0.08735880797885123
+     ],
+     "changed_against_all_data_first_submission": 0.03857245854361932,
+     "share_all_data_first_submission": [
+      0.6414323479932709,
+      0.28094208123047343,
+      0.0776255707762557
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.09869670152855993
+  },
+  "sessiondev_fold0": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/sessiondev_fold0.json",
+   "centroids": [
+    [
+     0.8289999961853027,
+     4.849599838256836,
+     1.5210000276565552,
+     0.7070000171661377,
+     0.767300009727478,
+     2.479599952697754,
+     5.27269983291626
+    ],
+    [
+     1.2630000114440918,
+     1.2512999773025513,
+     2.9370999336242676,
+     1.0607999563217163,
+     2.0769999027252197,
+     1.4016000032424927,
+     1.1303000450134277
+    ],
+    [
+     0.6086000204086304,
+     0.5371999740600586,
+     0.6890000104904175,
+     0.9218000173568726,
+     0.7113999724388123,
+     0.8586999773979187,
+     0.6628999710083008
+    ]
+   ],
+   "n_fit_crystals": 54480,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of cache/splits/session_dev5.json fold 0; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.03372153091778296,
+    "all_data_first_submission": 0.6771740565580919
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2842799678197908,
+      0.2725181013676589,
+      0.44320193081255027
+     ],
+     "changed_against_all_data_new_masks": 0.009782783588093322,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.11697506033789219,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 54480,
+     "share_fold_fit": [
+      0.28223201174743023,
+      0.26984214390602057,
+      0.4479258443465492
+     ],
+     "changed_against_all_data_new_masks": 0.009709985315712188,
+     "share_all_data_new_masks": [
+      0.28582966226138035,
+      0.26055433186490456,
+      0.45361600587371514
+     ],
+     "changed_against_all_data_first_submission": 0.11712555066079296,
+     "share_all_data_first_submission": [
+      0.3761380323054332,
+      0.18634361233480176,
+      0.4375183553597651
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 2626,
+     "share_fold_fit": [
+      0.30654988575780656,
+      0.20525514089870525,
+      0.4881949733434882
+     ],
+     "changed_against_all_data_new_masks": 0.012947448591012947,
+     "share_all_data_new_masks": [
+      0.3137852246763138,
+      0.19230769230769232,
+      0.4939070830159939
+     ],
+     "changed_against_all_data_first_submission": 0.13670982482863672,
+     "share_all_data_first_submission": [
+      0.41546077684691546,
+      0.10814927646610815,
+      0.4763899466869764
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3506212126341447,
+      0.34652493313923965,
+      0.30285385422661565
+     ],
+     "changed_against_all_data_new_masks": 0.007955584142997393,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.11084780572576368,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 75695,
+     "share_fold_fit": [
+      0.3490190897681485,
+      0.35528106215734195,
+      0.29569984807450955
+     ],
+     "changed_against_all_data_new_masks": 0.007952969152519982,
+     "share_all_data_new_masks": [
+      0.3530748398176894,
+      0.3487416606116652,
+      0.2981834995706453
+     ],
+     "changed_against_all_data_first_submission": 0.10860690930708765,
+     "share_all_data_first_submission": [
+      0.4412444679305106,
+      0.29897615430345464,
+      0.25977937776603477
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 2972,
+     "share_fold_fit": [
+      0.5003364737550471,
+      0.25942126514131897,
+      0.24024226110363392
+     ],
+     "changed_against_all_data_new_masks": 0.008748317631224764,
+     "share_all_data_new_masks": [
+      0.506056527590848,
+      0.25168236877523553,
+      0.24226110363391656
+     ],
+     "changed_against_all_data_first_submission": 0.12685060565275907,
+     "share_all_data_first_submission": [
+      0.6090174966352625,
+      0.18337819650067294,
+      0.2076043068640646
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.11697506033789219
+  },
+  "sessiondev_fold1": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/sessiondev_fold1.json",
+   "centroids": [
+    [
+     0.8549000024795532,
+     4.797699928283691,
+     1.5743999481201172,
+     0.6984000205993652,
+     0.7860999703407288,
+     2.5125999450683594,
+     5.369699954986572
+    ],
+    [
+     1.3005000352859497,
+     1.271299958229065,
+     3.2035999298095703,
+     1.055400013923645,
+     2.2363998889923096,
+     1.4355000257492065,
+     1.1155999898910522
+    ],
+    [
+     0.6261000037193298,
+     0.5559999942779541,
+     0.7026000022888184,
+     0.9223999977111816,
+     0.7182000279426575,
+     0.8655999898910522,
+     0.6647999882698059
+    ]
+   ],
+   "n_fit_crystals": 49623,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of cache/splits/session_dev5.json fold 1; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.05395448084344778,
+    "all_data_first_submission": 0.7080284752381927
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.28598551890587287,
+      0.25311343523732904,
+      0.4609010458567981
+     ],
+     "changed_against_all_data_new_masks": 0.012662912308930008,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.10539018503620273,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 49623,
+     "share_fold_fit": [
+      0.25736049815609696,
+      0.2572597384277452,
+      0.48537976341615785
+     ],
+     "changed_against_all_data_new_masks": 0.01301815690304899,
+     "share_all_data_new_masks": [
+      0.2593958446688028,
+      0.2676581423936481,
+      0.4729460129375491
+     ],
+     "changed_against_all_data_first_submission": 0.10364145658263306,
+     "share_all_data_first_submission": [
+      0.3472381758458779,
+      0.19450657961026138,
+      0.4582552445438607
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 7500,
+     "share_fold_fit": [
+      0.41573333333333334,
+      0.1948,
+      0.3894666666666667
+     ],
+     "changed_against_all_data_new_masks": 0.011333333333333334,
+     "share_all_data_new_masks": [
+      0.41813333333333336,
+      0.2032,
+      0.37866666666666665
+     ],
+     "changed_against_all_data_first_submission": 0.11586666666666667,
+     "share_all_data_first_submission": [
+      0.5182666666666667,
+      0.1324,
+      0.34933333333333333
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3509146100635318,
+      0.33285938363970796,
+      0.31622600629676023
+     ],
+     "changed_against_all_data_new_masks": 0.011386077163523928,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.10659354299965018,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 71829,
+     "share_fold_fit": [
+      0.3453897450890309,
+      0.3465313452783695,
+      0.30807890963259965
+     ],
+     "changed_against_all_data_new_masks": 0.011054031101644183,
+     "share_all_data_new_masks": [
+      0.3490372969135029,
+      0.3533809464144009,
+      0.29758175667209624
+     ],
+     "changed_against_all_data_first_submission": 0.10362110011276783,
+     "share_all_data_first_submission": [
+      0.4367038382825878,
+      0.30468195297164097,
+      0.2586142087457712
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 8951,
+     "share_fold_fit": [
+      0.4076639481622165,
+      0.21617696346776896,
+      0.37615908837001455
+     ],
+     "changed_against_all_data_new_masks": 0.01564071053513574,
+     "share_all_data_new_masks": [
+      0.41213272260082673,
+      0.22645514467657246,
+      0.3614121327226008
+     ],
+     "changed_against_all_data_first_submission": 0.13573902357278517,
+     "share_all_data_first_submission": [
+      0.5298849290582058,
+      0.15998212490224556,
+      0.31013294603954866
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.10539018503620273
+  },
+  "sessiondev_fold2": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/sessiondev_fold2.json",
+   "centroids": [
+    [
+     0.8571000099182129,
+     5.069499969482422,
+     1.5887999534606934,
+     0.7073000073432922,
+     0.753600001335144,
+     2.5327000617980957,
+     5.51800012588501
+    ],
+    [
+     1.1145999431610107,
+     1.2753000259399414,
+     2.1791000366210938,
+     1.031499981880188,
+     1.610700011253357,
+     1.292099952697754,
+     1.1848000288009644
+    ],
+    [
+     0.5824000239372253,
+     0.48429998755455017,
+     0.6593000292778015,
+     0.9103000164031982,
+     0.6829000115394592,
+     0.8400999903678894,
+     0.6269000172615051
+    ]
+   ],
+   "n_fit_crystals": 51951,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of cache/splits/session_dev5.json fold 2; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.2830964233603781,
+    "all_data_first_submission": 0.7552007412680657
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2665164923572003,
+      0.3500402252614642,
+      0.38344328238133546
+     ],
+     "changed_against_all_data_new_masks": 0.09089300080450523,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.18028962188254224,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 51951,
+     "share_fold_fit": [
+      0.2800716059363631,
+      0.33104271332601876,
+      0.38888568073761814
+     ],
+     "changed_against_all_data_new_masks": 0.0938576735770245,
+     "share_all_data_new_masks": [
+      0.3030932994552559,
+      0.24049585186040692,
+      0.4564108486843372
+     ],
+     "changed_against_all_data_first_submission": 0.18571346076110182,
+     "share_all_data_first_submission": [
+      0.39535331369944754,
+      0.1646936536351562,
+      0.43995303266539626
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 6174,
+     "share_fold_fit": [
+      0.23663751214771622,
+      0.4760285066407515,
+      0.28733398121153225
+     ],
+     "changed_against_all_data_new_masks": 0.04405571752510528,
+     "share_all_data_new_masks": [
+      0.24198250728862974,
+      0.44250080984774864,
+      0.3155166828636216
+     ],
+     "changed_against_all_data_first_submission": 0.09734369938451572,
+     "share_all_data_first_submission": [
+      0.28798185941043086,
+      0.3992549400712666,
+      0.3127632005183026
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3270027195684801,
+      0.40172878793008115,
+      0.27126849250143875
+     ],
+     "changed_against_all_data_new_masks": 0.06971574302898992,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.15658395116061252,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 61808,
+     "share_fold_fit": [
+      0.3854840797307792,
+      0.4032487703857106,
+      0.21126714988351022
+     ],
+     "changed_against_all_data_new_masks": 0.0674508154284235,
+     "share_all_data_new_masks": [
+      0.41234144447320736,
+      0.3429976702045043,
+      0.24466088532228839
+     ],
+     "changed_against_all_data_first_submission": 0.14535335231685217,
+     "share_all_data_first_submission": [
+      0.49323712140823195,
+      0.2930688584002071,
+      0.21369402019156097
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 21735,
+     "share_fold_fit": [
+      0.1592822636300897,
+      0.38044628479411086,
+      0.4602714515757994
+     ],
+     "changed_against_all_data_new_masks": 0.07338394294916034,
+     "share_all_data_new_masks": [
+      0.18569128134345525,
+      0.31626409017713364,
+      0.4980446284794111
+     ],
+     "changed_against_all_data_first_submission": 0.18210259949390384,
+     "share_all_data_first_submission": [
+      0.2995169082125604,
+      0.26919714745801704,
+      0.4312859443294226
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.18030571198712791
+  },
+  "sessiondev_fold3": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/sessiondev_fold3.json",
+   "centroids": [
+    [
+     0.83160001039505,
+     4.480400085449219,
+     1.5211999416351318,
+     0.7103000283241272,
+     0.7233999967575073,
+     2.4021999835968018,
+     4.950099945068359
+    ],
+    [
+     1.3466999530792236,
+     1.282099962234497,
+     3.2581000328063965,
+     1.0425000190734863,
+     2.265500068664551,
+     1.4608999490737915,
+     1.1028000116348267
+    ],
+    [
+     0.6169999837875366,
+     0.5561000108718872,
+     0.7124000191688538,
+     0.9269999861717224,
+     0.7149999737739563,
+     0.880299985408783,
+     0.6705999970436096
+    ]
+   ],
+   "n_fit_crystals": 48231,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of cache/splits/session_dev5.json fold 3; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.07188450613326247,
+    "all_data_first_submission": 0.574559422747656
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.2943362831858407,
+      0.24563153660498793,
+      0.46003218020917136
+     ],
+     "changed_against_all_data_new_masks": 0.020321802091713595,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.09510860820595333,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 48231,
+     "share_fold_fit": [
+      0.27463664448176484,
+      0.2614501047044432,
+      0.463913250813792
+     ],
+     "changed_against_all_data_new_masks": 0.020857954427650267,
+     "share_all_data_new_masks": [
+      0.2677531048495781,
+      0.2796126972279239,
+      0.452634197922498
+     ],
+     "changed_against_all_data_first_submission": 0.09786237067446248,
+     "share_all_data_first_submission": [
+      0.3608882254151894,
+      0.20401816259252348,
+      0.43509361199228713
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 8124,
+     "share_fold_fit": [
+      0.37715411127523385,
+      0.16334318069916298,
+      0.45950270802560317
+     ],
+     "changed_against_all_data_new_masks": 0.017971442639094042,
+     "share_all_data_new_masks": [
+      0.37456917774495324,
+      0.17676021664204825,
+      0.44867060561299854
+     ],
+     "changed_against_all_data_first_submission": 0.06967011324470704,
+     "share_all_data_first_submission": [
+      0.4362383062530773,
+      0.12099950763170851,
+      0.4427621861152142
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.36246995497477913,
+      0.32547930983896994,
+      0.3120507351862509
+     ],
+     "changed_against_all_data_new_masks": 0.018055226423823872,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.09534288003430492,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 76870,
+     "share_fold_fit": [
+      0.34968128008325744,
+      0.3237153636008846,
+      0.32660335631585796
+     ],
+     "changed_against_all_data_new_masks": 0.01823858462339014,
+     "share_all_data_new_masks": [
+      0.341732795628984,
+      0.3380902822947834,
+      0.3201769220762326
+     ],
+     "changed_against_all_data_first_submission": 0.09651359438012229,
+     "share_all_data_first_submission": [
+      0.4336412124365812,
+      0.287979705997138,
+      0.2783790815662807
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 4435,
+     "share_fold_fit": [
+      0.5165727170236754,
+      0.3862457722660654,
+      0.0971815107102593
+     ],
+     "changed_against_all_data_new_masks": 0.013979706877113867,
+     "share_all_data_new_masks": [
+      0.5100338218714768,
+      0.3984216459977452,
+      0.0915445321307779
+     ],
+     "changed_against_all_data_first_submission": 0.05997745208568207,
+     "share_all_data_first_submission": [
+      0.5677564825253664,
+      0.36076662908680945,
+      0.07147688838782412
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.09512469831053902
+  },
+  "sessiondev_fold4": {
+   "file": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/cache/phases/sessiondev_fold4.json",
+   "centroids": [
+    [
+     0.8565000295639038,
+     4.690999984741211,
+     1.5657000541687012,
+     0.7260000109672546,
+     0.7638999819755554,
+     2.4191999435424805,
+     5.073400020599365
+    ],
+    [
+     1.2762000560760498,
+     1.2698999643325806,
+     3.2715001106262207,
+     1.0329999923706055,
+     2.2095000743865967,
+     1.3980000019073486,
+     1.069599986076355
+    ],
+    [
+     0.6279000043869019,
+     0.5587000250816345,
+     0.7081000208854675,
+     0.928600013256073,
+     0.7067000269889832,
+     0.8733000159263611,
+     0.6610999703407288
+    ]
+   ],
+   "n_fit_crystals": 53517,
+   "fit_on": "crystals >= 40 EDS px; training droplets only of cache/splits/session_dev5.json fold 4; droplet masks revision/droplet_mask/masks_v2",
+   "max_relative_difference": {
+    "all_data_new_masks": 0.07629300668616823,
+    "all_data_first_submission": 0.6137794986869838
+   },
+   "fitting_crystals": {
+    "all_droplets": {
+     "n_crystals": 62150,
+     "share_fold_fit": [
+      0.29248592115848754,
+      0.24905872888173772,
+      0.4584553499597747
+     ],
+     "changed_against_all_data_new_masks": 0.014561544650040226,
+     "share_all_data_new_masks": [
+      0.2880450522928399,
+      0.2631214802896219,
+      0.4488334674175382
+     ],
+     "changed_against_all_data_first_submission": 0.09880933226065969,
+     "share_all_data_first_submission": [
+      0.3776991150442478,
+      0.1896379726468222,
+      0.43266291230893
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 53517,
+     "share_fold_fit": [
+      0.3063138815703421,
+      0.23854102434740362,
+      0.45514509408225423
+     ],
+     "changed_against_all_data_new_masks": 0.01453743670235626,
+     "share_all_data_new_masks": [
+      0.30184801091242036,
+      0.2527047480239924,
+      0.4454472410635873
+     ],
+     "changed_against_all_data_first_submission": 0.09944503615673524,
+     "share_all_data_first_submission": [
+      0.39234262010202364,
+      0.17990545060448082,
+      0.42775192929349554
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 2099,
+     "share_fold_fit": [
+      0.40924249642686994,
+      0.22296331586469748,
+      0.3677941877084326
+     ],
+     "changed_against_all_data_new_masks": 0.010004764173415913,
+     "share_all_data_new_masks": [
+      0.4044783230109576,
+      0.2329680800381134,
+      0.36255359695092904
+     ],
+     "changed_against_all_data_first_submission": 0.04525964745116722,
+     "share_all_data_first_submission": [
+      0.4506908051453073,
+      0.19437827536922345,
+      0.3549309194854693
+     ]
+    }
+   },
+   "training_reference_crystals": {
+    "all_droplets": {
+     "n_crystals": 88617,
+     "share_fold_fit": [
+      0.3591184535698568,
+      0.3305686267871853,
+      0.3103129196429579
+     ],
+     "changed_against_all_data_new_masks": 0.011713328142455737,
+     "share_all_data_new_masks": [
+      0.3546159314804157,
+      0.33993477549454393,
+      0.30544929302504037
+     ],
+     "changed_against_all_data_first_submission": 0.09697913492896397,
+     "share_all_data_first_submission": [
+      0.4452418836114967,
+      0.289696107970254,
+      0.26506200841824934
+     ]
+    },
+    "train_droplets": {
+     "n_crystals": 76715,
+     "share_fold_fit": [
+      0.3756240630906602,
+      0.31448869191162093,
+      0.3098872449977188
+     ],
+     "changed_against_all_data_new_masks": 0.011549240696082904,
+     "share_all_data_new_masks": [
+      0.37113993352017205,
+      0.3237176562601838,
+      0.3051424102196441
+     ],
+     "changed_against_all_data_first_submission": 0.0970735840448413,
+     "share_all_data_first_submission": [
+      0.46234765039431663,
+      0.27336244541484717,
+      0.2642899041908362
+     ]
+    },
+    "test_droplets": {
+     "n_crystals": 2273,
+     "share_fold_fit": [
+      0.6088869335679719,
+      0.32468103827540695,
+      0.0664320281566212
+     ],
+     "changed_against_all_data_new_masks": 0.007039155301363837,
+     "share_all_data_new_masks": [
+      0.6044874615046194,
+      0.3317201935767708,
+      0.06379234491860977
+     ],
+     "changed_against_all_data_first_submission": 0.046194456665200175,
+     "share_all_data_first_submission": [
+      0.6484821821381435,
+      0.300923889133304,
+      0.050593928728552576
+     ]
+    }
+   },
+   "recorded_by_prep_phases_changed_against_first_submission": 0.09880933226065969
+  }
+ },
+ "first_submission_file_identical_to_original": true,
+ "reference_instances": {
+  "n_all": 136067,
+  "n_with_phase_label": 88617,
+  "definition": "components of salt > 0.5 inside drop_hull at 896 px; phase label only if area >= 5 px in 448 units; mean log-enrichment of the sigma-1 (448 units) smoothed registered EDS over the whole instance (training averages over the part of the instance inside the window of the matched seed)"
+ }
+}

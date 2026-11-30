@@ -1,0 +1,290 @@
+split,kind,key,label,n_seeds,metric,value,ci_low,ci_high
+recipe,row,baseline,最强单个基线：Swin-T,5,R2_mean3,0.7345106700939417,,
+recipe,row,baseline,最强单个基线：Swin-T,5,R2_NaHCO3,0.9095528589282535,,
+recipe,row,baseline,最强单个基线：Swin-T,5,R2_CaCl2,0.6955244050714267,,
+recipe,row,baseline,最强单个基线：Swin-T,5,R2_MgSO4,0.5984547462821446,,
+recipe,row,baseline,最强单个基线：Swin-T,5,R2_CaMg,0.6469895756767856,,
+recipe,row,baseline,最强单个基线：Swin-T,5,MAE_mean3,0.19247841174284616,,
+recipe,row,baseline,最强单个基线：Swin-T,5,MAE_NaHCO3,0.11193617140769958,,
+recipe,row,baseline,最强单个基线：Swin-T,5,MAE_CaCl2,0.2050452900505066,,
+recipe,row,baseline,最强单个基线：Swin-T,5,MAE_MgSO4,0.2604537737703323,,
+recipe,row,main,主模型（种子 0–2）,3,R2_mean3,0.7659190935302315,,
+recipe,row,main,主模型（种子 0–2）,3,R2_NaHCO3,0.9129982363414264,,
+recipe,row,main,主模型（种子 0–2）,3,R2_CaCl2,0.7274251075015368,,
+recipe,row,main,主模型（种子 0–2）,3,R2_MgSO4,0.6573339367477314,,
+recipe,row,main,主模型（种子 0–2）,3,R2_CaMg,0.692379522124634,,
+recipe,row,main,主模型（种子 0–2）,3,MAE_mean3,0.18927817157639396,,
+recipe,row,main,主模型（种子 0–2）,3,MAE_NaHCO3,0.11304211147626242,,
+recipe,row,main,主模型（种子 0–2）,3,MAE_CaCl2,0.19908652262687684,,
+recipe,row,main,主模型（种子 0–2）,3,MAE_MgSO4,0.2557058806260427,,
+recipe,row,main,主模型（种子 0–2）,3,drop_iou,0.9851488956451416,,
+recipe,row,main,主模型（种子 0–2）,3,map_r_in4,0.7572209477424621,,
+recipe,row,main,主模型（种子 0–2）,3,seed_recall,0.4119240128937373,,
+recipe,row,main,主模型（种子 0–2）,3,seed_precision,0.8667055710815488,,
+recipe,row,main,主模型（种子 0–2）,3,region_iou,0.25665333333333334,,
+recipe,row,main,主模型（种子 0–2）,3,region_comp_r,0.50708,,
+recipe,row,main,主模型（种子 0–2）,3,phase_bacc,0.7959934196835468,,
+recipe,row,main_all,主模型（全部种子，另列）,5,R2_mean3,0.7645805047178383,,
+recipe,row,main_all,主模型（全部种子，另列）,5,R2_NaHCO3,0.9137659593836979,,
+recipe,row,main_all,主模型（全部种子，另列）,5,R2_CaCl2,0.7345473242748523,,
+recipe,row,main_all,主模型（全部种子，另列）,5,R2_MgSO4,0.6454282304949649,,
+recipe,row,main_all,主模型（全部种子，另列）,5,R2_CaMg,0.6899877773849086,,
+recipe,row,main_all,主模型（全部种子，另列）,5,MAE_mean3,0.18980120292981464,,
+recipe,row,main_all,主模型（全部种子，另列）,5,MAE_NaHCO3,0.11360723627567293,,
+recipe,row,main_all,主模型（全部种子，另列）,5,MAE_CaCl2,0.19662354637145996,,
+recipe,row,main_all,主模型（全部种子，另列）,5,MAE_MgSO4,0.2591728261423111,,
+recipe,row,main_all,主模型（全部种子，另列）,5,drop_iou,0.9852920074653625,,
+recipe,row,main_all,主模型（全部种子，另列）,5,map_r_in4,0.7572287511825562,,
+recipe,row,main_all,主模型（全部种子，另列）,5,seed_recall,0.4121661730864254,,
+recipe,row,main_all,主模型（全部种子，另列）,5,seed_precision,0.8666509814362904,,
+recipe,row,main_all,主模型（全部种子，另列）,5,region_iou,0.256796,,
+recipe,row,main_all,主模型（全部种子，另列）,5,region_comp_r,0.506308,,
+recipe,row,main_all,主模型（全部种子，另列）,5,phase_bacc,0.7953219695404145,,
+recipe,row,main_all,主模型（全部种子，另列）,5,bypass_share_CaMg,0.3425415315225962,0.3052089438163228,0.38532406620247095
+recipe,row,main_all,主模型（全部种子，另列）,5,bypass_share_NaHCO3,0.631880081588388,0.5948449391775905,0.6672018474875188
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_R2_mean3,-0.0016197511448489132,-0.00441702574087495,0.003460820790424251
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_R2_NaHCO3,-0.00043942006618169493,-0.001728221036849023,0.0011337471062952296
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_R2_CaCl2,0.003037623268170475,-0.0015151394151944136,0.010224565896282883
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_R2_MgSO4,-0.007457456636536186,-0.014581080841154176,0.0073655526239266
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_R2_CaMg,-0.002209916684183022,-0.006333095038202794,0.005595361134070259
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_MAE_mean3,0.001720761738577492,0.000315880990992555,0.0030829237454497705
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_MAE_NaHCO3,0.0007332548592705462,-0.0004506851874262571,0.0019174079148803023
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_MAE_CaCl2,0.0012109911986726007,-0.0006871626088889353,0.0031250524253760917
+recipe,row,main_all,主模型（全部种子，另列）,5,H_cost_MAE_MgSO4,0.003218039157789232,-5.8658364906908455e-05,0.006496550508473406
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_R2_mean3,-0.20717139976629328,-0.30878626857432256,-0.1665542619945047
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_R2_NaHCO3,-0.07487021858688847,-0.1031038098424745,-0.048380147156430346
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_R2_CaCl2,-0.1362657681317253,-0.23219397724479604,-0.07195084759969389
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_R2_MgSO4,-0.41037821258026663,-0.6996819979929847,-0.282367610234214
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_R2_CaMg,-0.27332199035599597,-0.42937297600306323,-0.20951330685850922
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_MAE_mean3,0.07794717560889039,0.06060729052061648,0.0958888910996964
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_MAE_NaHCO3,0.05651785214478067,0.03832825529438243,0.07637811385396925
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_MAE_CaCl2,0.05218352401077819,0.03138194682631416,0.07357103634942384
+recipe,row,main_all,主模型（全部种子，另列）,5,ref_minus_ctl_MAE_MgSO4,0.12514015067111228,0.0801952731678196,0.17071929500101735
+recipe,row,noglobal,无全局旁路版,3,R2_mean3,0.7417157910385451,,
+recipe,row,noglobal,无全局旁路版,3,R2_NaHCO3,0.8982887541639334,,
+recipe,row,noglobal,无全局旁路版,3,R2_CaCl2,0.7094816895745902,,
+recipe,row,noglobal,无全局旁路版,3,R2_MgSO4,0.6173769293771117,,
+recipe,row,noglobal,无全局旁路版,3,R2_CaMg,0.663429309475851,,
+recipe,row,noglobal,无全局旁路版,3,MAE_mean3,0.20055393124951257,,
+recipe,row,noglobal,无全局旁路版,3,MAE_NaHCO3,0.13038754640420278,,
+recipe,row,noglobal,无全局旁路版,3,MAE_CaCl2,0.20238483940760296,,
+recipe,row,noglobal,无全局旁路版,3,MAE_MgSO4,0.26888940793673194,,
+recipe,row,noglobal,无全局旁路版,3,drop_iou,0.9854323479334512,,
+recipe,row,noglobal,无全局旁路版,3,map_r_in4,0.7532756129900614,,
+recipe,row,noglobal,无全局旁路版,3,seed_recall,0.4142886940803135,,
+recipe,row,noglobal,无全局旁路版,3,seed_precision,0.8631556763895132,,
+recipe,row,noglobal,无全局旁路版,3,region_iou,0.2588,,
+recipe,row,noglobal,无全局旁路版,3,region_comp_r,0.5036533333333334,,
+recipe,row,noglobal,无全局旁路版,3,phase_bacc,0.7923775093383986,,
+recipe,row,noglobal,无全局旁路版,3,bypass_share_CaMg,0.0,,
+recipe,row,noglobal,无全局旁路版,3,H_cost_R2_mean3,-0.0015007705876879385,-0.008205445273972354,0.010799396535875512
+recipe,row,noglobal,无全局旁路版,3,H_cost_R2_NaHCO3,-0.007182962618534239,-0.020751374715016705,0.0036803078732028254
+recipe,row,noglobal,无全局旁路版,3,H_cost_R2_CaCl2,0.0038158356940390936,-0.007191287342107505,0.021282489785350363
+recipe,row,noglobal,无全局旁路版,3,H_cost_R2_MgSO4,-0.0011351848385688923,-0.012222156609096271,0.028919072422878764
+recipe,row,noglobal,无全局旁路版,3,H_cost_R2_CaMg,0.0013403254277351007,-0.006283993450739059,0.01760655343112765
+recipe,row,noglobal,无全局旁路版,3,H_cost_MAE_mean3,0.002115905883998015,-0.0006995977857759426,0.005174887818415723
+recipe,row,noglobal,无全局旁路版,3,H_cost_MAE_NaHCO3,0.006005197583993371,0.001017730169084942,0.011310417618461062
+recipe,row,noglobal,无全局旁路版,3,H_cost_MAE_CaCl2,0.00038004021167437063,-0.0036214095963988586,0.00467248459996445
+recipe,row,noglobal,无全局旁路版,3,H_cost_MAE_MgSO4,-3.7520143673530626e-05,-0.005306972972213465,0.004869511371712519
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_R2_mean3,-0.6760318454577647,-0.9740844078554556,-0.598538994048238
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_R2_NaHCO3,-0.6196349772596724,-0.8954151846735665,-0.5027938719324117
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_R2_CaCl2,-0.5362911552506592,-0.8174541473202878,-0.38910817520724905
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_R2_MgSO4,-0.8721694038629628,-1.5662645949591312,-0.6647440424981681
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_R2_CaMg,-0.704230279556811,-1.0790220646506958,-0.5963261450467604
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_MAE_mean3,0.20816915571343325,0.18104931849644051,0.23408883780247794
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_MAE_NaHCO3,0.24127160425001154,0.19893635495209702,0.2858726700792113
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_MAE_CaCl2,0.15103006410183886,0.11504349270830966,0.18570649547717455
+recipe,row,noglobal,无全局旁路版,3,ref_minus_ctl_MAE_MgSO4,0.23220579878844932,0.1738880340541324,0.29250493691260127
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_mean3,0.6848846616501705,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_NaHCO3,0.8772939624480404,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_CaCl2,0.6993569775243654,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_MgSO4,0.4780030449781057,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_CaMg,0.5886800112512356,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_mean3,0.22625006081528135,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_NaHCO3,0.14189006253083547,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_CaCl2,0.20878193378448487,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_MgSO4,0.3280781861305237,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,drop_iou,0.9851824498494466,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,map_r_in4,0.7584382772445678,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,seed_recall,0.40442792036775943,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,seed_precision,0.8781010475787469,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,region_iou,0.25984,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,region_comp_r,0.5069066666666666,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,phase_bacc,0.7919518341405624,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,bypass_share_CaMg,0.0,,
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_R2_mean3,-0.013029259768754797,-0.033512117054473836,0.029735142271850097
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_R2_NaHCO3,-0.03878296320274155,-0.0751604378576008,-0.01980185820032643
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_R2_CaCl2,-0.01279260006457461,-0.04846645222339956,0.04575877077971982
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_R2_MgSO4,0.01248778396105149,-0.019387784123185103,0.11906768949731995
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_R2_CaMg,-0.0001524080517616433,-0.023132375528431604,0.06308170344014376
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_MAE_mean3,0.009495803105497136,0.0032701297037829534,0.015803848931938525
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_MAE_NaHCO3,0.027230673719360637,0.01793049065450947,0.03651137717296893
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_MAE_CaCl2,0.005591220286425003,-0.00588076834206923,0.017126885635933984
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,H_cost_MAE_MgSO4,-0.004334484689294094,-0.015127021812778243,0.006188218969615174
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_R2_mean3,-0.46020955761702154,-0.7001290783763802,-0.3789417189239632
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_R2_NaHCO3,-0.35603077671413647,-0.4956195470811293,-0.2802575681371118
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_R2_CaCl2,-0.24598932652260574,-0.4011086141669922,-0.1463125070010427
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_R2_MgSO4,-0.7786085696143223,-1.426791250683107,-0.5473989790178334
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_R2_CaMg,-0.5122989480684641,-0.8511502597169599,-0.39311546541199927
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_MAE_mean3,0.13950622921763675,0.11371225018999806,0.16541279324484498
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_MAE_NaHCO3,0.1514084804869821,0.11989711522454731,0.18310895937286867
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_MAE_CaCl2,0.09002281052340597,0.05984049680898326,0.12009078380220052
+recipe,row,noglobal_detach,无全局旁路且切断概念梯度版,3,ref_minus_ctl_MAE_MgSO4,0.17708739664252265,0.1146793842122202,0.2384010682839531
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_mean3,0.7455381652702774,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_NaHCO3,0.9233613181135244,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_CaCl2,0.7041119062533939,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_MgSO4,0.609141271443914,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_CaMg,0.6566265888486539,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_mean3,0.18822089692751567,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_NaHCO3,0.10991441150506338,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_CaCl2,0.1988602874279022,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_MgSO4,0.25588799184958144,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,drop_iou,0.33366082087432347,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,map_r_in4,0.6199076135953266,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,seed_recall,0.2520347847939172,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,seed_precision,0.5841470651429645,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,region_iou,0.15125999999999998,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,region_comp_r,0.27632,,
+recipe,row,conconly_init,分步损失关闭版（保留初始化）,3,phase_bacc,0.5119923943602861,,
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_mean3,0.02420330249168634,0.007281319524835889,0.05025757924104591
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_NaHCO3,0.014709482177493016,-0.0008082559411493382,0.034360852871458326
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_CaCl2,0.017943417926946537,-0.016670357424029586,0.052907395143945476
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_MgSO4,0.03995700737061969,0.011013473007890646,0.10003088177272518
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_CaMg,0.028950212648783058,0.0060150098305863375,0.06404315682054638
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_mean3,-0.011275759673118613,-0.017749298002918565,-0.004595107680890281
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_NaHCO3,-0.017345434927940356,-0.027281348400314657,-0.007060027999480568
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_CaCl2,-0.0032983167807261182,-0.013465940781434404,0.007688028915723161
+recipe,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_MgSO4,-0.013183527310689225,-0.023865126801331852,-0.001992544181148238
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_mean3,0.056831129388374646,0.026849130423706038,0.12339330355552802
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_NaHCO3,0.020994791715893024,-0.0008550935811311217,0.04307210125248419
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_CaCl2,0.010124712050224804,-0.04127027647214934,0.05918312817671723
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_MgSO4,0.13937388439900605,0.07505755502344959,0.32835078001198076
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_CaMg,0.0747492982246154,0.03215702200397691,0.17089385202885976
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_mean3,-0.025696129565768777,-0.0368804628664255,-0.0148645085284445
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_NaHCO3,-0.011502516126632695,-0.022395514100392668,-0.00013811820407707095
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_CaCl2,-0.006397094376881907,-0.021945621235370607,0.007617026265064874
+recipe,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_MgSO4,-0.05918877819379176,-0.0820042485630512,-0.03813173372050122
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_mean3,0.02038092825995408,-0.006177137474473379,0.04455880785205289
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_NaHCO3,-0.010363081772097993,-0.03707715960529275,0.007717095092134999
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_CaCl2,0.023313201248142845,-0.008410859849802055,0.06644375774215697
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_MgSO4,0.048192665303817495,-0.013960388575849296,0.10809611457868756
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_CaMg,0.03575293327598017,-0.0005877501483220241,0.06856152868136431
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_mean3,0.0010572746488782814,-0.006126780421468976,0.009340025900204977
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_NaHCO3,0.0031276999711990355,-0.0055094146623214145,0.010674330639640498
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_CaCl2,0.00022623519897463362,-0.010155384091933612,0.011607435104846972
+recipe,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_MgSO4,-0.00018211122353872788,-0.01663679770489533,0.016727516828974127
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,R2_mean3,0.5757744082016654,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,R2_NaHCO3,0.6741215527043585,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,R2_CaCl2,0.7067792730226419,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,R2_MgSO4,0.34642239887799564,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,R2_CaMg,0.5266008359503187,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,MAE_mean3,0.2746647993068267,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,MAE_NaHCO3,0.26855194304423474,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,MAE_CaCl2,0.21721250550098975,,
+session,row,baseline,最强单个基线：EfficientNetV2-S,5,MAE_MgSO4,0.33822994937525575,,
+session,row,main,主模型（种子 0–2）,3,R2_mean3,0.5990972223871776,,
+session,row,main,主模型（种子 0–2）,3,R2_NaHCO3,0.7228048063885657,,
+session,row,main,主模型（种子 0–2）,3,R2_CaCl2,0.6809555797009157,,
+session,row,main,主模型（种子 0–2）,3,R2_MgSO4,0.39353128107205143,,
+session,row,main,主模型（种子 0–2）,3,R2_CaMg,0.5372434303864835,,
+session,row,main,主模型（种子 0–2）,3,MAE_mean3,0.2679478295630145,,
+session,row,main,主模型（种子 0–2）,3,MAE_NaHCO3,0.24208196099903256,,
+session,row,main,主模型（种子 0–2）,3,MAE_CaCl2,0.22523839340570628,,
+session,row,main,主模型（种子 0–2）,3,MAE_MgSO4,0.33652313428430464,,
+session,row,main,主模型（种子 0–2）,3,drop_iou,0.9740293752549506,,
+session,row,main,主模型（种子 0–2）,3,map_r_in4,0.7388065844223807,,
+session,row,main,主模型（种子 0–2）,3,seed_recall,0.41097569393580696,,
+session,row,main,主模型（种子 0–2）,3,seed_precision,0.8693171016352234,,
+session,row,main,主模型（种子 0–2）,3,region_iou,0.2544424802110818,,
+session,row,main,主模型（种子 0–2）,3,region_comp_r,0.4811332453825858,,
+session,row,main,主模型（种子 0–2）,3,phase_bacc,0.7572576550659297,,
+session,row,main_all,主模型（全部种子，另列）,5,R2_mean3,0.6004614290909178,,
+session,row,main_all,主模型（全部种子，另列）,5,R2_NaHCO3,0.7266603582198331,,
+session,row,main_all,主模型（全部种子，另列）,5,R2_CaCl2,0.677448673461962,,
+session,row,main_all,主模型（全部种子，另列）,5,R2_MgSO4,0.39727525559095844,,
+session,row,main_all,主模型（全部种子，另列）,5,R2_CaMg,0.5373619645264601,,
+session,row,main_all,主模型（全部种子，另列）,5,MAE_mean3,0.26909984366979744,,
+session,row,main_all,主模型（全部种子，另列）,5,MAE_NaHCO3,0.2436007019633668,,
+session,row,main_all,主模型（全部种子，另列）,5,MAE_CaCl2,0.22679689152259624,,
+session,row,main_all,主模型（全部种子，另列）,5,MAE_MgSO4,0.3369019375234292,,
+session,row,main_all,主模型（全部种子，另列）,5,drop_iou,0.9714830515724373,,
+session,row,main_all,主模型（全部种子，另列）,5,map_r_in4,0.7376382079791267,,
+session,row,main_all,主模型（全部种子，另列）,5,seed_recall,0.40965999974751,,
+session,row,main_all,主模型（全部种子，另列）,5,seed_precision,0.8690666754810822,,
+session,row,main_all,主模型（全部种子，另列）,5,region_iou,0.2537007387862797,,
+session,row,main_all,主模型（全部种子，另列）,5,region_comp_r,0.481359419525066,,
+session,row,main_all,主模型（全部种子，另列）,5,phase_bacc,0.7563607571667216,,
+session,row,noglobal,无全局旁路版,3,R2_mean3,0.6076249438022984,,
+session,row,noglobal,无全局旁路版,3,R2_NaHCO3,0.7241277213721237,,
+session,row,noglobal,无全局旁路版,3,R2_CaCl2,0.643124993270608,,
+session,row,noglobal,无全局旁路版,3,R2_MgSO4,0.45562211676416337,,
+session,row,noglobal,无全局旁路版,3,R2_CaMg,0.5493735550173856,,
+session,row,noglobal,无全局旁路版,3,MAE_mean3,0.2751642407358514,,
+session,row,noglobal,无全局旁路版,3,MAE_NaHCO3,0.26174161049128625,,
+session,row,noglobal,无全局旁路版,3,MAE_CaCl2,0.2443875746446004,,
+session,row,noglobal,无全局旁路版,3,MAE_MgSO4,0.3193635370716675,,
+session,row,noglobal,无全局旁路版,3,drop_iou,0.9676888460586651,,
+session,row,noglobal,无全局旁路版,3,map_r_in4,0.7350087549566909,,
+session,row,noglobal,无全局旁路版,3,seed_recall,0.4033544675198953,,
+session,row,noglobal,无全局旁路版,3,seed_precision,0.8726662744533885,,
+session,row,noglobal,无全局旁路版,3,region_iou,0.25356182937554966,,
+session,row,noglobal,无全局旁路版,3,region_comp_r,0.47929516270888306,,
+session,row,noglobal,无全局旁路版,3,phase_bacc,0.7614718680729524,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_mean3,0.5785035155287042,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_NaHCO3,0.7712284064212399,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_CaCl2,0.6960229683326711,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_MgSO4,0.26825917183220127,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,R2_CaMg,0.48214107008243623,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_mean3,0.2817916423737636,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_NaHCO3,0.23266746713177824,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_CaCl2,0.22588662175410867,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,MAE_MgSO4,0.38682083823540386,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,drop_iou,0.9726939974852371,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,map_r_in4,0.7374139573873922,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,seed_recall,0.4233139993885013,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,seed_precision,0.8685961063865216,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,region_iou,0.25403984168865434,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,region_comp_r,0.47360448548812667,,
+session,row,noglobal_detach,无全局旁路且切断概念梯度版,3,phase_bacc,0.7643774214817225,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_mean3,0.5611229814953458,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_NaHCO3,0.7235277415799163,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_CaCl2,0.6331537188329749,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_MgSO4,0.326687484073146,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,R2_CaMg,0.4799206014530604,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_mean3,0.28156832755660427,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_NaHCO3,0.2530732205827297,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_CaCl2,0.23371808478574327,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,MAE_MgSO4,0.35791367730133977,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,drop_iou,0.33728537287235505,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,map_r_in4,0.6206414744637991,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,seed_recall,0.23321402187940032,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,seed_precision,0.4861752611825667,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,region_iou,0.12183333333333335,,
+session,row,conconly_init,分步损失关闭版（保留初始化）,3,phase_bacc,0.5048607617499566,,
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_mean3,-0.008527721415120815,-0.04289367128081661,0.024846193467291527
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_NaHCO3,-0.0013229149835579657,-0.04775281391298714,0.04135988301030719
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_CaCl2,0.03783058643030768,-0.007232396094221382,0.0845024553223863
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_MgSO4,-0.062090835692111934,-0.12828969776434054,0.0008127519819555119
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,R2_CaMg,-0.012130124630902128,-0.05078925307938633,0.029460778531005503
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_mean3,-0.00721641117283689,-0.017875093438552137,0.0033912465157113834
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_NaHCO3,-0.019659649492253684,-0.036821818440272866,-0.001832560577274238
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_CaCl2,-0.019149181238894114,-0.03612946828439644,-0.0021854191521647505
+session,difference,main-noglobal,去掉全局旁路的精度代价：主模型减无旁路版,3,MAE_MgSO4,0.017159597212637157,0.00043363145213267675,0.03506694363367927
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_mean3,0.029121428273594208,-0.020214679509072946,0.08947082106027839
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_NaHCO3,-0.04710068504911624,-0.08340278121010936,-0.013179496021200193
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_CaCl2,-0.05289797506206306,-0.12104075694081254,0.01127095649062739
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_MgSO4,0.1873629449319621,0.054678209201581375,0.3473526765793197
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,R2_CaMg,0.06723248493494938,-0.004009101887118158,0.15535547966683871
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_mean3,-0.0066274016379122,-0.022777553597890465,0.010874650426170593
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_NaHCO3,0.029074143359508003,0.011834029755429475,0.047212682928035585
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_CaCl2,0.018500952890491723,-0.004762723580432979,0.04295450988369662
+session,difference,noglobal-noglobal_detach,浓度梯度改写概念带来的精度（软泄漏证据）：无旁路版减切断梯度版,3,MAE_MgSO4,-0.06745730116373638,-0.10979304233095351,-0.02422943232747129
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_mean3,0.03797424089183177,0.010186159757894466,0.07104961991005841
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_NaHCO3,-0.0007229351913505822,-0.03282177162251071,0.0316273897282999
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_CaCl2,0.047801860867940804,-0.011041030874719991,0.10909776814263732
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_MgSO4,0.06684379699890541,0.011361784783027566,0.13533906272694235
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,R2_CaMg,0.05732282893342305,0.016865669613078362,0.10364301548621582
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_mean3,-0.013620497993589775,-0.023151056730316595,-0.004739907525147417
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_NaHCO3,-0.010991259583697122,-0.02518336641074897,0.003230748718979024
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_CaCl2,-0.008479691380036986,-0.030463932936020163,0.011146581673211963
+session,difference,main-conconly_init,分步损失：主模型减分步损失关闭版,3,MAE_MgSO4,-0.021390543017035135,-0.03961782007641426,-0.00494297096572571

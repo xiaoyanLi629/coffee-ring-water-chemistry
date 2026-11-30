@@ -1,0 +1,29 @@
+{
+ "run": "dev_ours_C2_recipe_s0",
+ "fold": 1,
+ "limit": 0,
+ "checkpoint": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/cv5/dev_ours_C2_recipe_s0/fold1/best.pt",
+ "checkpoint_sha256": "f572d620d6695460a98e066f9678e9d7db0a130e311fb832826d8344b7f0e44c",
+ "epoch": 29,
+ "args_assertions": {
+  "candidate": "C2",
+  "differs_from_main": null,
+  "differs_from_C0": [
+   "out",
+   "substrate_stats"
+  ]
+ },
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "seconds": 4.2,
+ "script_sha256": "1d604b9a1cbf5619dd13b618f0423ea2544a2f9dd7d3edda7ff01c35bf419817",
+ "created": "2026-11-29T22:31:44+08:00",
+ "reference": "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/cv5/dev_ours_C2_recipe_s0/fold1/pred_val.npz",
+ "n": 75,
+ "mean_abs_diff_std": 1.589961406978091e-08,
+ "max_abs_diff_std": 1.17117576792225e-06,
+ "max_abs_diff_mM": 2.6226043701171875e-06,
+ "tol_mean": 0.02,
+ "tol_max": 0.5,
+ "pass": true
+}

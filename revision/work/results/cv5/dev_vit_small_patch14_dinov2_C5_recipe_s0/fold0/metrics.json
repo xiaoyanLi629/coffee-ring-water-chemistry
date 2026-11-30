@@ -1,0 +1,5 @@
+{
+ "best_val": 0.6046386957168579,
+ "backbone": "vit_small_patch14_dinov2.lvd142m",
+ "seed": 0
+}

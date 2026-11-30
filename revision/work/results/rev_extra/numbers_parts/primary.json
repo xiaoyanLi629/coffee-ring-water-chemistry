@@ -1,0 +1,269 @@
+{
+ "macros": {
+  "PrimOursRecipe": {
+   "value": 0.7645805047178383,
+   "tex": "0.765",
+   "source": {
+    "definition": "primary comparison, recipe: 3-salt mean R2 of our single model (global selection)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimBaseRecipe": {
+   "value": 0.7345106700939417,
+   "tex": "0.735",
+   "source": {
+    "definition": "primary comparison, recipe: strongest baseline on the test set (Swin-T)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimNameRecipe": {
+   "value": "Swin-T",
+   "tex": "Swin-T",
+   "source": {
+    "definition": "primary comparison, recipe: name of the strongest baseline",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimDRecipe": {
+   "value": 0.030069834623896674,
+   "tex": "$+0.030$ [$-$0.000, 0.064]",
+   "source": {
+    "definition": "primary comparison, recipe: ours minus strongest baseline, 3-salt mean R2, 95% recipe bootstrap",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimClaimRecipe": {
+   "value": "comparable",
+   "tex": "comparable",
+   "source": {
+    "definition": "primary comparison, recipe: claim of the protocol table (section 4)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongRecipeNa": {
+   "value": 0.9095528589282535,
+   "tex": "0.91",
+   "source": {
+    "definition": "R2 of NaHCO3 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongRecipeNa": {
+   "value": 0.11193617140769958,
+   "tex": "0.11",
+   "source": {
+    "definition": "MAE of NaHCO3 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongRecipeCa": {
+   "value": 0.6955244050714267,
+   "tex": "0.70",
+   "source": {
+    "definition": "R2 of CaCl2 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongRecipeCa": {
+   "value": 0.2050452900505066,
+   "tex": "0.21",
+   "source": {
+    "definition": "MAE of CaCl2 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongRecipeMg": {
+   "value": 0.5984547462821446,
+   "tex": "0.60",
+   "source": {
+    "definition": "R2 of MgSO4 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongRecipeMg": {
+   "value": 0.2604537737703323,
+   "tex": "0.26",
+   "source": {
+    "definition": "MAE of MgSO4 of the strongest baseline, recipe",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimOursSession": {
+   "value": 0.6004614290909178,
+   "tex": "0.600",
+   "source": {
+    "definition": "primary comparison, session: 3-salt mean R2 of our single model (global selection)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimBaseSession": {
+   "value": 0.5757744082016654,
+   "tex": "0.576",
+   "source": {
+    "definition": "primary comparison, session: strongest baseline on the test set (EfficientNetV2-S)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimNameSession": {
+   "value": "EfficientNetV2-S",
+   "tex": "EfficientNetV2-S",
+   "source": {
+    "definition": "primary comparison, session: name of the strongest baseline",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimDSession": {
+   "value": 0.024687020889252453,
+   "tex": "$+0.025$ [$-$0.016, 0.065]",
+   "source": {
+    "definition": "primary comparison, session: ours minus strongest baseline, 3-salt mean R2, 95% recipe bootstrap",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "PrimClaimSession": {
+   "value": "comparable",
+   "tex": "comparable",
+   "source": {
+    "definition": "primary comparison, session: claim of the protocol table (section 4)",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongSessionNa": {
+   "value": 0.6741215527043585,
+   "tex": "0.67",
+   "source": {
+    "definition": "R2 of NaHCO3 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongSessionNa": {
+   "value": 0.26855194304423474,
+   "tex": "0.27",
+   "source": {
+    "definition": "MAE of NaHCO3 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongSessionCa": {
+   "value": 0.7067792730226419,
+   "tex": "0.71",
+   "source": {
+    "definition": "R2 of CaCl2 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongSessionCa": {
+   "value": 0.21721250550098975,
+   "tex": "0.22",
+   "source": {
+    "definition": "MAE of CaCl2 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "StrongSessionMg": {
+   "value": 0.34642239887799564,
+   "tex": "0.35",
+   "source": {
+    "definition": "R2 of MgSO4 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  },
+  "MAEstrongSessionMg": {
+   "value": 0.33822994937525575,
+   "tex": "0.34",
+   "source": {
+    "definition": "MAE of MgSO4 of the strongest baseline, session",
+    "section": "primary",
+    "files": [
+     "/autodl-fs/data/completed/coffee-ring-water-chemistry/revision/work/results/rev_eval/primary.json"
+    ]
+   }
+  }
+ },
+ "data": {
+  "recipe": {
+   "strongest": "swin_tiny_patch4_window7_224",
+   "ours_R2_mean3": 0.7645805047178383,
+   "reported": {
+    "source": "global",
+    "claim": "comparable",
+    "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+   }
+  },
+  "session": {
+   "strongest": "tf_efficientnetv2_s",
+   "ours_R2_mean3": 0.6004614290909178,
+   "reported": {
+    "source": "global",
+    "claim": "comparable",
+    "claim_zh": "精度与强基线相当，贡献在于可检查的中间输出和批次混杂分析。"
+   }
+  }
+ },
+ "warnings": [],
+ "signature": "3a1b328fe95bce2d916a2734de01bcd71adee967e7eaae8a4e35545df4d04de5",
+ "created": "2026-11-30T00:18:48+08:00"
+}

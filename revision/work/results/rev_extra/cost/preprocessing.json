@@ -1,0 +1,253 @@
+{
+ "settings": {
+  "n": 100,
+  "warmup": 10,
+  "cv_threads": [
+   1,
+   16
+  ],
+  "script_sha256": "b002846fda408697dca7c39f0fbb92884fdc210bff707602abec23051ebc97a2",
+  "opencv": "5.0.0"
+ },
+ "cpu": "Intel(R) Xeon(R) Platinum 8470Q",
+ "raw_image_size": "2560 x 1920",
+ "by_threads": {
+  "1": {
+   "steps": {
+    "decode": {
+     "median": 10.064980597235262,
+     "q25": 8.617872896138579,
+     "q75": 13.687510159797966,
+     "mean": 11.569916815496981,
+     "n": 100
+    },
+    "enhancement": {
+     "median": 72.4607560550794,
+     "q25": 69.95727500179783,
+     "q75": 75.84232452791184,
+     "mean": 76.12567376345396,
+     "n": 100
+    },
+    "jpeg_round_trip": {
+     "median": 25.570158497430384,
+     "q25": 22.528205532580614,
+     "q75": 32.68857911461964,
+     "mean": 28.741214680485427,
+     "n": 100
+    },
+    "resize_normalise_896": {
+     "median": 18.695135018788278,
+     "q25": 18.268932355567813,
+     "q75": 21.184529410675168,
+     "mean": 19.694622582755983,
+     "n": 100
+    },
+    "resize_normalise_448": {
+     "median": 12.33996741939336,
+     "q25": 12.107863498385996,
+     "q75": 13.695171161089092,
+     "mean": 12.939368286170065,
+     "n": 100
+    },
+    "resize_normalise_224": {
+     "median": 10.347310570068657,
+     "q25": 10.14943013433367,
+     "q75": 11.374532361514866,
+     "mean": 10.821207272820175,
+     "n": 100
+    }
+   },
+   "total_main_896": {
+    "median": 130.66208350937814,
+    "q25": 121.78044742904603,
+    "q75": 147.9439819813706,
+    "mean": 136.13142784219235,
+    "n": 100
+   },
+   "total_baseline_448": {
+    "median": 123.81782557349652,
+    "q25": 115.64723431365564,
+    "q75": 140.9438587143086,
+    "mean": 129.37617354560643,
+    "n": 100
+   },
+   "total_staged_448_224": {
+    "median": 134.75492014549673,
+    "q25": 126.27471931045875,
+    "q75": 152.16293517732993,
+    "mean": 140.1973808184266,
+    "n": 100
+   }
+  },
+  "16": {
+   "steps": {
+    "decode": {
+     "median": 9.721658076159656,
+     "q25": 8.311407349538058,
+     "q75": 14.171932591125369,
+     "mean": 10.942698190920055,
+     "n": 100
+    },
+    "enhancement": {
+     "median": 11.805469519458711,
+     "q25": 9.399792645126581,
+     "q75": 12.978804530575871,
+     "mean": 11.506291143596172,
+     "n": 100
+    },
+    "jpeg_round_trip": {
+     "median": 25.575905106961727,
+     "q25": 22.751929005607963,
+     "q75": 34.97958614025265,
+     "mean": 28.646974896546453,
+     "n": 100
+    },
+    "resize_normalise_896": {
+     "median": 7.046215585432947,
+     "q25": 6.4491029479540884,
+     "q75": 7.827501860447228,
+     "mean": 7.146212907973677,
+     "n": 100
+    },
+    "resize_normalise_448": {
+     "median": 4.853427526541054,
+     "q25": 4.653094918467104,
+     "q75": 5.384118005167693,
+     "mean": 5.052796131931245,
+     "n": 100
+    },
+    "resize_normalise_224": {
+     "median": 9.895018069073558,
+     "q25": 9.622878162190318,
+     "q75": 11.247023707255721,
+     "mean": 10.25027756113559,
+     "n": 100
+    }
+   },
+   "total_main_896": {
+    "median": 54.85375504940748,
+    "q25": 50.156367651652545,
+    "q75": 66.91721483366564,
+    "mean": 58.24217713903636,
+    "n": 100
+   },
+   "total_baseline_448": {
+    "median": 52.25255433470011,
+    "q25": 47.19183500856161,
+    "q75": 64.64558775769547,
+    "mean": 56.148760362993926,
+    "n": 100
+   },
+   "total_staged_448_224": {
+    "median": 62.55865027196705,
+    "q25": 57.494275737553835,
+    "q75": 74.63395153172314,
+    "mean": 66.39903792412952,
+    "n": 100
+   }
+  }
+ },
+ "droplets": [
+  "Table_3/Sample_24/4_rep",
+  "Table_3/Sample_15/4_rep",
+  "Table_4/Sample_11/1_rep",
+  "Table_4/Sample_14/5_rep",
+  "Table_1/Sample_6/5_rep",
+  "Table_4/Sample_15/4_rep",
+  "Table_3/Sample_7/5_rep",
+  "Table_2/Sample_20/4_rep",
+  "Table_5/Sample_16/5_rep",
+  "Table_5/Sample_5/1_rep",
+  "Table_4/Sample_14/1_rep",
+  "Table_5/Sample_18/1_rep",
+  "Table_5/Sample_4/3_rep",
+  "Table_2/Sample_24/5_rep",
+  "Table_3/Sample_3/4_rep",
+  "Table_4/Sample_9/3_rep",
+  "Table_5/Sample_24/5_rep",
+  "Table_1/Sample_19/1_rep",
+  "Table_5/Sample_20/3_rep",
+  "Table_5/Sample_16/1_rep",
+  "Table_4/Sample_9/2_rep",
+  "Table_2/Sample_1/2_rep",
+  "Table_2/Sample_23/4_rep",
+  "Table_2/Sample_11/1_rep",
+  "Table_1/Sample_12/5_rep",
+  "Table_1/Sample_18/3_rep",
+  "Table_2/Sample_25/4_rep",
+  "Table_1/Sample_4/2_rep",
+  "Table_3/Sample_11/2_rep",
+  "Table_5/Sample_21/1_rep",
+  "Table_2/Sample_23/1_rep",
+  "Table_3/Sample_19/3_rep",
+  "Table_1/Sample_12/2_rep",
+  "Table_1/Sample_15/2_rep",
+  "Table_4/Sample_11/5_rep",
+  "Table_4/Sample_8/1_rep",
+  "Table_2/Sample_19/2_rep",
+  "Table_4/Sample_4/2_rep",
+  "Table_4/Sample_2/2_rep",
+  "Table_3/Sample_3/1_rep",
+  "Table_1/Sample_19/3_rep",
+  "Table_4/Sample_8/5_rep",
+  "Table_2/Sample_22/4_rep",
+  "Table_5/Sample_3/2_rep",
+  "Table_4/Sample_14/4_rep",
+  "Table_2/Sample_24/3_rep",
+  "Table_4/Sample_20/5_rep",
+  "Table_3/Sample_14/4_rep",
+  "Table_2/Sample_2/3_rep",
+  "Table_3/Sample_9/4_rep",
+  "Table_4/Sample_14/3_rep",
+  "Table_2/Sample_18/3_rep",
+  "Table_5/Sample_5/4_rep",
+  "Table_1/Sample_3/2_rep",
+  "Table_4/Sample_2/3_rep",
+  "Table_2/Sample_19/1_rep",
+  "Table_1/Sample_4/1_rep",
+  "Table_1/Sample_17/3_rep",
+  "Table_1/Sample_11/3_rep",
+  "Table_1/Sample_6/1_rep",
+  "Table_3/Sample_4/3_rep",
+  "Table_2/Sample_1/1_rep",
+  "Table_1/Sample_18/4_rep",
+  "Table_5/Sample_16/2_rep",
+  "Table_3/Sample_19/1_rep",
+  "Table_4/Sample_10/2_rep",
+  "Table_5/Sample_25/4_rep",
+  "Table_3/Sample_16/5_rep",
+  "Table_3/Sample_19/4_rep",
+  "Table_1/Sample_4/3_rep",
+  "Table_3/Sample_15/1_rep",
+  "Table_5/Sample_3/1_rep",
+  "Table_3/Sample_1/4_rep",
+  "Table_4/Sample_13/5_rep",
+  "Table_1/Sample_8/4_rep",
+  "Table_5/Sample_24/1_rep",
+  "Table_2/Sample_18/4_rep",
+  "Table_5/Sample_17/5_rep",
+  "Table_5/Sample_21/5_rep",
+  "Table_3/Sample_3/3_rep",
+  "Table_4/Sample_10/4_rep",
+  "Table_3/Sample_19/2_rep",
+  "Table_2/Sample_7/1_rep",
+  "Table_5/Sample_24/2_rep",
+  "Table_2/Sample_2/5_rep",
+  "Table_2/Sample_18/1_rep",
+  "Table_2/Sample_18/5_rep",
+  "Table_4/Sample_16/1_rep",
+  "Table_1/Sample_1/2_rep",
+  "Table_5/Sample_19/1_rep",
+  "Table_3/Sample_1/5_rep",
+  "Table_2/Sample_20/5_rep",
+  "Table_5/Sample_1/2_rep",
+  "Table_3/Sample_7/1_rep",
+  "Table_1/Sample_11/5_rep",
+  "Table_4/Sample_3/2_rep",
+  "Table_1/Sample_11/2_rep",
+  "Table_3/Sample_4/4_rep",
+  "Table_2/Sample_11/4_rep",
+  "Table_3/Sample_16/3_rep"
+ ],
+ "created": "2026-11-29T22:32:24+08:00"
+}
