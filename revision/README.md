@@ -11,7 +11,7 @@ sizes and run sets, so they should not be mixed.
 
 | Path | Contents |
 |---|---|
-| `PROTOCOL.sha256` | The SHA-256 of the protocol file after each change to it. The protocol itself (`PROTOCOL.md`, written in Chinese, with 22 dated amendments) is not in this folder; see below. |
+| `PROTOCOL.sha256` | The SHA-256 of the protocol file after each change to it. The protocol itself (`PROTOCOL.md`, written in Chinese, with 31 dated amendments) is not in this folder; see below. |
 | `work/src/` | Model, data loading, SEM-to-EDS pretraining, staged pipeline and SEM-only baselines. |
 | `work/scripts/` | Data preparation (top level and `rev/prep_*.py`), job generation and scheduling (`rev/jobs.py`, `rev/run_queue.*`), primary and secondary evaluation (`rev/eval_*.py`), further test-time analyses (`rev_extra/`), figures (`rev_figs/`), and post hoc analyses with earlier versions of the number generators and table checks (`rev_ms/`). Several top-level scripts are the first version's scripts, carried along because the revision imports or re-reads them. |
 | `work/results/cv5/` | Per run and fold: `metrics.json`; for the end-to-end models and SEM-only baselines also `pred_val.npz` and, where the test set was evaluated, `pred_test.npz` (sample ids, predicted and true element concentrations). |
@@ -25,7 +25,7 @@ sizes and run sets, so they should not be mixed.
 | `*.sh` | The shell scripts that ran the analyses, kept as a record of order and arguments. |
 | `cache/splits/session_dev5.json` | The development split that holds out imaging days. The two formal split files are in `../data/splits/`. |
 | `preprocessing/` | The SEM enhancement script and the SEM-to-EDS registration table (see below). |
-| `droplet_mask/`, `droplet_manual/`, `crystal_manual/` | Code and settings used to make the droplet masks and the two evaluation references. The masks and references themselves are not here, with one exception: the setting `droplet_mask/manual.json` (see below). |
+| `droplet_mask/`, `droplet_manual/`, `crystal_manual/` | Code and settings used to make the droplet masks and the two evaluation references. The masks and references themselves are not here, with one exception: the setting `droplet_mask/manual.json` (see below). `crystal_manual/make_windows_extra.py` draws the later windows of the check on particles chosen by one author. |
 | `manuscript_rev/paper/` | Number generators and table checks (`numbers/`), post hoc analyses (`analysis/`), generated numbers (`numbers_rev.json`, `numbers/derived.json`, `numbers/extra_macros.json`) and two one-off figure label fixes (`figure_scripts/`). |
 | `manuscript_rev/figures/img_data/` | Small records of plotted values read by `make_extra_macros.py`. |
 | `release_changes.tsv` | The files whose bytes differ from the files as run (see “Paths and other edits”), with both SHA-256 values. |
@@ -75,12 +75,12 @@ The revision experiments followed a written protocol (`PROTOCOL.md`, in Chinese)
 amendments. **The written protocol and its amendment log are not public during peer review.** `PROTOCOL.sha256`, which
 is included, allows the file to be checked if it is released:
 
-- It lists 23 SHA-256 values in the order in which they were recorded: the protocol before its first amendment, the
+- It lists 32 SHA-256 values in the order in which they were recorded: the protocol before its first amendment, the
   file after each of amendments 1 to 19, one value from a failed attempt to append (two line breaks were added and no
-  text), the file after amendments 20 and 21, which were appended together, and the file after amendment 22. The
-  comment lines, in Chinese, give the date and time of each record and the number of the amendment; one of them
-  explains the failed attempt.
-- The protocol file as it stood when this release was assembled has the last value, `3bf46391…1e64`.
+  text), the file after amendments 20 and 21, which were appended together, and the file after each of amendments 22
+  to 31. The comment lines, in Chinese, give the date and time of each record and the number of the amendment; one of
+  them explains the failed attempt.
+- The protocol file as it stood when this folder was last updated has the last value, `02a6b485…2c1f`.
 - Every value from the second on is the SHA-256 of an initial part of that final file, so those versions can be
   recovered by cutting the file off after the corresponding amendment: after its first amendment the file was only
   appended to. The first value belongs to the version before the first amendment, which is not an initial part of the
@@ -90,11 +90,14 @@ What follows is the authors' description of the withheld file. It opens by stati
 experimental result of the revision was produced. Its first amendment records that a speed test run the evening before
 had logged the test metrics of one fold. Amendments 1 to 21 each state which results had been seen when they were
 written. Several secondary analyses were specified after the primary results were known (amendment 14, before those
-analyses were run), and amendment 19 records analyses added after the results had been seen. Amendments 20 to 22 were
-appended on the day this release was assembled, after all results had been seen: amendment 20 fixes an additional
-crystal check before it is carried out, amendment 21 records the correction of the sample description (see “Sample
-composition”), and amendment 22 corrects and qualifies amendment 21. None of the three changes a model, a target, a
-training setting or a result file. The protocol was not deposited in a public registry, so its dates and hashes are the
+analyses were run), and amendment 19 records analyses added after the results had been seen. Amendments 20 to 22 were appended after the concentration, droplet and crystal results of the study had been seen:
+amendment 20 fixes an additional crystal check before it is carried out, amendment 21 records the correction of the
+sample description (see “Sample composition”), and amendment 22 corrects and qualifies amendment 21. Amendments 23
+to 31, dated 30 November and 1 December 2026, belong to that check: clicking with a segmentation model instead of
+drawing by hand, later windows taken from the same random sequence, the tools and their review, a later search of those
+windows by an AI system (its results were not verified by a person), the evaluation inputs frozen before any score on those windows, and
+the run. None of amendments 20 to 31 changes a model, a target, a training setting or an earlier result file.
+The protocol was not deposited in a public registry, so its dates and hashes are the
 authors' own records.
 
 | Protocol part | Scripts | Results |
@@ -107,6 +110,7 @@ authors' own records.
 | Crystal reference (amendments 5, 6, 11–13, 15) | `rev/eval_crystal.py`, `rev_extra/eval_crystal_sens.py` | `rev_eval/crystal.*`, `rev_eval_extra/crystal_sens.*` |
 | Test-time analyses (amendments 14 and 16–18) | `rev_extra/` | `rev_eval_extra/` |
 | Post hoc analyses (amendment 19) | `manuscript_rev/paper/analysis/*.py` | `manuscript_rev/paper/analysis/*.json` |
+| Check on particles chosen by one author (amendments 20 and 23–31) | `rev_extra/eval_crystal_manual4.py`, `rev_extra/eval_crystal_manualB.py` (windows: `revision/crystal_manual/make_windows_extra.py`) | `rev_eval_extra/crystal_manual4_author.*`, `rev_eval_extra/crystal_manualB_*` |
 
 Paths in the second and third columns are relative to `work/scripts/` and `work/results/` unless they start with
 `queue/` or `manuscript_rev/`. Docstrings and comments in the code cite the protocol by section and amendment number.
@@ -116,12 +120,28 @@ Two kinds of hash record connect the files here with the withheld protocol. Firs
 field `protocol` with the SHA-256 that the protocol file had when the result was computed, and the three
 `queue/lists/*.meta.json` files contain a field `protocol_sha256`; each of these values is one of the values in
 `PROTOCOL.sha256`. Second, the protocol records SHA-256 values of scripts, shell scripts and result files, which can be
-checked if the file is released. Of the recorded files, 38 are in this folder, and all 38 values match the files as run. For 25 of them the file here is identical; the other 13 (`cost_rev.py`, `data_disclosure.py`,
-`eval_reference.py`, `eval_resolution.py`, `infer_res448.py`, `iv_common.py`, `manuscript_numbers.py`,
-`old_new_table.py`, `sem_only_check.py`, `thesis_metrics.py`, `tta_reference.py`, `gpu_chain2.sh`, `gpu_b8.sh`) differ
+checked if the file is released. Of the recorded files, 50 are in this folder, and all 50 values match the files as run.
+For 33 of them the file here is identical; the other 17 (`cost_rev.py`, `data_disclosure.py`, `eval_reference.py`,
+`eval_resolution.py`, `infer_res448.py`, `iv_common.py`, `manuscript_numbers.py`, `old_new_table.py`,
+`sem_only_check.py`, `thesis_metrics.py`, `tta_reference.py`, `gpu_chain2.sh`, `gpu_b8.sh`,
+`crystal_manual/template.html`, `eval_crystal_manualB.py`, `crystal_manual4_author.json`,
+`crystal_manualB_author.json`) differ
 because of the edits listed under “Paths and other edits”, and `release_changes.tsv` gives the SHA-256 as run and the
 SHA-256 here for each of them. One further recorded value is that of `../data/element_concentrations.csv` and matches
 it. The remaining recorded values refer to files that are not in this repository.
+
+## Check on particles chosen by one author
+
+On 30 November 2026 one author chose particles by clicking on nine image windows that are not part of the AI-assisted
+crystal reference; a segmentation model (Segment Anything) drew the outlines from the clicks. The two scripts in the
+last row of the table score the model and the EDS-derived hot spots against the outlines of 40 pixels or more. Windows,
+clicks and outlines are in the second figshare record (see “Not included”), which keeps apart the outlines that an AI
+system added afterwards and that no person verified.
+
+Two wordings in the result files need care. The heading and first lines of `crystal_manual4_author.md` were written for
+an earlier plan and speak of manual outlines drawn from blank; the outlines are in fact those drawn by the segmentation
+model from the clicks. In `crystal_manualB_completed.md` and `crystal_manualB_added.md` the line saying that no window was
+reviewed means that no export of a review page exists, not that the author never saw the additions.
 
 ## Reproducing the numbers
 
@@ -172,6 +192,7 @@ The scripts below need files that are not in the repository. Their result files 
 | `rev_extra/map_fidelity.py`, `mg_probes.py`, `old_new_table.py`, `sem_only_check.py`, `cost_rev.py`, `data_disclosure.py` | Checkpoints, exported maps, cached targets or the raw images. |
 | `rev/eval_check_runs.py` | Training logs. |
 | `rev/eval_d7.py`, `rev/eval_crystal.py`, `rev_extra/eval_crystal_sens.py`, `numbers/make_extra_macros.py` | The evaluation references and their review exports. |
+| `rev_extra/eval_crystal_manual4.py`, `rev_extra/eval_crystal_manualB.py` | The outlines of the check (second figshare record), checkpoints, the EDS exports and cached targets. |
 | `numbers/check_ms_tables.py`, `numbers/make_fix_numbers.py` | The LaTeX tables and LaTeX number files of the manuscript, which are not included (the check script also reads a note file that is not included). |
 | `fig_analysis`, the image figures and the architecture figure | Region outputs, checkpoints, raw images and the exported tensors of one droplet; the architecture figure was built on macOS. |
 
@@ -224,7 +245,9 @@ folder name and a manuscript folder name) were removed or replaced; `droplet_man
 storage key of its input page by pattern. The replaced folder name also appears, as one recorded path, in each of the
 two `numbers_rev.json` files, and was replaced there. Because the protocol file is withheld, the 13 docstrings that
 named it now point to this README, `rev/jobs.py` no longer stops when the file is missing, and one comment was added in
-`rev/eval_common.py`. `PROTOCOL.sha256` is byte for byte the authors' file.
+`rev/eval_common.py`. In the files added for the check, one docstring of `rev_extra/eval_crystal_manualB.py` that named
+the protocol file points to this README, and a browser storage key was renamed in two result files
+(`crystal_manual4_author.json`, `crystal_manualB_author.json`). `PROTOCOL.sha256` is byte for byte the authors' file.
 
 | Variable | Meaning | Default |
 |---|---|---|
@@ -241,8 +264,8 @@ In `queue/lists/` the machine paths appear as `${COFFEE_ROOT}`, `${COFFEE_PY}` a
 example with `envsubst`) before using a list, or generate new lists with `rev/jobs.py`. The hashes inside the
 `.meta.json` files refer to the scripts as they were when each list was generated.
 
-Apart from that one path in the two `numbers_rev.json` files, result files and generated number files are kept byte for
-byte, so some of them record absolute paths of the machines that produced them, among them the path of the protocol
+Apart from that one path in the two `numbers_rev.json` files and the storage key just named, result files and generated
+number files are kept byte for byte, so some of them record absolute paths of the machines that produced them, among them the path of the protocol
 file. Many reports and result labels are written in Chinese.
 
 ## Not included
@@ -251,9 +274,11 @@ file. Many reports and result labels are written in Chinese.
 - Model weights and checkpoints.
 - Training and inference logs, caches, exported maps and the large per-droplet arrays.
 - Raw data (see the figshare record above).
-- The revised droplet masks, the second droplet reference and the crystal reference with their production notes. They are
-  to be deposited separately on figshare; no identifier is listed here yet.
-- The outline tool and candidate generator used while the AI-assisted crystal reference was being annotated.
+- The revised droplet masks, both evaluation references (droplets and crystals) and the clicks and outlines of the
+  check on particles chosen by one author, with notes on how each was made. They form a separate figshare record,
+  [doi:10.6084/m9.figshare.35166382](https://doi.org/10.6084/m9.figshare.35166382) (CC BY 4.0).
+- The outline tool and candidate generator used while the AI-assisted crystal reference was being annotated, and the
+  click page and the scripts of the later AI search used for the check.
 - The manuscript, its figures, the LaTeX tables and number files that it is built from, the script that writes those
   tables, and any correspondence.
 
