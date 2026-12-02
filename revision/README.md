@@ -110,7 +110,7 @@ authors' own records.
 | Crystal reference (amendments 5, 6, 11–13, 15) | `rev/eval_crystal.py`, `rev_extra/eval_crystal_sens.py` | `rev_eval/crystal.*`, `rev_eval_extra/crystal_sens.*` |
 | Test-time analyses (amendments 14 and 16–18) | `rev_extra/` | `rev_eval_extra/` |
 | Post hoc analyses (amendment 19) | `manuscript_rev/paper/analysis/*.py` | `manuscript_rev/paper/analysis/*.json` |
-| Check on particles chosen by one author (amendments 20 and 23–31) | `rev_extra/eval_crystal_manual4.py`, `rev_extra/eval_crystal_manualB.py` (windows: `revision/crystal_manual/make_windows_extra.py`) | `rev_eval_extra/crystal_manual4_author.*`, `rev_eval_extra/crystal_manualB_*` |
+| Annotation by one author (amendments 20 and 23–31) | `rev_extra/eval_crystal_manual4.py`, `rev_extra/eval_crystal_manualB.py` (windows: `revision/crystal_manual/make_windows_extra.py`) | `rev_eval_extra/crystal_manual4_author.*`, `rev_eval_extra/crystal_manualB_*` |
 
 Paths in the second and third columns are relative to `work/scripts/` and `work/results/` unless they start with
 `queue/` or `manuscript_rev/`. Docstrings and comments in the code cite the protocol by section and amendment number.
@@ -130,10 +130,10 @@ because of the edits listed under “Paths and other edits”, and `release_chan
 SHA-256 here for each of them. One further recorded value is that of `../data/element_concentrations.csv` and matches
 it. The remaining recorded values refer to files that are not in this repository.
 
-## Check on particles chosen by one author
+## Annotation by one author
 
-On 30 November 2026 one author chose particles by clicking on nine image windows that are not part of the AI-assisted
-crystal reference; a segmentation model (Segment Anything) drew the outlines from the clicks. The two scripts in the
+On 30 November 2026 one author annotated particles by clicking on nine image windows that are not part of the AI-assisted
+crystal reference (earlier called the check on particles chosen by one author); a segmentation model (Segment Anything) drew the outlines from the clicks. The two scripts in the
 last row of the table score the model and the EDS-derived hot spots against the outlines of 40 pixels or more. Windows,
 clicks and outlines are in the second figshare record (see “Not included”), which keeps apart the outlines that an AI
 system added afterwards and that no person verified.
@@ -275,7 +275,7 @@ file. Many reports and result labels are written in Chinese.
 - Training and inference logs, caches, exported maps and the large per-droplet arrays.
 - Raw data (see the figshare record above).
 - The revised droplet masks, both evaluation references (droplets and crystals) and the clicks and outlines of the
-  check on particles chosen by one author, with notes on how each was made. They form a separate figshare record,
+  annotation by one author, each set with a note on its production. They form a separate figshare record,
   [doi:10.6084/m9.figshare.35166382](https://doi.org/10.6084/m9.figshare.35166382) (CC BY 4.0).
 - The outline tool and candidate generator used while the AI-assisted crystal reference was being annotated, and the
   click page and the scripts of the later AI search used for the check.
