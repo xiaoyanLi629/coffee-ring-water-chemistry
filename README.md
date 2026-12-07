@@ -1,4 +1,50 @@
+<div align="center">
+
 # Reading water chemistry from a dried droplet
+
+**An end-to-end model that estimates the concentrations of three dissolved salts from one scanning electron microscopy image of a dried droplet, through supervised intermediate steps that can be checked against EDS maps**
+
+[![Status](https://img.shields.io/badge/status-manuscript_under_review-b7791f)](#revision)
+[![Python](https://img.shields.io/badge/Python_3.10_and_PyTorch-3776ab)](#reproducing)
+[![Code licence](https://img.shields.io/badge/code-MIT-2f855a)](LICENSE)
+[![Data licence](https://img.shields.io/badge/data-CC_BY_4.0-2f855a)](https://doi.org/10.6084/m9.figshare.34516434)
+[![Data DOI](https://img.shields.io/badge/data_DOI-10.6084%2Fm9.figshare.34516434-1f4e79)](https://doi.org/10.6084/m9.figshare.34516434)
+
+[![Project page](https://img.shields.io/badge/Project_page-lixiaoyan629.com-0b1220?style=for-the-badge)](https://lixiaoyan629.com/projects/waterchem/)
+[![Data on figshare](https://img.shields.io/badge/Data-figshare-0b1220?style=for-the-badge)](https://doi.org/10.6084/m9.figshare.34516434)
+
+<br>
+
+<img src="docs/assets/fig_gallery_steps.png" width="900" alt="Intermediate outputs of the model for a good, a typical and a poor test droplet: SEM image, droplet outline, predicted and EDS maps of calcium and sulfur, crystal seeds, salt hot spots, grown regions, crystal phases and predicted against true concentrations.">
+
+<sub>Intermediate outputs for a good, a typical and a poor test droplet: SEM, droplet and radial coordinate, predicted and measured element maps, seeds, grown regions, phases and the predicted concentrations.</sub>
+
+</div>
+
+## At a glance
+
+| 0.720 | 0.639 | 0.58 |
+|:---:|:---:|:---:|
+| Mean R² over seven elements, single model, recipe-grouped CV | Mean R² with whole imaging days held out | R² for MgSO₄, the weakest of the three salts |
+| Best SEM-only baseline: 0.725 | Best SEM-only baseline: 0.541 | NaHCO₃ 0.90, CaCl₂ 0.71 |
+| [Results](#concentration-accuracy) | [Results](#concentration-accuracy) | [Results](#concentration-accuracy) |
+
+Under recipe-grouped cross-validation the model is level with the strongest SEM-only regressors. With whole imaging days held out it is more robust than all eleven SEM-only baselines. The manuscript describing the study is under review; see [Revision](#revision).
+
+## Contents
+
+- [Overview](#overview)
+- [How it works](#how-it-works)
+- [Data](#data)
+- [Results](#results)
+- [Repository layout](#repository-layout)
+- [Reproducing](#reproducing)
+- [Revision](#revision)
+- [Citation](#citation)
+- [Licence](#licence)
+- [Contact](#contact)
+
+## Overview
 
 When a drop of water dries, the dissolved salts leave a residue whose ring, film and crystals depend on the
 water's composition. This repository contains an end-to-end model that estimates the composition of a water
@@ -7,10 +53,6 @@ the model predicts a chain of physically meaningful, checkable intermediate outp
 seven elemental maps, crystal seeds, grown crystal regions and crystal phases. Energy-dispersive X-ray
 spectroscopy (EDS) maps supervise these steps during training only, so a test sample needs nothing but the
 SEM image.
-
-<p align="center"><img src="docs/assets/pipeline.gif" width="900" alt="The model on a test droplet, step by step"></p>
-<p align="center"><sub>One test droplet (not seen in training) going through the model: droplet and radial coordinate,
-predicted versus measured element maps, crystal seeds, grown regions, phases, and the predicted versus true salt concentrations.</sub></p>
 
 ## How it works
 
@@ -25,11 +67,15 @@ SEM (3×448×448)
        Step 4  concentrations      concept CNN + gated attention over crystal tokens + ring statistics + SEM features
 ```
 
-![Architecture](docs/assets/architecture.png)
+![Architecture of the end-to-end model: an EDS-pretrained U-Net feeds the droplet and radial frame, seven element maps, seed detection, differentiable region competition and a prototype phase classifier; a gated-attention head predicts the three salt concentrations.](docs/assets/architecture.png)
 
 Every step has its own loss during training and its own metric at test time, so each intermediate output can be
 compared with EDS. The concentration head reads the predicted maps, the crystal tokens and ring statistics, and a
 separate SEM branch.
+
+<p align="center"><img src="docs/assets/pipeline.gif" width="900" alt="The model on a test droplet, step by step"></p>
+<p align="center"><sub>One test droplet (not seen in training) going through the model: droplet and radial coordinate,
+predicted versus measured element maps, crystal seeds, grown regions, phases, and the predicted versus true salt concentrations.</sub></p>
 
 ## Data
 
@@ -38,6 +84,11 @@ replicate droplets each. Every droplet has an SEM image of the whole residue and
 The data are on figshare: [doi:10.6084/m9.figshare.34516434](https://doi.org/10.6084/m9.figshare.34516434)
 (CC BY 4.0). The seven element concentrations are linear in the three varied salts, so results are reported both
 as the mean R² over the seven elements and per salt.
+
+Two points from the data record bear on how the results should be read. First, the SEM detector changed between
+imaging sessions and is confounded with the NaHCO₃ level: the record reports that the detector label alone explains
+about 58% of the variance of log NaHCO₃. Second, all concentrations are nominal values from the preparation records;
+see the note on sample composition under [Revision](#revision).
 
 ## Results
 
@@ -99,6 +150,9 @@ imaging days held out: the full model loses least. (c) Per-salt R² under both p
 | 3b Regions | correlation of grown area with crystal size | 0.54 (fixed disks: −0.03) |
 | 3c Phases | balanced accuracy against EDS-derived phase labels | 0.71 (nearest prototype: 0.65) |
 
+These metrics measure agreement with references derived from the EDS maps. They do not test crystal identity
+against an independent ground truth.
+
 ![Intermediate outputs](docs/assets/fig_gallery_steps.png)
 <sub>Intermediate outputs for a good, a typical and a poor test droplet: SEM, droplet and radial coordinate, predicted and
 measured element maps, seeds, grown regions, phases and the predicted concentrations.</sub>
@@ -132,6 +186,18 @@ NaHCO₃ largely from other features.
 <sub>Zoom-in analyses: where predicted gypsum and halite sit, which hot spots the seeds miss (mostly those of ≤ 5 px,
 near the EDS resolution), where the attention goes, why MgSO₄ is under-estimated, and how phases follow the salts.</sub>
 
+### Reading the results with care
+
+- Under recipe-grouped CV the model does not beat the strongest SEM-only regressor (0.720 against 0.725 for ConvNeXt-T
+  in the single-model comparison), so for this protocol the case for the design rests on the checkable intermediate
+  outputs rather than on accuracy. The result tables in `results/analysis/tables.md` also list two baselines retrained on
+  training plus validation droplets (ConvNeXt-T 0.733, EfficientNetV2-S 0.738), which the table above does not show.
+- NaHCO₃ is confounded with the SEM detector and imaging session. Its R² falls from 0.90 to 0.76 when imaging days are
+  held out. The data record advises reporting a detector-only baseline next to any NaHCO₃ result; this README and its
+  result tables report none.
+- All waters are synthetic, with nominal concentrations, and all droplets dried under one temperature–humidity range on
+  one substrate. Natural water samples are not tested here.
+
 ## Repository layout
 
 ```
@@ -161,10 +227,14 @@ results/
   cv5/ablation_pooled.json  pooled ablation results;  analysis/  derived analyses and tables
 manuscript/e2e/             figures, tables and numbers written by run_analysis.sh (paper sources added on publication)
 docs/experiments.md         the experiment log (history; some files it mentions were removed when the project was cleaned)
+revision/                   code and result files of the revised version (see Revision)
 tests/                      unit tests (pytest)
 ```
 
 ## Reproducing
+
+`requirements.txt` lists the versions installed when the paper results were produced (Python 3.10, PyTorch 2.14).
+The unit tests (`pytest`) need that environment; we did not run them for this README.
 
 ```bash
 PY=/root/autodl-tmp/coffee-env/bin/python      # environment: scripts/setup_env.sh, requirements.txt (PyTorch 2.14)
@@ -209,7 +279,25 @@ four design salts contribute. The nominal background would add 0.733 mM Na, 0.35
 (plus K, P, F, Fe, N and Cu); targets, per-salt and per-element R² and absolute errors, and hardness values stay as
 they are. More in [`revision/README.md`](revision/README.md#sample-composition).
 
-## License
+## Citation
+
+The manuscript is under review, so there is no paper to cite yet. If you use the data, please cite the data record:
+
+```bibtex
+@misc{li2026crystal,
+  author    = {Li, Xiaoyan and Jiang, Cuicui and Yang, Rumei and Lahr, Rebecca},
+  title     = {{SEM, EDS and optical images of coffee-ring salt residues from 125 synthetic tap-water compositions}},
+  publisher = {figshare},
+  year      = {2026},
+  doi       = {10.6084/m9.figshare.34516434}
+}
+```
+
+## Licence
 
 Code: MIT (see `LICENSE`). Data: CC BY 4.0 (figshare record above). The accompanying paper is under review; its
 sources will be added to this repository on publication.
+
+## Contact
+
+Questions about the code and bug reports: please open an [issue](https://github.com/xiaoyanLi629/coffee-ring-water-chemistry/issues). Questions about the data: see the contact details in the [figshare record](https://doi.org/10.6084/m9.figshare.34516434).
