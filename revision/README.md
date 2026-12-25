@@ -196,6 +196,20 @@ The scripts below need files that are not in the repository. Their result files 
 | `numbers/check_ms_tables.py`, `numbers/make_fix_numbers.py` | The LaTeX tables and LaTeX number files of the manuscript, which are not included (the check script also reads a note file that is not included). |
 | `fig_analysis`, the image figures and the architecture figure | Region outputs, checkpoints, raw images and the exported tensors of one droplet; the architecture figure was built on macOS. |
 
+## Typesetting the tables
+
+Two scripts write the LaTeX tabulars of the manuscript and its supplement. `work/scripts/rev_ms/make_ms_tables.py` reads
+only result files of this folder. From `work/`:
+
+```bash
+python scripts/rev_ms/make_ms_tables.py --rev_tabs results/rev_eval_extra --out /tmp/rerun/tables   # --out must be named tables
+```
+
+`manuscript_rev/paper/numbers/make_check_numbers.py` writes the two tables and the number macros of the annotation by one
+author. It takes one folder as its argument and reads `analysis/author_check/` below it: the result files of the three
+evaluation runs (`crystal_manualB_*.json`), the click logs and the provenance record. The logs and the record are not in
+this folder.
+
 ## Data
 
 The SEM images, EDS maps and recipes of all 625 droplets are on figshare,
@@ -279,8 +293,8 @@ file. Many reports and result labels are written in Chinese.
   [doi:10.6084/m9.figshare.35166382](https://doi.org/10.6084/m9.figshare.35166382) (CC BY 4.0).
 - The outline tool and candidate generator used while the AI-assisted crystal reference was being annotated, and the
   click page and the scripts of the later AI search used for the check.
-- The manuscript, its figures, the LaTeX tables and number files that it is built from, the script that writes those
-  tables, and any correspondence.
+- The manuscript, its figures, the LaTeX tables and number files that it is built from, and any correspondence. The
+  scripts that typeset the tables are included (see "Typesetting the tables").
 
 Included as result files are six files that the analysis scripts wrote into `work/results/rev_eval_extra/`:
 `tab_main_rev.tex`, `tab_ablation_rev.tex`, `tab_session_rev.tex`, `tab_steps_rev.tex`, `numbers_rev.tex` and
